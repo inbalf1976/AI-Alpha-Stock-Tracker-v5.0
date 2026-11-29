@@ -1,5 +1,168 @@
 [
   {
+    "timestamp": "2026-11-29T17:08:02.278298+00:00",
+    "total_scanned": 209,
+    "flagged_count": 157,
+    "flagged_headlines": [
+      {
+        "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+        "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 29 Nov 2026 15:15:00 GMT",
+        "matched_keywords": [
+          "secretly"
+        ]
+      },
+      {
+        "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+        "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 29 Nov 2026 14:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
+        "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 29 Nov 2026 13:34:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+        "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 29 Nov 2026 12:36:00 GMT",
+        "matched_keywords": [
+          "ppi"
+        ]
+      },
+      {
+        "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+        "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 29 Nov 2026 12:26:00 GMT",
+        "matched_keywords": [
+          "oil",
+          "war"
+        ]
+      },
+      {
+        "title": "OPEC+ set to keep Q1 2027 oil output targets unchanged - Reuters",
+        "link": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-29 16:06:46",
+        "matched_keywords": [
+          "opec",
+          "oil"
+        ]
+      },
+      {
+        "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+        "link": "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-28 22:48:03",
+        "matched_keywords": [
+          "missile"
+        ]
+      },
+      {
+        "title": "Oil notches first weekly gain in November on supply fears",
+        "link": "https://www.investing.com/news/commodities-news/brent-trades-near-months-high-as-mideast-conflict-threatens-supply-5052810",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-27 20:18:20",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
+        "link": "https://www.investing.com/news/commodities-news/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-5053767",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-27 20:12:22",
+        "matched_keywords": [
+          "blockade"
+        ]
+      },
+      {
+        "title": "Oil trades lower as Middle East strikes collide with rising Gulf flows",
+        "link": "https://www.investing.com/news/commodities-news/oil-heads-for-first-weekly-gain-in-november-as-gulf-attacks-threaten-supply-recove-5052813",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-27 18:28:24",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Exclusive-French sugar groups offer drought-hit farmers aid to secure plantings",
+        "link": "https://www.investing.com/news/commodities-news/exclusivefrench-sugar-groups-offer-droughthit-farmers-aid-to-secure-plantings-5053546",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-27 18:00:24",
+        "matched_keywords": [
+          "drought"
+        ]
+      },
+      {
+        "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting",
+        "link": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712",
+        "source": "Investing.com Commodities",
+        "published": "2026-11-27 16:42:25",
+        "matched_keywords": [
+          "opec",
+          "oil"
+        ]
+      },
+      {
+        "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+        "link": "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
+        "source": "Investing.com Forex",
+        "published": "2026-11-28 18:47:50",
+        "matched_keywords": [
+          "sanction",
+          "blockade"
+        ]
+      },
+      {
+        "title": "U.S. Treasury yields rally, snapping eight-day rally as bond bulls pause",
+        "link": "https://www.investing.com/news/forex-news/global-bonds-cap-strong-weekly-rally-after-aidriven-flight-to-safety-5053055",
+        "source": "Investing.com Forex",
+        "published": "2026-11-27 21:25:54",
+        "matched_keywords": [
+          "ppi",
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "Sterling today: Pound edges higher as risk rebound offsets Fed repricing",
+        "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-higher-as-risk-rebound-offsets-fed-repricing-5053272",
+        "source": "Investing.com Forex",
+        "published": "2026-11-27 10:34:10",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Crude oil markets notched weekly gains amid escalating Middle East tensions, ongoing supply risks, and Iranian maritime confrontations, while OPEC+ maintains output targets. Concurrently, US Treasury yields paused their rally and the Iranian rial weakened sharply against the dollar under intense sanctions.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "WEAKENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "NEUTRAL",
+      "key_risk": "Escalating geopolitical conflict in the Middle East threatening critical energy and maritime shipping chokepoints like the Strait of Hormuz.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Active military interceptions, dark transits, and US naval actions targeting Iranian-linked shipping in the Strait of Hormuz present an ongoing physical disruption risk to maritime supply chains.",
+      "wheat_impact": "BULLISH"
+    }
+  },
+  {
     "timestamp": "2026-11-29T03:50:55.186346+00:00",
     "total_scanned": 216,
     "flagged_count": 163,
@@ -31919,170 +32082,6 @@
       "immediate_risk": true,
       "immediate_risk_reason": "A cargo vessel was struck by a projectile in the Strait of Hormuz causing a fire and casualties, alongside a growing oil slick and severe GPS jamming affecting hundreds of vessels.",
       "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-09-24T01:31:16.558643+00:00",
-    "total_scanned": 225,
-    "flagged_count": 166,
-    "flagged_headlines": [
-      {
-        "title": "Gold steadies after selloff as oil, strong U.S. data lift Fed hike bets",
-        "link": "https://www.investing.com/news/commodities-news/gold-steadies-after-selloff-as-oil-strong-us-data-lift-fed-hike-bets-4914320",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-24 01:22:12",
-        "matched_keywords": [
-          "fed",
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil prices edge lower as Iran says it is open to diplomacy to end the war",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-edge-lower-as-iran-says-it-is-open-to-diplomacy-to-end-the-war-4914308",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-24 01:18:28",
-        "matched_keywords": [
-          "oil",
-          "war"
-        ]
-      },
-      {
-        "title": "Oil slips 1% after sharp gains amid U.S.-Iran diplomacy doubts",
-        "link": "https://www.investing.com/news/commodities-news/oil-slips-1-after-sharp-gains-amid-usiran-diplomacy-doubts-4914284",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-24 00:53:01",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Senators from both parties ask Trump to release emergency heating oil as prices surge",
-        "link": "https://www.investing.com/news/commodities-news/senators-from-both-parties-ask-trump-to-release-emergency-heating-oil-as-prices-surge-4914071",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-23 21:30:25",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Chicago wheat futures fall on hopes for Black Sea ceasefire",
-        "link": "https://www.investing.com/news/commodities-news/chicago-wheat-futures-fall-on-hopes-for-black-sea-ceasefire-93CH-4914037",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-23 21:16:11",
-        "matched_keywords": [
-          "wheat",
-          "black sea",
-          "ceasefire"
-        ]
-      },
-      {
-        "title": "ICE canola futures rise on oil strength and weaker loonie",
-        "link": "https://www.investing.com/news/commodities-news/ice-canola-futures-rise-on-oil-strength-and-weaker-loonie-93CH-4914021",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-23 21:07:53",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil halts 5-day losing run, Brent rises 4% as Iran’s president expresses defiance",
-        "link": "https://www.investing.com/news/commodities-news/oil-extends-losses-as-trump-signals-progress-in-usiran-talks-4911933",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-23 21:00:44",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Tue, 22 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement actions with former employee of Northstar Bank, former employee of American Express Travel Related Services Company, Inc., and former employee of Regions Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 18 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces termination of enforcement action with SNB Bancshares and Bank of Eufaula",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918b.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 18 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve issues FOMC statement",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 16 Sep 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "fomc"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 16 Sep 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "fomc"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces termination of enforcement actions with United Texas Bank, Quontic Bank Acquisition Corp., and Quontic Bank Holdings Corp.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260904a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 4 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with former employee of Banco Popular de Puerto Rico",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260827a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 27 Aug 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Dollar rises to nearly two-month high on firmer Fed rate hike bets, rout in bonds",
-        "link": "https://www.investing.com/news/forex-news/asia-fx-flat-dollar-creeps-higher-ahead-of-uschina-summit-4912043",
-        "source": "Investing.com Forex",
-        "published": "2026-09-23 21:31:55",
-        "matched_keywords": [
-          "fed",
-          "rate hike"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Financial markets are reacting to firmer Federal Reserve rate hike expectations and a stronger U.S. dollar, while commodity markets navigate volatile oil prices driven by shifting diplomatic signals and intense tanker activity in the Strait of Hormuz. Meanwhile, Chicago wheat futures retreated due to easing geopolitical expectations around Black Sea transit.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH",
-      "key_risk": "Escalation of geopolitical tensions in the Middle East impacting global energy supplies and freight rates.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
-      "wheat_impact": "BEARISH"
     }
   }
 ]
