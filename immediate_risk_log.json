@@ -5,11 +5,11 @@
     "reason": "Active military interceptions, dark transits, and US naval actions targeting Iranian-linked shipping in the Strait of Hormuz present an ongoing physical disruption risk to maritime supply chains.",
     "predicted_direction": "BULLISH",
     "price_at_alert": 591.0,
-    "scored": false,
-    "outcome": null,
-    "price_at_scoring": null,
-    "pct_change": null,
-    "scored_at": null
+    "scored": true,
+    "outcome": "MISS",
+    "price_at_scoring": 588.0,
+    "pct_change": -0.508,
+    "scored_at": "2026-11-30T21:38:56.751469+00:00"
   },
   {
     "alert_number": 108,
