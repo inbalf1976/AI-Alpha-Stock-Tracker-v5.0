@@ -2057,5 +2057,20 @@
     "outcome": null,
     "exit_reason": null,
     "pnl_cents": null
+  },
+  {
+    "timestamp": "2026-11-30T06:23:15.233643+02:00",
+    "direction": "UP",
+    "entry_price": 595.75,
+    "confidence": 0.5023890490760139,
+    "tier": 2,
+    "seasonal_phase": "NEUTRAL",
+    "stop_price": 583.54,
+    "target_price": 595.98,
+    "setup_direction": "UP",
+    "validated": false,
+    "outcome": null,
+    "exit_reason": null,
+    "pnl_cents": null
   }
 ]
