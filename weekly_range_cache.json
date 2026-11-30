@@ -1,76 +1,29 @@
 {
   "iso_year": 2026,
-  "iso_week": 48,
-  "frozen_at": "2026-11-27T20:26:19.674496+02:00",
-  "broken_and_regenerated": true,
+  "iso_week": 49,
+  "frozen_at": "2026-11-30T03:07:41.382354+02:00",
   "weekly": {
-    "range_low": 556.14,
-    "range_high": 571.74,
-    "range_width_pct": 2.76,
-    "bias": "DOWN",
-    "bias_pct": 50.0,
-    "confidence": 0.4,
-    "key_level": 588.86,
+    "range_low": 584.37,
+    "range_high": 600.95,
+    "range_width_pct": 2.81,
+    "bias": "UP",
+    "bias_pct": 100.0,
+    "confidence": 0.48,
+    "key_level": 588.23,
     "key_level_label": "SMA20 (nearest support)",
-    "entry": 565.5,
-    "stop": 572.52,
-    "target": 560.82,
+    "entry": 591.0,
+    "stop": 583.54,
+    "target": 595.98,
     "rr": 0.67,
-    "week_num": 48,
-    "next_week_label": "Week 48 (starting Mon Nov 23)",
+    "week_num": 49,
+    "next_week_label": "Week 49 (starting Mon Nov 30)",
     "month_label": "Pre-winter rally",
-    "hist_up_pct": 50.0,
-    "hist_avg_return": 1.76,
-    "sample_count": 4,
-    "sample_confidence_note": "moderate confidence \u2014 4 years of data",
-    "current_price": 565.5,
-    "final_call": "DOWN",
-    "history": [
-      {
-        "closed_at": "2026-11-23T10:53:04.595247+02:00",
-        "entry": 574.25,
-        "stop": 566.69,
-        "target": 579.29,
-        "final_call": "UP",
-        "outcome": "WIN",
-        "price_at_close": 590.0
-      },
-      {
-        "closed_at": "2026-11-24T09:01:08.748514+02:00",
-        "entry": 590.0,
-        "stop": 582.48,
-        "target": 595.02,
-        "final_call": "UP",
-        "outcome": "WIN",
-        "price_at_close": 595.75
-      },
-      {
-        "closed_at": "2026-11-25T07:32:52.938202+02:00",
-        "entry": 595.75,
-        "stop": 588.9,
-        "target": 600.31,
-        "final_call": "UP",
-        "outcome": "LOSS",
-        "price_at_close": 582.75
-      },
-      {
-        "closed_at": "2026-11-26T07:14:56.848595+02:00",
-        "entry": 582.75,
-        "stop": 589.53,
-        "target": 578.23,
-        "final_call": "DOWN",
-        "outcome": "WIN",
-        "price_at_close": 587.5
-      },
-      {
-        "closed_at": "2026-11-27T20:26:19.674488+02:00",
-        "entry": 587.5,
-        "stop": 594.66,
-        "target": 582.73,
-        "final_call": "DOWN",
-        "outcome": "WIN",
-        "price_at_close": 565.5
-      }
-    ]
+    "hist_up_pct": 100.0,
+    "hist_avg_return": 1.84,
+    "sample_count": 3,
+    "sample_confidence_note": "LOW CONFIDENCE \u2014 only 3 years of data",
+    "current_price": 591.0,
+    "final_call": "UP",
+    "history": []
   }
 }
