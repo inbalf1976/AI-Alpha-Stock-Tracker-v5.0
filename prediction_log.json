@@ -1999,15 +1999,16 @@
     "stop_price": 588.9,
     "target_price": 600.31,
     "setup_direction": "UP",
-    "validated": false,
-    "outcome": null,
-    "exit_reason": null,
-    "pnl_cents": null,
+    "validated": true,
+    "outcome": "LOSS",
+    "exit_reason": "stop_hit",
+    "pnl_cents": -8.83,
     "direction_scored": true,
     "direction_correct": false,
     "direction_check_date": "2026-11-25",
     "direction_basis": "same_day_close_vs_open",
-    "direction_correct_vs_entry": false
+    "direction_correct_vs_entry": false,
+    "scoring_method": "legacy_synthetic_setup_unusable"
   },
   {
     "timestamp": "2026-11-25T03:06:54.802162+02:00",
@@ -2019,13 +2020,14 @@
     "stop_price": 588.9,
     "target_price": 600.31,
     "setup_direction": "UP",
-    "validated": false,
-    "outcome": null,
-    "exit_reason": null,
-    "pnl_cents": null,
+    "validated": true,
+    "outcome": "LOSS",
+    "exit_reason": "stop_hit",
+    "pnl_cents": -8.83,
     "direction_scored": true,
     "direction_correct": null,
-    "direction_check_date": null
+    "direction_check_date": null,
+    "scoring_method": "legacy_synthetic_setup_unusable"
   },
   {
     "timestamp": "2026-11-26T03:06:56.252598+02:00",
