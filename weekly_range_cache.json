@@ -1,20 +1,20 @@
 {
   "iso_year": 2026,
   "iso_week": 49,
-  "frozen_at": "2026-12-01T03:06:53.457341+02:00",
+  "frozen_at": "2026-12-01T05:59:07.222828+02:00",
   "broken_and_regenerated": true,
   "weekly": {
-    "range_low": 581.71,
-    "range_high": 597.44,
-    "range_width_pct": 2.68,
+    "range_low": 591.54,
+    "range_high": 607.06,
+    "range_width_pct": 2.6,
     "bias": "UP",
     "bias_pct": 75.0,
     "confidence": 0.52,
-    "key_level": 586.23,
+    "key_level": 586.71,
     "key_level_label": "SMA20 (nearest support)",
-    "entry": 588.0,
-    "stop": 580.92,
-    "target": 592.72,
+    "entry": 597.75,
+    "stop": 590.77,
+    "target": 602.41,
     "rr": 0.67,
     "week_num": 49,
     "next_week_label": "Week 49 (starting Mon Nov 30)",
@@ -23,7 +23,7 @@
     "hist_avg_return": 1.38,
     "sample_count": 4,
     "sample_confidence_note": "moderate confidence \u2014 4 years of data",
-    "current_price": 588.0,
+    "current_price": 597.75,
     "final_call": "UP",
     "history": [
       {
@@ -43,6 +43,15 @@
         "final_call": "DOWN",
         "outcome": "LOSS",
         "price_at_close": 588.0
+      },
+      {
+        "closed_at": "2026-12-01T05:59:07.222822+02:00",
+        "entry": 588.0,
+        "stop": 580.92,
+        "target": 592.72,
+        "final_call": "UP",
+        "outcome": "WIN",
+        "price_at_close": 597.75
       }
     ]
   }
