@@ -556,5 +556,14 @@
     "old_stop": 583.54,
     "old_target": 595.98,
     "reason": "price 566c broke past stop (LOSS)"
+  },
+  {
+    "iso_key": "2026-W49",
+    "broken_at": "2026-12-01T03:06:53.456252+02:00",
+    "price_at_break": 588.0,
+    "old_range": "557-573",
+    "old_stop": 573.45,
+    "old_target": 561.86,
+    "reason": "price 588c broke past stop (LOSS)"
   }
 ]
