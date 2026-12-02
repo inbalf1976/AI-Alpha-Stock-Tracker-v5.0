@@ -1035,6 +1035,114 @@ def resolve_previous_setups(state, intraday):
     return resolved_count
 
 
+def resolve_spike_trades(state, intraday, max_hours=24):
+    """Grade the SPIKE trade_setup (spike direction, 8/8 stop/target) on its own.
+
+    resolve_previous_setups() only grades the main SHORT setup, so a logged
+    WIN/LOSS says nothing about whether the spike direction was right. This
+    writes separate fields (spike_outcome, spike_resolved_at, spike_mfe,
+    spike_mae, spike_close_move) and never touches 'outcome', so profile
+    learning and the ML shadow model are unchanged.
+
+    Market entry at the alert price (no fill wait). Same-bar stop+target ->
+    AMBIGUOUS. No hit within max_hours -> EXPIRED (spike_close_move is the
+    signed move at the last bar inside the window).
+    """
+    if intraday is None or intraday.empty:
+        return 0
+    df = intraday.copy()
+    df.index = chicago_index(df)
+    df = df.sort_index()
+    graded = 0
+    for setup in state.get("setups", []):
+        if setup.get("spike_outcome") not in (None, "PENDING"):
+            continue
+        ts = (setup.get("spike_watch") or {}).get("trade_setup")
+        if not ts or ts.get("direction") not in ("UP", "DOWN"):
+            continue
+        created = _setup_created_time(setup)
+        if created is None:
+            continue
+        entry = _safe_float(ts.get("entry"), np.nan)
+        stop = _safe_float(ts.get("stop"), np.nan)
+        target = _safe_float(ts.get("target"), np.nan)
+        if not np.isfinite(entry) or not np.isfinite(stop) or not np.isfinite(target):
+            continue
+        up = ts["direction"] == "UP"
+        window_end = created + timedelta(hours=max_hours)
+        future = df.loc[(df.index > created) & (df.index <= window_end)]
+        if future.empty:
+            continue
+        # No data near the alert (e.g. older than the 15m history window).
+        if (future.index[0] - created) > timedelta(hours=2):
+            setup["spike_outcome"] = "NO_DATA"
+            graded += 1
+            continue
+        outcome = None
+        res_time = None
+        max_fav = 0.0
+        max_adv = 0.0
+        last_close = entry
+        for bar_ts, bar in future.iterrows():
+            high = _safe_float(bar.get("High"), np.nan)
+            low = _safe_float(bar.get("Low"), np.nan)
+            if not np.isfinite(high) or not np.isfinite(low):
+                continue
+            last_close = _safe_float(bar.get("Close"), last_close)
+            fav = (high - entry) if up else (entry - low)
+            adv = (entry - low) if up else (high - entry)
+            max_fav = max(max_fav, fav)
+            max_adv = max(max_adv, adv)
+            hit_t = (high >= target) if up else (low <= target)
+            hit_s = (low <= stop) if up else (high >= stop)
+            if hit_t and hit_s:
+                outcome, res_time = "AMBIGUOUS", bar_ts
+                break
+            if hit_t:
+                outcome, res_time = "WIN", bar_ts
+                break
+            if hit_s:
+                outcome, res_time = "LOSS", bar_ts
+                break
+        if outcome is None:
+            # Only expire once data past the window exists; otherwise keep waiting.
+            if df.index[-1] < window_end:
+                continue
+            outcome, res_time = "EXPIRED", future.index[-1]
+        setup["spike_outcome"] = outcome
+        setup["spike_resolved_at"] = res_time.isoformat()
+        setup["spike_mfe"] = round(float(max_fav), 4)
+        setup["spike_mae"] = round(float(max_adv), 4)
+        move = (last_close - entry) * (1 if up else -1)
+        setup["spike_close_move"] = round(float(move), 4)
+        graded += 1
+    return graded
+
+
+def spike_outcome_summary(state):
+    """One-line-per-direction hit rate for graded spike trades. First alert per
+    day+direction only, so repeated alerts in one move are not counted twice."""
+    seen = set()
+    rows = []
+    for s in state.get("setups", []):
+        o = s.get("spike_outcome")
+        ts = (s.get("spike_watch") or {}).get("trade_setup")
+        if o not in ("WIN", "LOSS", "AMBIGUOUS", "EXPIRED") or not ts:
+            continue
+        key = (s.get("date"), ts.get("direction"))
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append((ts["direction"], o))
+    lines = []
+    for d in ("UP", "DOWN"):
+        r = [o for dd, o in rows if dd == d]
+        w, l = r.count("WIN"), r.count("LOSS")
+        wr = f"{100.0 * w / (w + l):.0f}%" if (w + l) else "n/a"
+        lines.append(f"{d}: n={len(r)} WIN={w} LOSS={l} AMBIG={r.count('AMBIGUOUS')} EXPIRED={r.count('EXPIRED')} win_rate(W/(W+L))={wr}")
+    return lines
+
+
 def _completed_setups(state):
     return [
         s for s in state.get("setups", [])
@@ -1286,6 +1394,10 @@ def main():
 
     resolved = resolve_previous_setups(state, intraday)
     print(f"Resolved {resolved} previous setup(s).")
+    spike_graded = resolve_spike_trades(state, intraday)
+    print(f"Graded {spike_graded} spike trade(s).")
+    for line in spike_outcome_summary(state):
+        print(f"SPIKE RESULT | {line}")
 
     # Premarket / early-session spike warning. This path intentionally does
     # not create a trade setup or learning sample. Excludes resolve_only:
