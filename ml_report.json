@@ -1,13 +1,13 @@
 {
   "version": 5,
   "shadow_only": true,
-  "samples": 59,
+  "samples": 63,
   "wins": 19,
-  "losses": 40,
-  "ready": false,
-  "model": null,
-  "brier_score": null,
-  "log_loss": null,
-  "accuracy": null,
-  "reason": "minimum sample/class guardrail not met"
+  "losses": 44,
+  "ready": true,
+  "model": "LogisticRegression",
+  "brier_score": 0.309329,
+  "log_loss": 1.330146,
+  "accuracy": 0.7,
+  "test_samples": 20
 }
