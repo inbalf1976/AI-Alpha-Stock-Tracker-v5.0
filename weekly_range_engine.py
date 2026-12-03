@@ -69,19 +69,20 @@ ORDER_ODDS_MAX_GAP_PCT  = 2.5     # skip windows with a bar-to-bar jump (contrac
 _ORDER_ODDS_CACHE = {}
 
 
-def order_odds_line(entry, stop, target, archive_path=None):
+def order_odds_pct(entry, stop, target, archive_path=None):
+    """TARGET-first percentage (int) for this setup, or None. Same number the alert shows."""
     try:
         from pathlib import Path
         entry, stop, target = float(entry), float(stop), float(target)
         up = stop < entry < target
         down = target < entry < stop
         if not (up or down):
-            return ""                         # stop/target on the wrong side of entry
+            return None                         # stop/target on the wrong side of entry
         stop_d, tgt_d = abs(entry - stop), abs(target - entry)
 
         path = Path(archive_path) if archive_path else Path(__file__).resolve().parent / "zw_hourly_archive.csv"
         if not path.exists():
-            return ""
+            return None
         key = (str(path), path.stat().st_mtime)
         if key not in _ORDER_ODDS_CACHE:
             df = pd.read_csv(path, parse_dates=["Datetime_UTC"]).dropna(subset=["Open", "High", "Low", "Close"])
@@ -121,12 +122,18 @@ def order_odds_line(entry, stop, target, archive_path=None):
                     s_first += 1
         n = t_first + s_first
         if n < ORDER_ODDS_MIN_RESOLVED:
-            return ""
-        p_t = round(100.0 * t_first / n)
-        return f"Order odds: TARGET first ~{p_t}% / STOP first ~{100 - p_t}% (history, same distances)\n"
+            return None
+        return int(round(100.0 * t_first / n))
     except Exception as e:                    # never let this line break an alert
-        print(f"  order_odds_line skipped: {e}")
+        print(f"  order_odds_pct skipped: {e}")
+        return None
+
+
+def order_odds_line(entry, stop, target, archive_path=None):
+    p_t = order_odds_pct(entry, stop, target, archive_path)
+    if p_t is None:
         return ""
+    return f"Order odds: TARGET first ~{p_t}% / STOP first ~{100 - p_t}% (history, same distances)\n"
 
 
 class WeeklyRangeEngine:
