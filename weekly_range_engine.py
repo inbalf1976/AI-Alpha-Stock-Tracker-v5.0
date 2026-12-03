@@ -566,7 +566,14 @@ class WeeklyRangeEngine:
         monthly_high = min(current_price + max_move, max(cumulative_low,  cumulative_high))
 
         if cost_floor_cents and monthly_low < cost_floor_cents:
-            monthly_low = cost_floor_cents * 0.99
+            # UPDATED 2026-12-03: real bug — with price 587c and cost floor ~640c the floor
+            # clamp lifted the LOW to 634 while the HIGH stayed 617 (an upside-down range
+            # sitting 47c above price), so the monthly range "breached" on every run and
+            # re-froze every time. Only apply the floor when it keeps the range valid
+            # (the floor-based low must stay below the high); otherwise keep the model's low.
+            floor_low = cost_floor_cents * 0.99
+            if floor_low < monthly_high:
+                monthly_low = floor_low
 
         bias = 'UP' if avg_monthly_ret > 0.005 else 'DOWN' if avg_monthly_ret < -0.005 else 'NEUTRAL'
 
