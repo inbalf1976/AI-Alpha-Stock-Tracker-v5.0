@@ -56,6 +56,79 @@ from zoneinfo import ZoneInfo
 IL = ZoneInfo("Asia/Jerusalem")
 
 
+# ── ORDER ODDS (added 2026-12-03) ────────────────────────────────────────────
+# "Which comes first, TARGET or STOP?" for the setup's own distances, measured
+# on the real hourly ZW history in zw_hourly_archive.csv. This is a BASE RATE
+# for those distances, NOT a forecast: both sides (BUY and SELL geometry) are
+# pooled so the market's drift over the sample does not leak in. Fail-soft: any
+# problem (missing file, too little data, invalid setup) returns "" and the
+# alert is sent exactly as before.
+ORDER_ODDS_HORIZON_BARS = 95      # ~5 trading days of hourly bars
+ORDER_ODDS_MIN_RESOLVED = 150     # fewer resolved windows than this -> no line
+ORDER_ODDS_MAX_GAP_PCT  = 2.5     # skip windows with a bar-to-bar jump (contract roll)
+_ORDER_ODDS_CACHE = {}
+
+
+def order_odds_line(entry, stop, target, archive_path=None):
+    try:
+        from pathlib import Path
+        entry, stop, target = float(entry), float(stop), float(target)
+        up = stop < entry < target
+        down = target < entry < stop
+        if not (up or down):
+            return ""                         # stop/target on the wrong side of entry
+        stop_d, tgt_d = abs(entry - stop), abs(target - entry)
+
+        path = Path(archive_path) if archive_path else Path(__file__).resolve().parent / "zw_hourly_archive.csv"
+        if not path.exists():
+            return ""
+        key = (str(path), path.stat().st_mtime)
+        if key not in _ORDER_ODDS_CACHE:
+            df = pd.read_csv(path, parse_dates=["Datetime_UTC"]).dropna(subset=["Open", "High", "Low", "Close"])
+            df = df.set_index("Datetime_UTC").sort_index()
+            idx = df.index.tz_convert("America/Chicago") if df.index.tz is not None else df.index
+            _ORDER_ODDS_CACHE.clear()
+            _ORDER_ODDS_CACHE[key] = (
+                df["Open"].to_numpy(float), df["High"].to_numpy(float),
+                df["Low"].to_numpy(float), df["Close"].to_numpy(float),
+                np.flatnonzero((idx.hour == 19) & (idx.minute == 0)),   # Globex open = 03:00 IL (winter)
+            )
+        o, h, l, c, starts = _ORDER_ODDS_CACHE[key]
+
+        gaps = np.abs(o[1:] / c[:-1] - 1.0) * 100.0
+        bad_gap = np.concatenate([[False], gaps > ORDER_ODDS_MAX_GAP_PCT])
+        t_first = s_first = 0
+        for i in starts:
+            j = i + ORDER_ODDS_HORIZON_BARS
+            if j > len(o) or bad_gap[i + 1:j].any():
+                continue
+            e = o[i]
+            for side in (1, -1):              # pooled: BUY geometry and SELL geometry
+                hi, lo = h[i:j], l[i:j]
+                if side == 1:
+                    t_hit, s_hit = hi >= e + tgt_d, lo <= e - stop_d
+                else:
+                    t_hit, s_hit = lo <= e - tgt_d, hi >= e + stop_d
+                ti = int(np.argmax(t_hit)) if t_hit.any() else None
+                si = int(np.argmax(s_hit)) if s_hit.any() else None
+                if ti is None and si is None:
+                    continue
+                if ti is not None and si is not None and ti == si:
+                    continue                  # both inside one hourly bar: order unknown
+                if si is None or (ti is not None and ti < si):
+                    t_first += 1
+                else:
+                    s_first += 1
+        n = t_first + s_first
+        if n < ORDER_ODDS_MIN_RESOLVED:
+            return ""
+        p_t = round(100.0 * t_first / n)
+        return f"Order odds: TARGET first ~{p_t}% / STOP first ~{100 - p_t}% (history, same distances)\n"
+    except Exception as e:                    # never let this line break an alert
+        print(f"  order_odds_line skipped: {e}")
+        return ""
+
+
 class WeeklyRangeEngine:
     """
     Predicts next week's wheat price range using historical patterns.
@@ -641,6 +714,7 @@ class WeeklyRangeEngine:
                 f"Stop:   {weekly['stop']:.0f}c\n"
                 f"Target: {weekly['target']:.0f}c\n"
                 f"R:R = {weekly['rr']:.1f}:1\n"
+                f"{order_odds_line(weekly['entry'], weekly['stop'], weekly['target'])}"
             )
         else:
             trade_setup_block = (
