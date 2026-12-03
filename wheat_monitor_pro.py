@@ -113,6 +113,12 @@ EXCLUDE_YEARS   = [2022]
 # etc.) rather than trusted silently.
 LIVE_PRICE_SANITY_PCT = 0.04  # 4%
 
+# ADDED 2026-12-03 (contract-roll fix): ZW=F's DAILY bars can come from a different contract than the
+# front-month the live quote uses (Dec ZWZ26 vs Mar ZWH27: ~30c / ~5-6% apart). A daily bar that disagrees
+# with the front-month contract's bar for the same date by more than this is treated as the wrong contract.
+ROLL_ALIGN_THRESHOLD_PCT = 0.02
+ROLL_ALIGN_MAX_SESSIONS  = 25     # only the most recent daily bars are ever touched
+
 # ── LIVE PRICE FETCH ──────────────────────────────────────────────────────────
 
 def get_live_price(ticker=TICKER):
@@ -1498,6 +1504,64 @@ def get_accurate_volume():
     return None, False
 
 
+def align_daily_to_front_month(df_raw, front_ticker=None):
+    """
+    ADDED 2026-12-03 — real incident: the live quote comes from the front-month
+    contract (ZWH27.CBT, 597c) but ZW=F's daily bars were still on the dying
+    December contract (last close 564.50c, volume 39). The 4% live-price sanity
+    check then REJECTED the correct live price, the monitor used 564.50c, the
+    daily-CLOSE plan-break check saw "price broke past stop (LOSS)" and the weekly
+    plan flipped between ~564 (DOWN) and ~595 (UP) several times a day.
+
+    Fix: for the most recent daily bars, compare ZW=F's close with the SAME
+    DATE's close on the front-month contract. Where they disagree by more than
+    ROLL_ALIGN_THRESHOLD_PCT, replace that bar's Open/High/Low/Close/Volume with
+    the front-month contract's bar, so the price check and the stop/target break
+    check use the same contract as the live price. Older bars are never touched
+    (no back-adjustment). Fail-soft: any problem returns df_raw unchanged.
+
+    Returns (df, list_of_replaced_dates).
+    """
+    try:
+        front = front_ticker or get_front_month_ticker()
+        if front == TICKER:
+            return df_raw, []
+        fdf = yf.Ticker(front).history(period='3mo', interval='1d', auto_adjust=False)
+        if fdf is None or fdf.empty:
+            print(f"   Roll check skipped: no daily data for {front}")
+            return df_raw, []
+        if 'Volume' in fdf.columns:
+            fdf = fdf[fdf['Volume'] > 0]
+        fdf = fdf.dropna(subset=['Close'])
+        by_date = {ts.date(): row for ts, row in fdf.iterrows()}
+
+        out = df_raw.copy()
+        replaced = []
+        for ts in out.index[-ROLL_ALIGN_MAX_SESSIONS:]:
+            row = by_date.get(ts.date())
+            if row is None:
+                continue
+            zw_close = float(out.at[ts, 'Close'])
+            fc = float(row['Close'])
+            if zw_close <= 0 or fc <= 0:
+                continue
+            if abs(zw_close - fc) / fc > ROLL_ALIGN_THRESHOLD_PCT:
+                for col in ('Open', 'High', 'Low', 'Close', 'Volume'):
+                    if col in out.columns and col in row.index:
+                        out.at[ts, col] = float(row[col])
+                replaced.append(ts.date())
+        if replaced:
+            print(f"   ⚠️ ROLL ALIGN: {len(replaced)} daily bar(s) of {TICKER} disagreed >"
+                  f"{ROLL_ALIGN_THRESHOLD_PCT:.0%} with {front} and were replaced with {front} bars "
+                  f"({replaced[0]} .. {replaced[-1]}); last close now {float(out['Close'].iloc[-1]):.2f}c")
+        else:
+            print(f"   Roll check: {TICKER} daily bars agree with {front}")
+        return out, replaced
+    except Exception as e:
+        print(f"   Roll check skipped (kept {TICKER} bars unchanged): {e}")
+        return df_raw, []
+
+
 def get_volume_signal(df):
     """
     UPDATED 2026-07-10/11: the Vol: Xx display now uses accurate,
@@ -1796,6 +1860,9 @@ def main():
 
     if df_raw.index[-1].date() == datetime.now(IL).date():
         df_raw = df_raw.iloc[:-1]
+
+    # ADDED 2026-12-03: keep the recent daily bars on the SAME contract as the live quote (see function).
+    df_raw, _roll_replaced = align_daily_to_front_month(df_raw)
 
     last_candle_date  = df_raw.index[-1].date()
     today_date        = datetime.now(IL).date()
