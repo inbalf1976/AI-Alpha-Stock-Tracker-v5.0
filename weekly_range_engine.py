@@ -129,11 +129,15 @@ def order_odds_pct(entry, stop, target, archive_path=None):
         return None
 
 
-def order_odds_line(entry, stop, target, archive_path=None):
-    p_t = order_odds_pct(entry, stop, target, archive_path)
+def order_odds_line(entry, stop, target, archive_path=None, now_price=None):
+    """Alert line. With now_price (the live price) the odds are measured from TODAY's price to the
+    frozen stop/target, so the % updates every day as price moves; without it, from the plan entry."""
+    start = now_price if now_price is not None else entry
+    p_t = order_odds_pct(start, stop, target, archive_path)
     if p_t is None:
         return ""
-    return f"Order odds: TARGET first ~{p_t}% / STOP first ~{100 - p_t}% (history, same distances)\n"
+    where = f" (from {float(start):.0f}c now)" if now_price is not None else ""
+    return f"Order odds{where}: TARGET first ~{p_t}% / STOP first ~{100 - p_t}% (history, same distances)\n"
 
 
 class WeeklyRangeEngine:
@@ -721,7 +725,7 @@ class WeeklyRangeEngine:
                 f"Stop:   {weekly['stop']:.0f}c\n"
                 f"Target: {weekly['target']:.0f}c\n"
                 f"R:R = {weekly['rr']:.1f}:1\n"
-                f"{order_odds_line(weekly['entry'], weekly['stop'], weekly['target'])}"
+                f"{order_odds_line(weekly['entry'], weekly['stop'], weekly['target'], now_price=current_price)}"
             )
         else:
             trade_setup_block = (
