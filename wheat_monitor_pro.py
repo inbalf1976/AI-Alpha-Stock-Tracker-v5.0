@@ -1705,7 +1705,7 @@ def weekly_stop_warning(weekly, price, threshold_pct=NEAR_STOP_WARN_PCT):
 
 def log_prediction(direction, price, confidence, tier, seasonal_phase,
                     stop_price=None, target_price=None, setup_direction=None,
-                    plan_entry=None, order_odds_target_first_pct=None):
+                    plan_entry=None, order_odds_target_first_pct=None, odds_entry=None):
     """
     UPDATED 2026-09-03, real fix: previously only logged entry_price and
     left it to score_predictions.py to invent its own synthetic stop/
@@ -1746,6 +1746,8 @@ def log_prediction(direction, price, confidence, tier, seasonal_phase,
         # plan_entry is the frozen weekly-plan entry the odds were computed from (entry_price is the live price).
         'plan_entry':     plan_entry,
         'order_odds_target_first_pct': order_odds_target_first_pct,
+        # odds_entry = the live price the odds were measured from (updated 2026-12-03: odds now move daily with price)
+        'odds_entry':     odds_entry,
         'validated':      False,
         'outcome':        None,
         'exit_reason':    None,
@@ -2178,14 +2180,15 @@ def main():
         elif tier > 0:
             try:
                 from weekly_range_engine import order_odds_pct
-                _odds_pct = order_odds_pct(weekly.get('entry'), weekly.get('stop'), weekly.get('target'))
+                _odds_pct = order_odds_pct(current_price, weekly.get('stop'), weekly.get('target'))
             except Exception as _e:
                 print(f"   Order odds not stored: {_e}")
                 _odds_pct = None
             log_prediction(direction, current_price, pred['confidence'], tier, s_phase['phase'],
                            stop_price=weekly.get('stop'), target_price=weekly.get('target'),
                            setup_direction=weekly.get('final_call'),
-                           plan_entry=weekly.get('entry'), order_odds_target_first_pct=_odds_pct)
+                           plan_entry=weekly.get('entry'), order_odds_target_first_pct=_odds_pct,
+                           odds_entry=current_price)
         else:
             print("   Tier 0 — alert sent for visibility, NOT logged as a tracked prediction.")
     else:
