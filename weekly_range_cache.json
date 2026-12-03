@@ -1,30 +1,30 @@
 {
   "iso_year": 2026,
   "iso_week": 49,
-  "frozen_at": "2026-12-03T00:39:17.145706+02:00",
+  "frozen_at": "2026-12-03T08:04:36.956835+02:00",
   "broken_and_regenerated": true,
   "weekly": {
-    "range_low": 587.21,
-    "range_high": 606.06,
-    "range_width_pct": 3.17,
-    "bias": "UP",
-    "bias_pct": 100.0,
+    "range_low": 555.96,
+    "range_high": 570.19,
+    "range_width_pct": 2.52,
+    "bias": "DOWN",
+    "bias_pct": 0.0,
     "confidence": 0.64,
-    "key_level": 582.5,
+    "key_level": 580.99,
     "key_level_label": "SMA20 (nearest support)",
-    "entry": 594.75,
-    "stop": 586.27,
-    "target": 600.4,
+    "entry": 564.5,
+    "stop": 570.91,
+    "target": 560.23,
     "rr": 0.67,
     "week_num": 49,
     "next_week_label": "Week 49 (starting Mon Nov 30)",
     "month_label": "Pre-winter rally",
     "hist_up_pct": 100.0,
-    "hist_avg_return": 2.91,
+    "hist_avg_return": 1.56,
     "sample_count": 4,
     "sample_confidence_note": "moderate confidence \u2014 4 years of data",
-    "current_price": 594.75,
-    "final_call": "UP",
+    "current_price": 564.5,
+    "final_call": "DOWN",
     "history": [
       {
         "closed_at": "2026-11-30T11:45:05.826970+02:00",
@@ -88,6 +88,15 @@
         "final_call": "DOWN",
         "outcome": "LOSS",
         "price_at_close": 594.75
+      },
+      {
+        "closed_at": "2026-12-03T08:04:36.956830+02:00",
+        "entry": 594.75,
+        "stop": 586.27,
+        "target": 600.4,
+        "final_call": "UP",
+        "outcome": "LOSS",
+        "price_at_close": 564.5
       }
     ]
   }
