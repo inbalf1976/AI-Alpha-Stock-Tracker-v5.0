@@ -565,5 +565,12 @@
     "price_at_break": 594.75,
     "old_range": "609-634",
     "reason": "price 595c broke below monthly low 609c"
+  },
+  {
+    "month_key": "2026-12",
+    "broken_at": "2026-12-03T08:22:42.102737+02:00",
+    "price_at_break": 564.5,
+    "old_range": "609-634",
+    "reason": "price 564c broke below monthly low 609c"
   }
 ]
