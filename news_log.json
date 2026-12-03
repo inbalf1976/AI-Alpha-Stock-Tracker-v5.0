@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2026-12-03T15:57:20.690048+00:00",
+    "total_scanned": 224,
+    "flagged_count": 155,
+    "flagged_headlines": [
+      {
+        "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+        "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Thu, 03 Dec 2026 15:09:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+        "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Thu, 03 Dec 2026 13:53:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+        "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Thu, 03 Dec 2026 13:45:00 GMT",
+        "matched_keywords": [
+          "harvest"
+        ]
+      },
+      {
+        "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674",
+        "source": "Investing.com Forex",
+        "published": "2026-12-03 13:36:34",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength",
+        "link": "https://www.investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679",
+        "source": "Investing.com Forex",
+        "published": "2026-12-02 13:38:10",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
+        "link": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456",
+        "source": "Investing.com Forex",
+        "published": "2026-12-02 13:26:25",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
+        "link": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566",
+        "source": "Investing.com Forex",
+        "published": "2026-12-01 22:26:34",
+        "matched_keywords": [
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "Oil falls amid thin trading; Middle East tensions sustain supply concerns",
+        "link": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-03 14:17:02",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Gold surges as AI security warnings fuel haven demand; U.S. jobs data ahead",
+        "link": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-03 14:15:37",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks",
+        "link": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-03 12:24:37",
+        "matched_keywords": [
+          "ppi",
+          "oil",
+          "shipping"
+        ]
+      },
+      {
+        "title": "Oil extends December rally to a second straight day as Hormuz tanker attacks rise",
+        "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-02 22:17:21",
+        "matched_keywords": [
+          "oil",
+          "hormuz"
+        ]
+      },
+      {
+        "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+        "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-02 20:36:33",
+        "matched_keywords": [
+          "ppi",
+          "oil",
+          "shipping"
+        ]
+      },
+      {
+        "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+        "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+        "source": "CNBC Economy",
+        "published": "Tue, 01 Dec 2026 11:23:18 GMT",
+        "matched_keywords": [
+          "rate hike",
+          "inflation"
+        ]
+      },
+      {
+        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+        "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 30 Nov 2026 11:06:32 GMT",
+        "matched_keywords": [
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are navigating heightened geopolitical tensions in the Middle East—highlighted by tanker attacks near the Strait of Hormuz—which continue to drive safe-haven demand into gold and keep oil markets volatile. Meanwhile, U.S. Treasury yields remain elevated above 5% on strong economic data, though tech fatigue and easing yields recently drew some safe-haven bids.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "NEUTRAL",
+      "key_risk": "Escalation of maritime attacks in the Strait of Hormuz threatening global energy and supply chain stability.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Active reports of maritime attacks and vessel strikes near Khasab and the Strait of Hormuz present an ongoing physical threat to critical shipping chokepoints.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-03T10:37:07.771470+00:00",
     "total_scanned": 225,
     "flagged_count": 162,
@@ -31917,168 +32081,6 @@
       "wheat_impact_category": "other_fundamental",
       "usd_ils_impact": "BULLISH",
       "key_risk": "Escalating energy costs feeding broader supply-chain inflation and aggressive central bank monetary tightening.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-09-28T01:48:14.953139+00:00",
-    "total_scanned": 215,
-    "flagged_count": 151,
-    "flagged_headlines": [
-      {
-        "title": "Bond rout in shorter-term maturities eases up, but U.S. yields end week with gains",
-        "link": "https://www.investing.com/news/forex-news/us-10year-yield-climbs-for-6-straight-week-as-bond-rout-deepens-4916837",
-        "source": "Investing.com Forex",
-        "published": "2026-09-25 21:26:50",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "UBS sees dollar-franc support from yield gap after SNB meeting",
-        "link": "https://www.investing.com/news/forex-news/ubs-sees-dollarfranc-support-from-yield-gap-after-snb-meeting-93CH-4916919",
-        "source": "Investing.com Forex",
-        "published": "2026-09-25 08:51:49",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "U.S. 30-yr Treasury yield ends at highest level since 2004 as bond rout deepens",
-        "link": "https://www.investing.com/news/forex-news/euro-yields-jump-as-robust-pmi-prints-strengthen-case-for-further-ecb-hikes-4914499",
-        "source": "Investing.com Forex",
-        "published": "2026-09-24 21:40:41",
-        "matched_keywords": [
-          "yield",
-          "treasury"
-        ]
-      },
-      {
-        "title": "Mideast oil exports rebound in September as Saudi Arabia boosts shipments",
-        "link": "https://www.investing.com/news/commodities-news/mideast-oil-exports-rebound-in-september-as-saudi-arabia-boosts-shipments-4919216",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-28 00:24:27",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil rebounds after Trump rejects Iran peace deal",
-        "link": "https://www.investing.com/news/commodities-news/oil-rebounds-after-trump-rejects-iran-peace-deal-4919183",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-27 22:18:25",
-        "matched_keywords": [
-          "oil",
-          "peace deal"
-        ]
-      },
-      {
-        "title": "EU warns of energy price crisis, urges gas demand cuts - Bloomberg",
-        "link": "https://www.investing.com/news/commodities-news/eu-warns-of-energy-price-crisis-urges-gas-demand-cuts--bloomberg-4918563",
-        "source": "Investing.com Commodities",
-        "published": "2026-09-26 11:52:40",
-        "matched_keywords": [
-          "war",
-          "warns of"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with former employee of Sandy Spring Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Tue, 22 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement actions with former employee of Northstar Bank, former employee of American Express Travel Related Services Company, Inc., and former employee of Regions Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 18 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces termination of enforcement action with SNB Bancshares and Bank of Eufaula",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918b.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 18 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve issues FOMC statement",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 16 Sep 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "fomc"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 16 Sep 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "fomc"
-        ]
-      },
-      {
-        "title": "Project - ars.usda.gov",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUFJjVTRTbGd4X3ZTVjhibG1JMmt1NlhmVDVJalhHQVBsSGkwOE8xcWFyMlhvTlB0YjAyb0JDb09rZTZSeFNQTldhZVRfNERkWGFFWmF1R3dEcDRmVjYtaGViaHZfWkk?oc=5",
-        "source": "USDA News",
-        "published": "Thu, 17 Sep 2026 02:43:10 GMT",
-        "matched_keywords": [
-          "usda"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets are reacting to a deeper bond rout pushing U.S. yields to multi-year highs and renewed Middle Eastern geopolitical tensions following Houthi strikes on Saudi energy infrastructure and rejected peace talks. Meanwhile, energy markets remain on edge as European officials warn of an impending gas crisis and shipping data shows volatile crude and LNG transit flows through key chokepoints like Hormuz.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH",
-      "key_risk": "Escalating Middle Eastern military conflicts threatening major energy supply lines and broader macroeconomic stability through surging global bond yields.",
       "headline_overstated": false,
       "headline_vs_article_note": "",
       "immediate_risk": false,
