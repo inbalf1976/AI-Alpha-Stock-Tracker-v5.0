@@ -73,11 +73,37 @@ SCORING_WINDOW_HOURS = 24        # how long to wait before scoring an event
 DIRECTION_NOISE_THRESHOLD_PCT = 0.3   # moves smaller than this are FLAT, not HIT/MISS
 
 
+# Added 2026-12-04 — real incident: around the Dec/Mar wheat roll ZW=F reported the old December
+# contract (~565-575c) while the live front month traded ~591c. Two scored alerts used such a price
+# and got a wrong HIT/MISS. They are kept in the log but excluded from the hit rate (UNSCOREABLE
+# is already excluded by summary()). Applied in code so the log file is never overwritten wholesale.
+# Keys are alert_timestamp in UTC to the minute (11-20 19:13 IL = 17:13 UTC, 11-26 20:37 IL = 18:37 UTC).
+KNOWN_WRONG_PRICE_ALERTS = {
+    "2026-11-20T17:13": "scored on a Saturday at 574.25 (wrong contract; true Friday close ~592) - real move ~0, not a HIT",
+    "2026-11-26T18:37": "alert price 565.50 was recorded on a holiday on the wrong contract (true ~587-591) - real move ~0, not a MISS",
+}
+EXCLUDED_WRONG_PRICE = "UNSCOREABLE (excluded: wrong-contract price)"
+
+
+def _apply_known_price_exclusions(entries):
+    for e in entries:
+        try:
+            key = datetime.fromisoformat(str(e.get("alert_timestamp"))).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+        except Exception:
+            continue
+        reason = KNOWN_WRONG_PRICE_ALERTS.get(key)
+        if reason and e.get("outcome") != EXCLUDED_WRONG_PRICE:
+            e["outcome_before_exclusion"] = e.get("outcome")
+            e["outcome"] = EXCLUDED_WRONG_PRICE
+            e["excluded_reason"] = reason
+    return entries
+
+
 def _load_log():
     if not LOG_FILE.exists():
         return []
     try:
-        return json.loads(LOG_FILE.read_text())
+        return _apply_known_price_exclusions(json.loads(LOG_FILE.read_text()))
     except Exception as e:
         logger.warning(f"Could not read {LOG_FILE}: {e}")
         return []
@@ -102,6 +128,21 @@ def get_price_now():
         import yfinance as yf
         ticker = yf.Ticker("ZW=F")
         price = ticker.fast_info.get("lastPrice")
+        # Added 2026-12-04: prefer the ACTIVE front-month contract. ZW=F can sit on the expiring
+        # contract (Dec ZWZ26 ~565c vs Mar ZWH27 ~591c at the 2026 roll), which produced wrong
+        # alert/scoring prices. Falls back to ZW=F if the front-month lookup fails.
+        try:
+            from trading_calendar import get_front_month_ticker
+            front = get_front_month_ticker()
+            if front and front != "ZW=F":
+                front_price = yf.Ticker(front).fast_info.get("lastPrice")
+                if front_price:
+                    if price and abs(float(price) / float(front_price) - 1.0) > 0.025:
+                        logger.warning(f"   ZW=F {float(price):.2f}c is >2.5% from {front} "
+                                       f"{float(front_price):.2f}c - using {front}")
+                    return float(front_price)
+        except Exception as e:
+            logger.warning(f"   Front-month price lookup failed, using ZW=F: {e}")
         if price:
             return float(price)
         return None
@@ -256,6 +297,15 @@ def score_pending():
             entry["scored_at"] = now.isoformat()
             newly_scored.append(entry)
             continue
+
+        # Added 2026-12-04: never score on a weekend price (it is just Friday's close, so the
+        # result is a meaningless FLAT or a stale comparison) - wait for the next trading day.
+        try:
+            from trading_calendar import is_trading_day
+            if not is_trading_day():
+                continue
+        except Exception:
+            pass
 
         if current_price is None:
             current_price = get_price_now()
