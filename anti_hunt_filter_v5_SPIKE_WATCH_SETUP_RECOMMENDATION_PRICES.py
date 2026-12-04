@@ -183,6 +183,97 @@ def _flatten(df):
     return df
 
 
+# ── FEED GUARD (added 2026-12-04) ────────────────────────────────────────────
+# Real incident: around the Dec/Mar wheat roll, ZW=F's 15m feed sat on the old
+# December contract (~571c) while the live front month (ZWH27) traded ~591c. On
+# 2026-11-27 two setups were created at ~571c; when the feed jumped back to ~595c
+# on 11-30 their stops were "hit" and both were logged LOSS — a contract switch,
+# not a real move. Three protections:
+#   1. front_month_feed_check(): if ZW=F's last 15m price is >2.5% away from the
+#      front-month contract, skip the whole run (no alert, no log, no resolving).
+#   2. intraday_basis_break(): a >3% jump between consecutive 15m bars inside the
+#      window = price basis changed; setups created before it are EXCLUDED, not
+#      resolved against the new basis.
+#   3. KNOWN_BAD_FEED_DATES: setups already logged on a known-bad day are excluded
+#      from learning / ML (applied in code, so the state file is never overwritten).
+FEED_MISMATCH_PCT = 0.025
+BASIS_BREAK_PCT = 0.03
+EXCLUDED_OUTCOME = "EXCLUDED_FEED"
+KNOWN_BAD_FEED_DATES = {
+    "2026-11-27": "ZW=F 15m feed was on the old Dec contract (~571c) while the live front month traded ~591c; "
+                  "the LOSS came from the feed switching back to ~595c on 11-30",
+}
+
+
+def front_month_feed_check(intraday):
+    """Returns (ok, message). Fail-open: any problem means ok=True so a guard
+    failure can never silence the model."""
+    try:
+        from trading_calendar import get_front_month_ticker
+        front = get_front_month_ticker()
+        if not front or front == TICKER:
+            return True, f"front month is {TICKER}, nothing to compare"
+        fdf = _flatten(yf.download(front, period="1d", interval="15m",
+                                   auto_adjust=False, progress=False))
+        if fdf is None or fdf.empty:
+            return True, f"no 15m data for {front}, guard skipped"
+        front_px = float(fdf["Close"].dropna().iloc[-1])
+        zw_px = float(intraday["Close"].dropna().iloc[-1])
+        diff = abs(zw_px / front_px - 1.0)
+        if diff > FEED_MISMATCH_PCT:
+            return False, (f"{TICKER} last {zw_px:.2f}c vs {front} last {front_px:.2f}c "
+                           f"({diff:.1%} apart, limit {FEED_MISMATCH_PCT:.1%})")
+        return True, f"{TICKER} {zw_px:.2f}c agrees with {front} {front_px:.2f}c ({diff:.1%} apart)"
+    except Exception as exc:
+        return True, f"guard skipped ({exc})"
+
+
+def intraday_basis_break(intraday):
+    """Timestamp (Chicago) of the first bar AFTER the most recent >3% bar-to-bar
+    jump in the window, or None."""
+    try:
+        close = pd.Series(intraday["Close"].astype(float).values, index=chicago_index(intraday)).dropna()
+        if len(close) < 3:
+            return None
+        jumps = close.pct_change().abs()
+        hit = jumps[jumps > BASIS_BREAK_PCT]
+        return None if hit.empty else hit.index[-1]
+    except Exception:
+        return None
+
+
+def apply_feed_exclusions(state, basis_break_ts=None):
+    """Marks setups from a bad-feed period as EXCLUDED_FEED so learning, the ML
+    shadow model and outcome resolution ignore them. Idempotent. Returns
+    (known_day_count, before_break_count)."""
+    n_known = n_break = 0
+    for s in state.get("setups", []):
+        if s.get("outcome") == EXCLUDED_OUTCOME:
+            continue
+        has_spike = bool((s.get("spike_watch") or {}).get("trade_setup"))
+        reason = KNOWN_BAD_FEED_DATES.get(s.get("date"))
+        known = bool(reason)
+        if not reason and basis_break_ts is not None:
+            created = _setup_created_time(s)
+            if created is not None and created < basis_break_ts:
+                if s.get("outcome") in (None, "PENDING"):
+                    reason = f"price basis changed at {basis_break_ts} before this setup could resolve"
+                elif has_spike and s.get("spike_outcome") in (None, "PENDING"):
+                    s["spike_outcome"] = EXCLUDED_OUTCOME   # main outcome is fine, the spike trade is not
+        if not reason:
+            continue
+        s["outcome_before_exclusion"] = s.get("outcome")
+        s["outcome"] = EXCLUDED_OUTCOME
+        s["excluded_reason"] = reason
+        if has_spike and s.get("spike_outcome") in (None, "PENDING"):
+            s["spike_outcome"] = EXCLUDED_OUTCOME
+        if known:
+            n_known += 1
+        else:
+            n_break += 1
+    return n_known, n_break
+
+
 def fetch_market_data():
     last_error = None
     for attempt in range(1, MAX_FETCH_ATTEMPTS + 1):
@@ -1382,6 +1473,13 @@ def main():
         print(f"Data error: {exc}", file=sys.stderr)
         return 1
 
+    _feed_ok, _feed_msg = front_month_feed_check(intraday)
+    print(f"FEED GUARD | {_feed_msg}")
+    if not _feed_ok:
+        print("FEED GUARD | ZW=F 15m prices are not on the front-month contract - "
+              "skipping this run (no alert, no logging, no resolving).")
+        return 0
+
     # Calculate both the long-term regime and intraday precursor. The two
     # layers are intentionally separate: a spike is more interesting when
     # intraday acceleration occurs inside a multi-week/month expansion regime.
@@ -1391,6 +1489,12 @@ def main():
     print(json.dumps(json_safe({"spike_watch": spike}), indent=2))
 
     state = load_state()
+
+    _basis_break = intraday_basis_break(intraday)
+    _n_known, _n_break = apply_feed_exclusions(state, _basis_break)
+    if _n_known or _n_break:
+        print(f"FEED GUARD | excluded {_n_known} known-bad-feed setup(s) and {_n_break} setup(s) "
+              f"created before a price-basis break ({_basis_break})")
 
     resolved = resolve_previous_setups(state, intraday)
     print(f"Resolved {resolved} previous setup(s).")
