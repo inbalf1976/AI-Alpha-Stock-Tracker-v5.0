@@ -18949,7 +18949,7 @@
       "vol_warning": false,
       "invalidated": false,
       "invalid_reason": null,
-      "outcome": "LOSS",
+      "outcome": "EXCLUDED_FEED",
       "outcome_resolved_at": "2026-11-27T10:30:00-06:00",
       "resolution_price": 578.5,
       "mfe": 4.0,
@@ -19124,7 +19124,10 @@
       },
       "entry_filled": true,
       "entry_time": "2026-11-27T09:00:00-06:00",
-      "realized_r": -1.0
+      "realized_r": -1.0,
+      "outcome_before_exclusion": "LOSS",
+      "excluded_reason": "ZW=F 15m feed was on the old Dec contract (~571c) while the live front month traded ~591c; the LOSS came from the feed switching back to ~595c on 11-30",
+      "spike_outcome": "EXCLUDED_FEED"
     },
     {
       "outcome_version": 5,
@@ -19149,7 +19152,7 @@
       "vol_warning": false,
       "invalidated": false,
       "invalid_reason": null,
-      "outcome": "LOSS",
+      "outcome": "EXCLUDED_FEED",
       "outcome_resolved_at": "2026-11-27T10:30:00-06:00",
       "resolution_price": 578.5,
       "mfe": 0.5,
@@ -19324,7 +19327,10 @@
       },
       "entry_filled": true,
       "entry_time": "2026-11-27T10:00:00-06:00",
-      "realized_r": -1.0
+      "realized_r": -1.0,
+      "outcome_before_exclusion": "LOSS",
+      "excluded_reason": "ZW=F 15m feed was on the old Dec contract (~571c) while the live front month traded ~591c; the LOSS came from the feed switching back to ~595c on 11-30",
+      "spike_outcome": "EXCLUDED_FEED"
     },
     {
       "outcome_version": 5,
@@ -20724,7 +20730,12 @@
         "high_quality": false,
         "dow_note": "NORMAL_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "LOSS",
+      "spike_resolved_at": "2026-12-04T03:30:00-06:00",
+      "spike_mfe": 1.25,
+      "spike_mae": 8.0,
+      "spike_close_move": -7.5
     },
     {
       "outcome_version": 5,
@@ -21509,5 +21520,5 @@
   ],
   "last_learning_update": null,
   "learning_updates": [],
-  "last_spike_watch_key": "2026-12-02:SPIKE_WATCH:4"
+  "last_spike_watch_key": "2026-12-04:SPIKE_WATCH:4"
 }
