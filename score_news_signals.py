@@ -61,6 +61,7 @@ from pathlib import Path
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import yfinance as yf
+import pandas as pd
 
 IL = ZoneInfo("Asia/Jerusalem")
 WHEAT_TICKER = "ZW=F"
@@ -125,6 +126,55 @@ def save_scored(scored):
     SCORED_FILE.write_text(json.dumps(scored, indent=2))
 
 
+ROLL_ALIGN_THRESHOLD_PCT = 0.02   # ZW=F vs front-month daily close on the same date
+
+
+def align_wheat_to_front_month(wheat, start, end):
+    """
+    ADDED 2026-12-04 — real incident: around the Dec/Mar wheat roll, ZW=F's DAILY
+    bars sat on the dying December contract (e.g. 564.50c close on 12-02) while the
+    active front month (ZWH27) traded ~595c, and the series flipped between the two
+    from day to day. Scoring a news signal needs entry and exit on the SAME contract,
+    otherwise a contract switch looks like a 4-6% "move" and scores a fake WIN/LOSS.
+
+    If ANY ZW=F daily close in the window disagrees with the front-month contract's
+    close for the same date by more than ROLL_ALIGN_THRESHOLD_PCT, the whole window
+    is rebuilt from the front-month contract's own daily bars (one contract, one
+    basis). If they agree, or anything goes wrong, the ZW=F bars are used unchanged.
+    Returns (wheat_df, note).
+    """
+    try:
+        from trading_calendar import get_front_month_ticker
+        front = get_front_month_ticker()
+        if not front or front == WHEAT_TICKER:
+            return wheat, None
+        fdf = yf.Ticker(front).history(start=start, end=end, interval='1d', auto_adjust=False)
+        if fdf is None or fdf.empty:
+            return wheat, f"roll check skipped: no daily data for {front}"
+        fdf.index = fdf.index.tz_localize(None) if fdf.index.tz else fdf.index
+        if 'Volume' in fdf.columns:
+            fdf = fdf[fdf['Volume'] > 0]
+        fdf = fdf.dropna(subset=['Close'])
+        f_close = {d.date(): float(c) for d, c in fdf['Close'].items()}
+        diffs = []
+        for d, c in wheat['Close'].items():
+            fc = f_close.get(d.date())
+            if fc and fc > 0 and float(c) > 0:
+                diffs.append(abs(float(c) - fc) / fc)
+        if not diffs:
+            return wheat, f"roll check skipped: no overlapping dates with {front}"
+        if max(diffs) <= ROLL_ALIGN_THRESHOLD_PCT:
+            return wheat, f"roll check: {WHEAT_TICKER} agrees with {front} (max gap {max(diffs):.1%})"
+        first_front = fdf.index.min()
+        older = wheat[wheat.index < first_front]          # dates before the front month's history: kept as-is
+        aligned = pd.concat([older, fdf[['Open', 'High', 'Low', 'Close', 'Volume']]]).sort_index()
+        aligned = aligned[~aligned.index.duplicated(keep='last')]
+        return aligned, (f"ROLL ALIGN: {WHEAT_TICKER} disagreed with {front} by up to {max(diffs):.1%} - "
+                         f"using {front} daily bars for the whole window ({len(fdf)} bars)")
+    except Exception as exc:
+        return wheat, f"roll check skipped ({exc})"
+
+
 def fetch_price_history(earliest_needed=None):
     """Daily bars for both wheat and corn (for the abnormal-return baseline)."""
     end = datetime.now(IL)
@@ -133,6 +183,9 @@ def fetch_price_history(earliest_needed=None):
     corn = yf.Ticker(CORN_TICKER).history(start=start, end=end, interval='1d', auto_adjust=False)
     wheat.index = wheat.index.tz_localize(None) if wheat.index.tz else wheat.index
     corn.index = corn.index.tz_localize(None) if corn.index.tz else corn.index
+    wheat, _note = align_wheat_to_front_month(wheat, start, end)
+    if _note:
+        print(_note)
     return wheat, corn
 
 
