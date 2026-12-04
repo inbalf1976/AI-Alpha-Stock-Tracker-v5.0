@@ -4,13 +4,13 @@
   "active_profile": "BASE",
   "previous_profile": "BASE",
   "new_profile": "BASE",
-  "completed_setups": 63,
+  "completed_setups": 61,
   "eligible": true,
   "profile_stats": {
     "BASE": {
-      "count": 63,
-      "win_rate": 0.301587,
-      "expected_r": -0.396825
+      "count": 61,
+      "win_rate": 0.311475,
+      "expected_r": -0.377049
     },
     "ENTRY_993": {
       "count": 0,
