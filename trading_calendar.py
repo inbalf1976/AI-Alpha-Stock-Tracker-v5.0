@@ -73,11 +73,21 @@ def _get_contract_volume(ticker_symbol):
     data source).
     """
     try:
-        hist = yf.Ticker(ticker_symbol).history(period='1d')
+        ticker = yf.Ticker(ticker_symbol)
+        hist = ticker.history(period='1d')
+        has_today = (not hist.empty and 'Volume' in hist.columns
+                     and hist['Volume'].iloc[-1] > 0)
+        if not has_today:
+            # Added 2026-12-04 — real incident: during the daily break (07:45-08:30 CT) and
+            # outside trading hours period='1d' comes back empty ("possibly delisted"), so the
+            # volume-crossover check could not run, the calendar fell back to the expiring
+            # December contract and every roll guard compared Dec against Dec. Fall back to
+            # the most recent day with volume in the last 5 days.
+            hist = ticker.history(period='5d')
         if not hist.empty and 'Volume' in hist.columns:
-            vol = hist['Volume'].iloc[-1]
-            if vol and vol > 0:
-                return float(vol)
+            traded = hist['Volume'][hist['Volume'] > 0]
+            if not traded.empty:
+                return float(traded.iloc[-1])
     except Exception:
         pass
     return None
