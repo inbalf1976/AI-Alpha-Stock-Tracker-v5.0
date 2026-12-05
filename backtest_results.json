@@ -1,41 +1,49 @@
 {
-  "run_date": "2026-12-03T09:15:07.607125",
-  "baseline_up_full": 0.6626746506986028,
-  "baseline_down_full": 0.2954091816367265,
-  "train_period": "2025-12-03 to 2026-08-17",
-  "holdout_period": "2026-08-18 to 2026-12-03",
+  "run_date": "2026-12-05T03:44:39.202211",
+  "baseline_up_full": 0.662,
+  "baseline_down_full": 0.296,
+  "train_period": "2025-12-05 to 2026-08-18",
+  "holdout_period": "2026-08-19 to 2026-12-04",
   "individual_conditions_train": [
     {
       "condition": "vol_low",
-      "n": 62,
-      "up_accuracy": 0.79,
-      "down_accuracy": 0.194,
+      "n": 61,
+      "up_accuracy": 0.803,
+      "down_accuracy": 0.18,
       "best_direction": "UP",
-      "best_accuracy": 0.79
+      "best_accuracy": 0.803
     },
     {
       "condition": "momentum_up",
-      "n": 60,
-      "up_accuracy": 0.7,
-      "down_accuracy": 0.3,
+      "n": 59,
+      "up_accuracy": 0.712,
+      "down_accuracy": 0.288,
       "best_direction": "UP",
-      "best_accuracy": 0.7
+      "best_accuracy": 0.712
     },
     {
       "condition": "bearish_month",
-      "n": 54,
-      "up_accuracy": 0.685,
-      "down_accuracy": 0.278,
+      "n": 55,
+      "up_accuracy": 0.691,
+      "down_accuracy": 0.273,
       "best_direction": "UP",
-      "best_accuracy": 0.685
+      "best_accuracy": 0.691
     },
     {
       "condition": "in_upper_half",
-      "n": 105,
-      "up_accuracy": 0.648,
-      "down_accuracy": 0.305,
+      "n": 106,
+      "up_accuracy": 0.651,
+      "down_accuracy": 0.302,
       "best_direction": "UP",
-      "best_accuracy": 0.648
+      "best_accuracy": 0.651
+    },
+    {
+      "condition": "macd_bullish",
+      "n": 97,
+      "up_accuracy": 0.639,
+      "down_accuracy": 0.299,
+      "best_direction": "UP",
+      "best_accuracy": 0.639
     },
     {
       "condition": "near_bb_upper",
@@ -46,36 +54,28 @@
       "best_accuracy": 0.639
     },
     {
-      "condition": "macd_bullish",
-      "n": 96,
-      "up_accuracy": 0.635,
-      "down_accuracy": 0.302,
-      "best_direction": "UP",
-      "best_accuracy": 0.635
-    },
-    {
       "condition": "above_sma20",
-      "n": 106,
-      "up_accuracy": 0.632,
-      "down_accuracy": 0.302,
+      "n": 105,
+      "up_accuracy": 0.638,
+      "down_accuracy": 0.295,
       "best_direction": "UP",
-      "best_accuracy": 0.632
+      "best_accuracy": 0.638
     },
     {
       "condition": "rsi_neutral",
-      "n": 89,
-      "up_accuracy": 0.629,
-      "down_accuracy": 0.326,
+      "n": 88,
+      "up_accuracy": 0.636,
+      "down_accuracy": 0.318,
       "best_direction": "UP",
-      "best_accuracy": 0.629
+      "best_accuracy": 0.636
     },
     {
       "condition": "wc_bullish",
-      "n": 120,
-      "up_accuracy": 0.625,
-      "down_accuracy": 0.342,
+      "n": 119,
+      "up_accuracy": 0.622,
+      "down_accuracy": 0.345,
       "best_direction": "UP",
-      "best_accuracy": 0.625
+      "best_accuracy": 0.622
     },
     {
       "condition": "rsi_overbought",
@@ -87,27 +87,35 @@
     },
     {
       "condition": "above_sma50",
-      "n": 121,
-      "up_accuracy": 0.603,
-      "down_accuracy": 0.355,
+      "n": 120,
+      "up_accuracy": 0.608,
+      "down_accuracy": 0.35,
       "best_direction": "UP",
-      "best_accuracy": 0.603
+      "best_accuracy": 0.608
     },
     {
       "condition": "inside_bb",
-      "n": 128,
-      "up_accuracy": 0.594,
-      "down_accuracy": 0.352,
+      "n": 127,
+      "up_accuracy": 0.598,
+      "down_accuracy": 0.346,
       "best_direction": "UP",
-      "best_accuracy": 0.594
+      "best_accuracy": 0.598
     },
     {
       "condition": "vol_good",
-      "n": 163,
-      "up_accuracy": 0.589,
-      "down_accuracy": 0.362,
+      "n": 162,
+      "up_accuracy": 0.593,
+      "down_accuracy": 0.358,
       "best_direction": "UP",
-      "best_accuracy": 0.589
+      "best_accuracy": 0.593
+    },
+    {
+      "condition": "trend_aligned",
+      "n": 123,
+      "up_accuracy": 0.585,
+      "down_accuracy": 0.374,
+      "best_direction": "UP",
+      "best_accuracy": 0.585
     },
     {
       "condition": "near_bb_lower",
@@ -116,14 +124,6 @@
       "down_accuracy": 0.583,
       "best_direction": "DOWN",
       "best_accuracy": 0.583
-    },
-    {
-      "condition": "trend_aligned",
-      "n": 124,
-      "up_accuracy": 0.581,
-      "down_accuracy": 0.379,
-      "best_direction": "UP",
-      "best_accuracy": 0.581
     },
     {
       "condition": "momentum_down",
@@ -135,11 +135,11 @@
     },
     {
       "condition": "bullish_month",
-      "n": 83,
-      "up_accuracy": 0.53,
-      "down_accuracy": 0.422,
+      "n": 81,
+      "up_accuracy": 0.531,
+      "down_accuracy": 0.42,
       "best_direction": "UP",
-      "best_accuracy": 0.53
+      "best_accuracy": 0.531
     },
     {
       "condition": "wc_bearish",
@@ -159,11 +159,11 @@
     },
     {
       "condition": "in_lower_half",
-      "n": 47,
-      "up_accuracy": 0.468,
-      "down_accuracy": 0.489,
+      "n": 46,
+      "up_accuracy": 0.457,
+      "down_accuracy": 0.5,
       "best_direction": "DOWN",
-      "best_accuracy": 0.489
+      "best_accuracy": 0.5
     },
     {
       "condition": "vol_high",
@@ -179,11 +179,11 @@
       "condition": "vol_low",
       "train": {
         "condition": "vol_low",
-        "n": 62,
-        "up_accuracy": 0.79,
-        "down_accuracy": 0.194,
+        "n": 61,
+        "up_accuracy": 0.803,
+        "down_accuracy": 0.18,
         "best_direction": "UP",
-        "best_accuracy": 0.79
+        "best_accuracy": 0.803
       },
       "holdout": {
         "n": 29,
@@ -198,11 +198,11 @@
       "condition": "momentum_up",
       "train": {
         "condition": "momentum_up",
-        "n": 60,
-        "up_accuracy": 0.7,
-        "down_accuracy": 0.3,
+        "n": 59,
+        "up_accuracy": 0.712,
+        "down_accuracy": 0.288,
         "best_direction": "UP",
-        "best_accuracy": 0.7
+        "best_accuracy": 0.712
       },
       "holdout": {
         "n": 19,
@@ -217,14 +217,14 @@
       "condition": "bearish_month",
       "train": {
         "condition": "bearish_month",
-        "n": 54,
-        "up_accuracy": 0.685,
-        "down_accuracy": 0.278,
+        "n": 55,
+        "up_accuracy": 0.691,
+        "down_accuracy": 0.273,
         "best_direction": "UP",
-        "best_accuracy": 0.685
+        "best_accuracy": 0.691
       },
       "holdout": {
-        "n": 10,
+        "n": 9,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -236,18 +236,37 @@
       "condition": "in_upper_half",
       "train": {
         "condition": "in_upper_half",
-        "n": 105,
-        "up_accuracy": 0.648,
-        "down_accuracy": 0.305,
+        "n": 106,
+        "up_accuracy": 0.651,
+        "down_accuracy": 0.302,
         "best_direction": "UP",
-        "best_accuracy": 0.648
+        "best_accuracy": 0.651
       },
       "holdout": {
-        "n": 43,
-        "up_accuracy": 0.605,
-        "down_accuracy": 0.395,
+        "n": 42,
+        "up_accuracy": 0.595,
+        "down_accuracy": 0.405,
         "best_direction": "UP",
-        "best_accuracy": 0.605
+        "best_accuracy": 0.595
+      },
+      "held_up": "True"
+    },
+    {
+      "condition": "macd_bullish",
+      "train": {
+        "condition": "macd_bullish",
+        "n": 97,
+        "up_accuracy": 0.639,
+        "down_accuracy": 0.299,
+        "best_direction": "UP",
+        "best_accuracy": 0.639
+      },
+      "holdout": {
+        "n": 29,
+        "up_accuracy": 0.931,
+        "down_accuracy": 0.034,
+        "best_direction": "UP",
+        "best_accuracy": 0.931
       },
       "held_up": "True"
     },
@@ -271,40 +290,21 @@
       "held_up": "True"
     },
     {
-      "condition": "macd_bullish",
-      "train": {
-        "condition": "macd_bullish",
-        "n": 96,
-        "up_accuracy": 0.635,
-        "down_accuracy": 0.302,
-        "best_direction": "UP",
-        "best_accuracy": 0.635
-      },
-      "holdout": {
-        "n": 29,
-        "up_accuracy": 0.931,
-        "down_accuracy": 0.034,
-        "best_direction": "UP",
-        "best_accuracy": 0.931
-      },
-      "held_up": "True"
-    },
-    {
       "condition": "above_sma20",
       "train": {
         "condition": "above_sma20",
-        "n": 106,
-        "up_accuracy": 0.632,
-        "down_accuracy": 0.302,
+        "n": 105,
+        "up_accuracy": 0.638,
+        "down_accuracy": 0.295,
         "best_direction": "UP",
-        "best_accuracy": 0.632
+        "best_accuracy": 0.638
       },
       "holdout": {
-        "n": 20,
-        "up_accuracy": 0.9,
-        "down_accuracy": 0.1,
+        "n": 19,
+        "up_accuracy": 0.895,
+        "down_accuracy": 0.105,
         "best_direction": "UP",
-        "best_accuracy": 0.9
+        "best_accuracy": 0.895
       },
       "held_up": "True"
     },
@@ -312,18 +312,18 @@
       "condition": "rsi_neutral",
       "train": {
         "condition": "rsi_neutral",
-        "n": 89,
-        "up_accuracy": 0.629,
-        "down_accuracy": 0.326,
+        "n": 88,
+        "up_accuracy": 0.636,
+        "down_accuracy": 0.318,
         "best_direction": "UP",
-        "best_accuracy": 0.629
+        "best_accuracy": 0.636
       },
       "holdout": {
-        "n": 13,
-        "up_accuracy": 0.462,
-        "down_accuracy": 0.462,
+        "n": 12,
+        "up_accuracy": 0.417,
+        "down_accuracy": 0.5,
         "best_direction": "DOWN",
-        "best_accuracy": 0.462
+        "best_accuracy": 0.5
       },
       "held_up": "False"
     },
@@ -331,11 +331,11 @@
       "condition": "wc_bullish",
       "train": {
         "condition": "wc_bullish",
-        "n": 120,
-        "up_accuracy": 0.625,
-        "down_accuracy": 0.342,
+        "n": 119,
+        "up_accuracy": 0.622,
+        "down_accuracy": 0.345,
         "best_direction": "UP",
-        "best_accuracy": 0.625
+        "best_accuracy": 0.622
       },
       "holdout": {
         "n": 3,
@@ -369,18 +369,18 @@
       "condition": "above_sma50",
       "train": {
         "condition": "above_sma50",
-        "n": 121,
-        "up_accuracy": 0.603,
-        "down_accuracy": 0.355,
+        "n": 120,
+        "up_accuracy": 0.608,
+        "down_accuracy": 0.35,
         "best_direction": "UP",
-        "best_accuracy": 0.603
+        "best_accuracy": 0.608
       },
       "holdout": {
-        "n": 29,
-        "up_accuracy": 0.724,
-        "down_accuracy": 0.276,
+        "n": 28,
+        "up_accuracy": 0.714,
+        "down_accuracy": 0.286,
         "best_direction": "UP",
-        "best_accuracy": 0.724
+        "best_accuracy": 0.714
       },
       "held_up": "True"
     },
@@ -388,11 +388,11 @@
       "condition": "inside_bb",
       "train": {
         "condition": "inside_bb",
-        "n": 128,
-        "up_accuracy": 0.594,
-        "down_accuracy": 0.352,
+        "n": 127,
+        "up_accuracy": 0.598,
+        "down_accuracy": 0.346,
         "best_direction": "UP",
-        "best_accuracy": 0.594
+        "best_accuracy": 0.598
       },
       "holdout": {
         "n": 47,
@@ -407,11 +407,11 @@
       "condition": "vol_good",
       "train": {
         "condition": "vol_good",
-        "n": 163,
-        "up_accuracy": 0.589,
-        "down_accuracy": 0.362,
+        "n": 162,
+        "up_accuracy": 0.593,
+        "down_accuracy": 0.358,
         "best_direction": "UP",
-        "best_accuracy": 0.589
+        "best_accuracy": 0.593
       },
       "holdout": {
         "n": 74,
@@ -419,6 +419,25 @@
         "down_accuracy": 0.378,
         "best_direction": "UP",
         "best_accuracy": 0.595
+      },
+      "held_up": "True"
+    },
+    {
+      "condition": "trend_aligned",
+      "train": {
+        "condition": "trend_aligned",
+        "n": 123,
+        "up_accuracy": 0.585,
+        "down_accuracy": 0.374,
+        "best_direction": "UP",
+        "best_accuracy": 0.585
+      },
+      "holdout": {
+        "n": 39,
+        "up_accuracy": 0.641,
+        "down_accuracy": 0.359,
+        "best_direction": "UP",
+        "best_accuracy": 0.641
       },
       "held_up": "True"
     },
@@ -440,25 +459,6 @@
         "best_accuracy": 0.619
       },
       "held_up": "True"
-    },
-    {
-      "condition": "trend_aligned",
-      "train": {
-        "condition": "trend_aligned",
-        "n": 124,
-        "up_accuracy": 0.581,
-        "down_accuracy": 0.379,
-        "best_direction": "UP",
-        "best_accuracy": 0.581
-      },
-      "holdout": {
-        "n": 40,
-        "up_accuracy": 0.65,
-        "down_accuracy": 0.35,
-        "best_direction": "UP",
-        "best_accuracy": 0.65
-      },
-      "held_up": "True"
     }
   ],
   "combinations_train_and_holdout": [
@@ -476,7 +476,7 @@
           "rsi_neutral",
           "wc_bullish"
         ],
-        "n": 15,
+        "n": 14,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -550,6 +550,88 @@
     {
       "conditions": [
         "vol_low",
+        "bearish_month",
+        "above_sma20"
+      ],
+      "train": {
+        "conditions": [
+          "vol_low",
+          "bearish_month",
+          "above_sma20"
+        ],
+        "n": 11,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      },
+      "holdout": {
+        "n": 9,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      }
+    },
+    {
+      "conditions": [
+        "vol_low",
+        "bearish_month",
+        "macd_bullish",
+        "above_sma20"
+      ],
+      "train": {
+        "conditions": [
+          "vol_low",
+          "bearish_month",
+          "macd_bullish",
+          "above_sma20"
+        ],
+        "n": 11,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      },
+      "holdout": {
+        "n": 9,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      }
+    },
+    {
+      "conditions": [
+        "bearish_month",
+        "macd_bullish",
+        "above_sma20",
+        "rsi_neutral"
+      ],
+      "train": {
+        "conditions": [
+          "bearish_month",
+          "macd_bullish",
+          "above_sma20",
+          "rsi_neutral"
+        ],
+        "n": 11,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      },
+      "holdout": {
+        "n": 1,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      }
+    },
+    {
+      "conditions": [
+        "vol_low",
         "above_sma20",
         "rsi_neutral",
         "wc_bullish",
@@ -563,7 +645,7 @@
           "wc_bullish",
           "above_sma50"
         ],
-        "n": 12,
+        "n": 11,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -592,7 +674,7 @@
           "wc_bullish",
           "inside_bb"
         ],
-        "n": 12,
+        "n": 11,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -608,14 +690,14 @@
     {
       "conditions": [
         "vol_low",
-        "bearish_month",
-        "above_sma20"
+        "momentum_up",
+        "rsi_neutral"
       ],
       "train": {
         "conditions": [
           "vol_low",
-          "bearish_month",
-          "above_sma20"
+          "momentum_up",
+          "rsi_neutral"
         ],
         "n": 10,
         "up_accuracy": 1.0,
@@ -624,7 +706,63 @@
         "best_accuracy": 1.0
       },
       "holdout": {
+        "n": 2,
+        "up_accuracy": 0.5,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 0.5
+      }
+    },
+    {
+      "conditions": [
+        "vol_low",
+        "momentum_up",
+        "above_sma20",
+        "rsi_neutral"
+      ],
+      "train": {
+        "conditions": [
+          "vol_low",
+          "momentum_up",
+          "above_sma20",
+          "rsi_neutral"
+        ],
         "n": 10,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      },
+      "holdout": {
+        "n": 1,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      }
+    },
+    {
+      "conditions": [
+        "vol_low",
+        "bearish_month",
+        "above_sma20",
+        "rsi_neutral"
+      ],
+      "train": {
+        "conditions": [
+          "vol_low",
+          "bearish_month",
+          "above_sma20",
+          "rsi_neutral"
+        ],
+        "n": 10,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      },
+      "holdout": {
+        "n": 1,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -636,38 +774,12 @@
         "vol_low",
         "bearish_month",
         "macd_bullish",
-        "above_sma20"
-      ],
-      "train": {
-        "conditions": [
-          "vol_low",
-          "bearish_month",
-          "macd_bullish",
-          "above_sma20"
-        ],
-        "n": 10,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      },
-      "holdout": {
-        "n": 10,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      }
-    },
-    {
-      "conditions": [
-        "bearish_month",
-        "macd_bullish",
         "above_sma20",
         "rsi_neutral"
       ],
       "train": {
         "conditions": [
+          "vol_low",
           "bearish_month",
           "macd_bullish",
           "above_sma20",
@@ -680,7 +792,7 @@
         "best_accuracy": 1.0
       },
       "holdout": {
-        "n": 2,
+        "n": 1,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -719,151 +831,6 @@
     {
       "conditions": [
         "vol_low",
-        "momentum_up",
-        "in_upper_half",
-        "rsi_neutral"
-      ],
-      "train": {
-        "conditions": [
-          "vol_low",
-          "momentum_up",
-          "in_upper_half",
-          "rsi_neutral"
-        ],
-        "n": 9,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      },
-      "holdout": {
-        "n": 1,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      }
-    },
-    {
-      "conditions": [
-        "vol_low",
-        "bearish_month",
-        "above_sma20",
-        "rsi_neutral"
-      ],
-      "train": {
-        "conditions": [
-          "vol_low",
-          "bearish_month",
-          "above_sma20",
-          "rsi_neutral"
-        ],
-        "n": 9,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      },
-      "holdout": {
-        "n": 2,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      }
-    },
-    {
-      "conditions": [
-        "vol_low",
-        "momentum_up",
-        "in_upper_half",
-        "above_sma20",
-        "rsi_neutral"
-      ],
-      "train": {
-        "conditions": [
-          "vol_low",
-          "momentum_up",
-          "in_upper_half",
-          "above_sma20",
-          "rsi_neutral"
-        ],
-        "n": 9,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      },
-      "holdout": {
-        "n": 1,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      }
-    },
-    {
-      "conditions": [
-        "vol_low",
-        "bearish_month",
-        "macd_bullish",
-        "above_sma20",
-        "rsi_neutral"
-      ],
-      "train": {
-        "conditions": [
-          "vol_low",
-          "bearish_month",
-          "macd_bullish",
-          "above_sma20",
-          "rsi_neutral"
-        ],
-        "n": 9,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      },
-      "holdout": {
-        "n": 2,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      }
-    },
-    {
-      "conditions": [
-        "vol_low",
-        "macd_bullish",
-        "rsi_neutral",
-        "wc_bullish",
-        "above_sma50"
-      ],
-      "train": {
-        "conditions": [
-          "vol_low",
-          "macd_bullish",
-          "rsi_neutral",
-          "wc_bullish",
-          "above_sma50"
-        ],
-        "n": 9,
-        "up_accuracy": 1.0,
-        "down_accuracy": 0.0,
-        "best_direction": "UP",
-        "best_accuracy": 1.0
-      },
-      "holdout": {
-        "n": 0,
-        "up_accuracy": null,
-        "down_accuracy": null,
-        "note": "Condition never occurred in holdout period"
-      }
-    },
-    {
-      "conditions": [
-        "vol_low",
         "bearish_month",
         "in_upper_half"
       ],
@@ -873,14 +840,42 @@
           "bearish_month",
           "in_upper_half"
         ],
-        "n": 8,
+        "n": 9,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
         "best_accuracy": 1.0
       },
       "holdout": {
-        "n": 10,
+        "n": 9,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      }
+    },
+    {
+      "conditions": [
+        "vol_low",
+        "momentum_up",
+        "in_upper_half",
+        "rsi_neutral"
+      ],
+      "train": {
+        "conditions": [
+          "vol_low",
+          "momentum_up",
+          "in_upper_half",
+          "rsi_neutral"
+        ],
+        "n": 9,
+        "up_accuracy": 1.0,
+        "down_accuracy": 0.0,
+        "best_direction": "UP",
+        "best_accuracy": 1.0
+      },
+      "holdout": {
+        "n": 1,
         "up_accuracy": 1.0,
         "down_accuracy": 0.0,
         "best_direction": "UP",
@@ -894,57 +889,57 @@
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 19,
           "accuracy": 0.632
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 26,
-          "accuracy": 0.846
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 24,
+          "accuracy": 0.875
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 29,
-          "accuracy": 0.931
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 30,
+          "accuracy": 0.933
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 17,
           "accuracy": 0.882
         }
       ],
-      "spread": 0.299
+      "spread": 0.301
     },
     {
       "condition": "momentum_up",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 20,
-          "accuracy": 0.55
+          "accuracy": 0.6
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 20,
-          "accuracy": 0.75
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 19,
+          "accuracy": 0.737
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
+          "start": "2026-06-08",
+          "end": "2026-09-03",
           "n": 28,
           "accuracy": 0.857
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 11,
           "accuracy": 0.455
         }
@@ -956,305 +951,305 @@
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 0,
           "accuracy": null
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 4,
-          "accuracy": 0.0
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 5,
+          "accuracy": 0.2
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 60,
-          "accuracy": 0.783
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 59,
+          "accuracy": 0.78
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 0,
           "accuracy": null
         }
       ],
-      "spread": 0.783
+      "spread": 0.58
     },
     {
       "condition": "in_upper_half",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
-          "n": 11,
-          "accuracy": 0.818
-        },
-        {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 61,
-          "accuracy": 0.574
-        },
-        {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 45,
-          "accuracy": 0.8
-        },
-        {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 31,
-          "accuracy": 0.452
-        }
-      ],
-      "spread": 0.366
-    },
-    {
-      "condition": "near_bb_upper",
-      "direction": "UP",
-      "periods": [
-        {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 13,
-          "accuracy": 0.538
+          "accuracy": 0.769
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 11,
-          "accuracy": 0.545
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 59,
+          "accuracy": 0.576
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 18,
-          "accuracy": 0.889
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 46,
+          "accuracy": 0.804
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 0,
-          "accuracy": null
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 30,
+          "accuracy": 0.433
         }
       ],
-      "spread": 0.351
+      "spread": 0.371
     },
     {
       "condition": "macd_bullish",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
-          "n": 41,
-          "accuracy": 0.585
+          "start": "2025-12-05",
+          "end": "2026-03-09",
+          "n": 43,
+          "accuracy": 0.581
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 29,
-          "accuracy": 0.621
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 27,
+          "accuracy": 0.63
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 38,
-          "accuracy": 0.816
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 39,
+          "accuracy": 0.821
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 17,
           "accuracy": 0.882
         }
       ],
-      "spread": 0.297
+      "spread": 0.301
+    },
+    {
+      "condition": "near_bb_upper",
+      "direction": "UP",
+      "periods": [
+        {
+          "start": "2025-12-05",
+          "end": "2026-03-09",
+          "n": 15,
+          "accuracy": 0.533
+        },
+        {
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 9,
+          "accuracy": 0.556
+        },
+        {
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 18,
+          "accuracy": 0.889
+        },
+        {
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 0,
+          "accuracy": null
+        }
+      ],
+      "spread": 0.356
     },
     {
       "condition": "above_sma20",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 41,
           "accuracy": 0.537
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 40,
-          "accuracy": 0.65
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 38,
+          "accuracy": 0.658
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 37,
-          "accuracy": 0.838
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 38,
+          "accuracy": 0.842
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 8,
-          "accuracy": 0.75
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 7,
+          "accuracy": 0.714
         }
       ],
-      "spread": 0.301
+      "spread": 0.305
     },
     {
       "condition": "wc_bullish",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
-          "n": 28,
-          "accuracy": 0.607
+          "start": "2025-12-05",
+          "end": "2026-03-09",
+          "n": 29,
+          "accuracy": 0.586
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 51,
-          "accuracy": 0.588
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 50,
+          "accuracy": 0.6
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 44,
-          "accuracy": 0.705
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 43,
+          "accuracy": 0.698
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 0,
           "accuracy": null
         }
       ],
-      "spread": 0.117
+      "spread": 0.112
     },
     {
       "condition": "rsi_overbought",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
-          "n": 11,
-          "accuracy": 0.545
+          "start": "2025-12-05",
+          "end": "2026-03-09",
+          "n": 13,
+          "accuracy": 0.538
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 10,
-          "accuracy": 0.8
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 8,
+          "accuracy": 0.875
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 19,
-          "accuracy": 0.737
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 20,
+          "accuracy": 0.75
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 2,
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 1,
           "accuracy": 1.0
         }
       ],
-      "spread": 0.455
+      "spread": 0.462
     },
     {
       "condition": "above_sma50",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 36,
           "accuracy": 0.556
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 57,
-          "accuracy": 0.596
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 55,
+          "accuracy": 0.6
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 40,
-          "accuracy": 0.775
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 41,
+          "accuracy": 0.78
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 17,
-          "accuracy": 0.529
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 16,
+          "accuracy": 0.5
         }
       ],
-      "spread": 0.246
+      "spread": 0.28
     },
     {
       "condition": "inside_bb",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
-          "n": 45,
-          "accuracy": 0.511
+          "start": "2025-12-05",
+          "end": "2026-03-09",
+          "n": 43,
+          "accuracy": 0.512
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
+          "start": "2026-03-10",
+          "end": "2026-06-05",
           "n": 47,
           "accuracy": 0.596
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 42,
-          "accuracy": 0.738
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 43,
+          "accuracy": 0.744
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 41,
           "accuracy": 0.463
         }
       ],
-      "spread": 0.275
+      "spread": 0.281
     },
     {
       "condition": "vol_good",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 63,
           "accuracy": 0.508
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 63,
-          "accuracy": 0.556
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 62,
+          "accuracy": 0.565
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
+          "start": "2026-06-08",
+          "end": "2026-09-03",
           "n": 49,
           "accuracy": 0.837
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
+          "start": "2026-09-04",
+          "end": "2026-12-02",
           "n": 62,
           "accuracy": 0.516
         }
@@ -1262,66 +1257,66 @@
       "spread": 0.329
     },
     {
-      "condition": "near_bb_lower",
-      "direction": "DOWN",
-      "periods": [
-        {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
-          "n": 5,
-          "accuracy": 0.6
-        },
-        {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 5,
-          "accuracy": 0.8
-        },
-        {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
-          "n": 2,
-          "accuracy": 0.0
-        },
-        {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 21,
-          "accuracy": 0.381
-        }
-      ],
-      "spread": 0.8
-    },
-    {
       "condition": "trend_aligned",
       "direction": "UP",
       "periods": [
         {
-          "start": "2025-12-03",
-          "end": "2026-03-05",
+          "start": "2025-12-05",
+          "end": "2026-03-09",
           "n": 34,
           "accuracy": 0.588
         },
         {
-          "start": "2026-03-06",
-          "end": "2026-06-04",
-          "n": 63,
-          "accuracy": 0.556
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 62,
+          "accuracy": 0.565
         },
         {
-          "start": "2026-06-05",
-          "end": "2026-09-02",
+          "start": "2026-06-08",
+          "end": "2026-09-03",
           "n": 39,
           "accuracy": 0.744
         },
         {
-          "start": "2026-09-03",
-          "end": "2026-12-01",
-          "n": 28,
-          "accuracy": 0.5
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 27,
+          "accuracy": 0.481
         }
       ],
-      "spread": 0.244
+      "spread": 0.263
+    },
+    {
+      "condition": "near_bb_lower",
+      "direction": "DOWN",
+      "periods": [
+        {
+          "start": "2025-12-05",
+          "end": "2026-03-09",
+          "n": 5,
+          "accuracy": 0.6
+        },
+        {
+          "start": "2026-03-10",
+          "end": "2026-06-05",
+          "n": 6,
+          "accuracy": 0.667
+        },
+        {
+          "start": "2026-06-08",
+          "end": "2026-09-03",
+          "n": 1,
+          "accuracy": 0.0
+        },
+        {
+          "start": "2026-09-04",
+          "end": "2026-12-02",
+          "n": 21,
+          "accuracy": 0.381
+        }
+      ],
+      "spread": 0.667
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T09:15:07.712666",
-  "baseline_up": 0.6627,
+  "generated_at": "2026-12-05T03:44:39.346918",
+  "baseline_up": 0.662,
   "validated_conditions": {
     "momentum_up": 0.684,
     "macd_bullish": 0.931,
-    "above_sma20": 0.9,
+    "above_sma20": 0.895,
     "rsi_overbought": 1.0,
-    "above_sma50": 0.724
+    "above_sma50": 0.714
   },
-  "source_backtest_run_date": "2026-12-03T09:15:07.607125"
+  "source_backtest_run_date": "2026-12-05T03:44:39.202211"
 }
