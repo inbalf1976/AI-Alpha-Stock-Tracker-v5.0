@@ -1,6 +1,13 @@
-name: Score News Signals (manual)
+name: Score News Signals (weekly + manual)
 on:
-  workflow_dispatch:   # manual trigger only — run this from the Actions tab
+  schedule:
+    # ADDED 2026-12-05: weekly catch-up so a scoring backlog cannot build up again
+    # (it sat idle 2026-10-20 -> 2026-12-04). Saturday 08:00 UTC = 10:00-11:00 Israel,
+    # after Friday's settlement; clear of the other jobs (00:00 report, 06:00 bug
+    # detector, 08:35 news scan). Signals need ~2 trading days to be scoreable, so
+    # each run scores everything up to about Wednesday.
+    - cron: '0 8 * * 6'
+  workflow_dispatch:   # still runnable by hand from the Actions tab
 
 jobs:
   score:
@@ -28,7 +35,7 @@ jobs:
         if git diff --staged --quiet; then
           echo "Nothing to commit."
         else
-          git commit -m "Update news_signal_scored.json (manual score run) [skip ci]"
+          git commit -m "Update news_signal_scored.json (score run) [skip ci]"
           for attempt in 1 2 3; do
             if git push; then
               echo "Push succeeded on attempt $attempt."
