@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-03T09:15:40.018657",
-  "floor_cents": 640.2076761831396,
+  "timestamp": "2026-12-06T17:27:18.918377",
+  "floor_cents": 640.4428587856102,
   "source": "USDA NASS LIVE",
   "components": {
     "base_cost": 6.3,
-    "fertilizer_adj": 0.0359,
-    "fuel_adj": 0.0514,
-    "total_adjustment": 0.0162,
+    "fertilizer_adj": 0.0513,
+    "fuel_adj": 0.0183,
+    "total_adjustment": 0.0166,
     "final_cost": 6.4,
     "is_live": true
   }
