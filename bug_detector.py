@@ -31,11 +31,53 @@ import json
 from pathlib import Path
 from datetime import datetime, timedelta, date
 from zoneinfo import ZoneInfo
+import math
 import numpy as np
 import requests
 import yfinance as yf
 
 IL = ZoneInfo("Asia/Jerusalem")
+CHI = ZoneInfo("America/Chicago")
+UTC = ZoneInfo("UTC")
+
+# ── schedule helpers (2026-12-06) ───────────────────────────────────────────
+# The monitor only runs Mon-Fri mornings (Sun-Thu 19:05 Chicago) and GitHub
+# cron runs arrive hours late or get dropped. Checks below measure against
+# the real schedule instead of raw elapsed hours, so a normal weekend gap
+# or a known delay is not reported as a failure.
+def _last_due_monitor_slot(now):
+    """Latest scheduled monitor slot (Sun-Thu 19:05 Chicago) that is already due."""
+    now_chi = now.astimezone(CHI)
+    for back in range(0, 10):
+        d = (now_chi - timedelta(days=back)).date()
+        if d.weekday() not in (6, 0, 1, 2, 3):  # Sun..Thu
+            continue
+        slot = datetime(d.year, d.month, d.day, 19, 5, tzinfo=CHI)
+        if slot + timedelta(hours=MONITOR_SLOT_GRACE_HOURS) <= now:
+            return slot
+    return None
+
+
+def _weekday_hours_between(start, end):
+    """Hours between two datetimes, not counting IL Saturday and Sunday."""
+    total = 0.0
+    cur = start.astimezone(IL)
+    end = end.astimezone(IL)
+    while cur < end:
+        nxt = min(cur + timedelta(hours=1), end)
+        if cur.weekday() < 5:
+            total += (nxt - cur).total_seconds() / 3600
+        cur = nxt
+    return total
+
+
+def _hours_after_cron(run_utc, weekday, hour, minute):
+    """Hours between a run and the latest UTC cron time (weekday/hour/minute) at or before it."""
+    cand = run_utc.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    cand -= timedelta(days=(run_utc.weekday() - weekday) % 7)
+    if cand > run_utc:
+        cand -= timedelta(days=7)
+    return (run_utc - cand).total_seconds() / 3600, cand
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT  = os.getenv("TELEGRAM_CHAT_ID")
@@ -50,10 +92,12 @@ MONTHLY_CACHE    = Path("monthly_range_cache.json")
 WORKFLOW_FILE    = Path(".github/workflows/wheat_monitor_github.yml")
 
 # ── thresholds (tune these over time, keep them here in one place) ──────────
-MAX_HOURS_SINCE_LAST_CHECK   = 30     # flag if monitor hasn't run in this long
+MONITOR_SLOT_GRACE_HOURS     = 4      # monitor slot (Sun-Thu 19:05 Chicago) counts as due this long after its time
+SCHEDULE_DELAY_TOLERANCE_HOURS = 10   # GitHub cron delay seen 2026-12-05/06: 4-9h; flag only beyond this
+NEWS_SCAN_CRON_UTC           = [(23, 28), (8, 35), (13, 20)]  # must match wheat_monitor_github.yml
 ALERTS_TODAY_CLEANUP_LIMIT   = 40     # flag if old date-keys are piling up
 ACCURACY_DIVERGENCE_PCT      = 15     # flag if live vs backtest win rate gap exceeds this
-MIN_SAMPLE_FOR_ACCURACY_CHECK = 8     # don't judge accuracy off tiny samples
+MIN_SAMPLE_FOR_ACCURACY_CHECK = 30    # N>=30 per tier before judging accuracy (project rule)
 STALE_SIGNAL_HOURS           = 48     # news/weather age flag (these should update daily)
 STALE_VALIDATED_COND_HOURS   = 200    # validated_conditions.json only regenerates weekly (~168h) — give it slack
 PRICE_DIVERGENCE_PCT_THRESHOLD = 1.5  # flag if ZW=F vs the front-month specific contract differ by more than this
@@ -90,8 +134,9 @@ def _load_json(path):
 
 # ── 1. MISSED-RUN DETECTION ──────────────────────────────────────────────────
 
-def check_missed_run(state):
+def check_missed_run(state, now=None):
     issues = []
+    now = now or datetime.now(IL)
     if state is None:
         return ["wheat_monitor_state.json is missing entirely — monitor may never have run, or the file was deleted."]
     if isinstance(state, dict) and "__load_error__" in state:
@@ -110,10 +155,17 @@ def check_missed_run(state):
         issues.append(f"'last_check' timestamp is unparseable: {last_check!r}")
         return issues
 
-    hours_since = (datetime.now(IL) - last_dt).total_seconds() / 3600
-    if hours_since > MAX_HOURS_SINCE_LAST_CHECK:
+    # UPDATED 2026-12-06: judged against the real schedule (Sun-Thu 19:05
+    # Chicago = Mon-Fri morning IL), not raw hours — a Friday-afternoon
+    # last check is normal all weekend. Flag only when the latest slot that
+    # is already due has no check-in after it.
+    slot = _last_due_monitor_slot(now)
+    if slot is not None and last_dt < slot:
+        hours_since = (now - last_dt).total_seconds() / 3600
         issues.append(
-            f"Monitor hasn't checked in for {hours_since:.0f}h (last: {last_check}). "
+            f"Monitor hasn't checked in since the scheduled "
+            f"{slot.astimezone(IL).strftime('%a %Y-%m-%d %H:%M')} IL slot "
+            f"({hours_since:.0f}h since last: {last_check}). "
             f"Could be a GitHub Actions failure, quota limit, or disabled workflow."
         )
     return issues
@@ -296,13 +348,17 @@ def check_backtest_ran_wrong_day():
             f"the weekly_backtest job's cron may be pointing at the wrong day again, "
             f"or this was a manual/off-schedule run (check before assuming a bug)."
         )
-    elif not (BACKTEST_EXPECTED_HOUR_RANGE[0] <= run_date_il.hour < BACKTEST_EXPECTED_HOUR_RANGE[1]):
-        issues.append(
-            f"Most recent backtest ran on the correct day (Saturday) but at "
-            f"{run_date_il.strftime('%H:%M')} IL — outside the expected "
-            f"{BACKTEST_EXPECTED_HOUR_RANGE[0]:02d}:00-{BACKTEST_EXPECTED_HOUR_RANGE[1]:02d}:00 "
-            f"window. Worth checking whether this was a manual run or a real delay."
-        )
+    else:
+        # UPDATED 2026-12-06: judged by delay after the cron time (Fri 22:30 UTC),
+        # not a fixed IL clock window — GitHub cron delays of 4-9h are normal here.
+        delay_h, cron_dt = _hours_after_cron(run_date_utc, 4, 22, 30)
+        if delay_h > SCHEDULE_DELAY_TOLERANCE_HOURS:
+            issues.append(
+                f"Most recent backtest ran {delay_h:.1f}h after its cron time "
+                f"({cron_dt.strftime('%a %H:%M')} UTC), beyond the "
+                f"{SCHEDULE_DELAY_TOLERANCE_HOURS}h delay tolerance. "
+                f"Worth checking whether this was a manual run or a real delay."
+            )
     return issues
 
 
@@ -335,13 +391,16 @@ def check_weekly_report_ran_wrong_day():
             f"was NOT a Saturday — the saturday_report job's cron may be pointing at the "
             f"wrong day, or this was a manual/off-schedule run (check before assuming a bug)."
         )
-    elif not (WEEKLY_REPORT_EXPECTED_HOUR_RANGE[0] <= last_run_il.hour < WEEKLY_REPORT_EXPECTED_HOUR_RANGE[1]):
-        issues.append(
-            f"Most recent weekly_report.py run was on the correct day (Saturday) but at "
-            f"{last_run_il.strftime('%H:%M')} IL — outside the expected "
-            f"{WEEKLY_REPORT_EXPECTED_HOUR_RANGE[0]:02d}:00-{WEEKLY_REPORT_EXPECTED_HOUR_RANGE[1]:02d}:00 "
-            f"window. Worth checking whether this was a manual run or a real delay."
-        )
+    else:
+        # UPDATED 2026-12-06: delay after cron time (Sat 00:00 UTC), see backtest check.
+        delay_h, cron_dt = _hours_after_cron(last_run_il.astimezone(UTC), 5, 0, 0)
+        if delay_h > SCHEDULE_DELAY_TOLERANCE_HOURS:
+            issues.append(
+                f"Most recent weekly_report.py run was {delay_h:.1f}h after its cron time "
+                f"({cron_dt.strftime('%a %H:%M')} UTC), beyond the "
+                f"{SCHEDULE_DELAY_TOLERANCE_HOURS}h delay tolerance. "
+                f"Worth checking whether this was a manual run or a real delay."
+            )
     return issues
 
 
@@ -683,6 +742,14 @@ def _is_recent(ts_str, days, invert=False):
 
 # ── 3. LIVE VS BACKTEST ACCURACY DIVERGENCE ──────────────────────────────────
 
+def _wilson_interval(wins, n, z=1.96):
+    p = wins / n
+    denom = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / denom
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / denom
+    return (centre - half) * 100, (centre + half) * 100
+
+
 def check_accuracy_divergence(log, validated, state):
     issues = []
     if not isinstance(log, list) or not log:
@@ -722,11 +789,18 @@ def check_accuracy_divergence(log, validated, state):
         if claimed_rate is None:
             continue
 
+        # UPDATED 2026-12-06: flag only when n>=30 (checked above) AND the claimed
+        # rate lies outside the live 95% Wilson interval — a gap alone on a
+        # small sample is noise.
+        n = len(tier_entries)
+        lo, hi = _wilson_interval(wins, n)
         gap = abs(live_rate - claimed_rate)
-        if gap > ACCURACY_DIVERGENCE_PCT:
+        if gap > ACCURACY_DIVERGENCE_PCT and not (lo <= claimed_rate <= hi):
             issues.append(
-                f"Tier {tier} live win rate ({live_rate:.1f}%, n={len(tier_entries)}) diverges "
-                f"from backtest-claimed accuracy (~{claimed_rate:.1f}%) by {gap:.1f} points."
+                f"Tier {tier} live win rate ({live_rate:.1f}%, n={n}, 95% interval "
+                f"{lo:.0f}-{hi:.0f}%) is outside the backtest-claimed ~{claimed_rate:.1f}% "
+                f"(reference = {'max' if tier == 2 else 'min'} across validated conditions) "
+                f"by {gap:.1f} points."
             )
     return issues
 
@@ -752,10 +826,14 @@ def check_state_health(state):
 
 def check_signal_freshness():
     issues = []
-    for label, path, ts_key, max_hours in [
-        ("news_log.json", NEWS_LOG, "timestamp", STALE_SIGNAL_HOURS),
-        ("weather_cache.json", WEATHER_CACHE, "ts", STALE_SIGNAL_HOURS),
-        ("validated_conditions.json", VALIDATED_COND, "generated_at", STALE_VALIDATED_COND_HOURS),
+    # UPDATED 2026-12-06: weather_cache.json is written only by the Mon-Fri monitor,
+    # so its age is measured in weekday hours (no Sat/Sun) — a Friday write is
+    # not stale on Sunday. news_log (daily scans) and validated_conditions keep
+    # calendar hours.
+    for label, path, ts_key, max_hours, weekday_only in [
+        ("news_log.json", NEWS_LOG, "timestamp", STALE_SIGNAL_HOURS, False),
+        ("weather_cache.json", WEATHER_CACHE, "ts", STALE_SIGNAL_HOURS, True),
+        ("validated_conditions.json", VALIDATED_COND, "generated_at", STALE_VALIDATED_COND_HOURS, False),
     ]:
         data = _load_json(path)
         if data is None:
@@ -773,7 +851,8 @@ def check_signal_freshness():
             ts = datetime.fromisoformat(ts_str)
             if ts.tzinfo is None:
                 ts = ts.replace(tzinfo=IL)
-            age_h = (datetime.now(IL) - ts).total_seconds() / 3600
+            now_il = datetime.now(IL)
+            age_h = _weekday_hours_between(ts, now_il) if weekday_only else (now_il - ts).total_seconds() / 3600
             if age_h > max_hours:
                 issues.append(f"{label} is {age_h:.0f}h old — may be stale (source may have stopped updating).")
         except Exception:
@@ -787,29 +866,30 @@ def check_signal_freshness():
 # old overall"; it would miss a case where, say, scan #2 (mid-session)
 # silently failed one day but scan #3 (afternoon) ran fine a few hours
 # later, keeping the overall "most recent" timestamp looking fresh.
-# This checks each of the 3 daily windows independently for the most
-# recent day with any news_log.json activity, and flags a window with
-# ZERO entries. Windows are intentionally generous (not tied to the
-# exact 00:28/11:35/16:05 IL targets) since entries aren't individually
-# labeled with which of the 3 daily scans wrote them — this catches a
-# genuinely MISSED slot, not precise per-scan lateness (a tighter check
-# would need news_scanner.py to tag which scan number wrote each
-# entry — not done here, kept simple and low-risk of false positives).
-# News scans run every day (no day-of-week restriction by design), so
-# this checks the most recent calendar day, weekday or not.
-NEWS_SCAN_WINDOWS = [
-    ("scan #1 (~00:28 IL)", 0, 6),
-    ("scan #2 (~11:35 IL)", 9, 15),
-    ("scan #3 (~16:05 IL)", 14, 21),
-]
+# This matches each scheduled scan slot (UTC cron times in NEWS_SCAN_CRON_UTC)
+# to a news_log.json entry, tolerating GitHub cron delay — see the function
+# docstring below (rewritten 2026-12-06; the old fixed IL-hour windows
+# false-flagged scans that ran hours late). News scans run every day (no
+# day-of-week restriction by design), weekends included.
+NEWS_SCAN_MAX_DELAY_HOURS = 12  # a scan slot is matched to a run at most this long after its cron time
 
-def check_news_scan_missed_window():
+def check_news_scan_missed_window(now=None):
+    """UPDATED 2026-12-06: slot matching in UTC instead of fixed IL-hour windows.
+
+    The old IL-hour windows could not survive GitHub cron delay (scans landed
+    4-9h late on 2026-12-05/06, e.g. scan #1 at 06:06 IL fell outside a 0-6
+    window although it ran). Each cron slot of the last 3 days is matched, in
+    order, to the earliest unused news_log entry within NEWS_SCAN_MAX_DELAY_HOURS
+    after it. A slot is judged only once that full delay window has passed, so
+    a late scan that may still arrive is never called missed.
+    """
     issues = []
     log = _load_json(NEWS_LOG)
     if not isinstance(log, list) or not log:
         return issues
+    now = now or datetime.now(IL)
 
-    entries_il = []
+    runs = []
     for e in log:
         ts_str = e.get("timestamp") if isinstance(e, dict) else None
         if not ts_str:
@@ -817,37 +897,42 @@ def check_news_scan_missed_window():
         try:
             ts = datetime.fromisoformat(ts_str)
             if ts.tzinfo is None:
-                ts = ts.replace(tzinfo=ZoneInfo("UTC"))
-            entries_il.append(ts.astimezone(IL))
+                ts = ts.replace(tzinfo=UTC)
+            runs.append(ts.astimezone(UTC))
         except Exception:
             continue
-    if not entries_il:
+    if not runs:
         return issues
+    runs.sort()
 
-    most_recent_date = max(e.date() for e in entries_il)
-    today_entries = [e for e in entries_il if e.date() == most_recent_date]
-    now_il = datetime.now(IL)
+    now_utc = now.astimezone(UTC)
+    slots = []
+    for back in range(0, 5):
+        d = (now_utc - timedelta(days=back)).date()
+        for h, m in NEWS_SCAN_CRON_UTC:
+            slot = datetime(d.year, d.month, d.day, h, m, tzinfo=UTC)
+            if slot <= now_utc and now_utc - slot >= timedelta(days=3):
+                continue
+            if slot <= now_utc:
+                slots.append(slot)
+    slots.sort()
 
-    for label, start_hour, end_hour in NEWS_SCAN_WINDOWS:
-        # Only judge a window as "missed" once it has actually fully
-        # elapsed — caught in testing: without this, any run of this
-        # check during the current day (before later windows have even
-        # happened yet) would falsely flag scan #2/#3 as missing simply
-        # because the day isn't over. Only skip this guard for a date
-        # strictly before today, which is always fully elapsed.
-        if most_recent_date == now_il.date() and now_il.hour < end_hour:
+    used = set()
+    window = timedelta(hours=NEWS_SCAN_MAX_DELAY_HOURS)
+    for slot in slots:
+        match = next((i for i, r in enumerate(runs) if i not in used and slot <= r < slot + window), None)
+        if match is not None:
+            used.add(match)
             continue
-
-        covered = any(start_hour <= e.hour < end_hour for e in today_entries)
-        if not covered:
-            issues.append(
-                f"No news_log.json entry found for {label} on {most_recent_date.isoformat()} "
-                f"({most_recent_date.strftime('%A')}) — that scan may have silently failed "
-                f"that day, even if scans before/after it ran fine."
-            )
+        if now_utc < slot + window:
+            continue  # still inside the delay window, may yet arrive
+        slot_il = slot.astimezone(IL)
+        issues.append(
+            f"No news_log.json entry within {NEWS_SCAN_MAX_DELAY_HOURS}h after the "
+            f"{slot_il.strftime('%a %Y-%m-%d %H:%M')} IL scan slot (cron {slot.strftime('%H:%M')} UTC) — "
+            f"that scan was probably dropped by GitHub or failed."
+        )
     return issues
-
-
 
 
 def send_telegram(message):
