@@ -71,8 +71,23 @@ def get_front_month_ticker(reference_date=None):
     return f"ZW{WHEAT_MONTH_CODES[3]}{str(year + 1)[-2:]}.CBT"
 
 
+def _resolve_front_month():
+    # UPDATED 2026-12-06: use the shared, volume-aware front-month logic from
+    # trading_calendar.py (same as wheat_monitor_pro.py). The local calendar-only
+    # copy above returned the Dec contract until Dec 10 while the monitor was
+    # already on March, so this check compared two different contracts (~3-4%
+    # apart) and fired false >=2% triggers. Falls back to the local copy only if
+    # the shared module can't be imported.
+    try:
+        from trading_calendar import get_front_month_ticker as shared_front_month
+        return shared_front_month()
+    except Exception as e:
+        print(f"Shared front-month lookup failed ({e}) - using local calendar-only copy")
+        return get_front_month_ticker()
+
+
 def get_live_price():
-    front_month = get_front_month_ticker()
+    front_month = _resolve_front_month()
     sources = [front_month] if TICKER == front_month else [front_month, TICKER]
 
     for i, t in enumerate(sources):
