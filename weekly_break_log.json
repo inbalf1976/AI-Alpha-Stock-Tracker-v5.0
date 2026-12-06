@@ -486,24 +486,6 @@
     "reason": "price 595c broke past target (WIN)"
   },
   {
-    "iso_key": "2026-W47",
-    "broken_at": "2026-11-21T18:22:38.777250+02:00",
-    "price_at_break": 574.25,
-    "old_range": "589-605",
-    "old_stop": 587.95,
-    "old_target": 600.12,
-    "reason": "price 574c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W47",
-    "broken_at": "2026-11-22T18:37:26.956674+02:00",
-    "price_at_break": 574.25,
-    "old_range": "582-598",
-    "old_stop": 599.26,
-    "old_target": 587.16,
-    "reason": "price 574c broke past target (WIN)"
-  },
-  {
     "iso_key": "2026-W48",
     "broken_at": "2026-11-23T10:53:04.594280+02:00",
     "price_at_break": 590.0,
@@ -540,33 +522,6 @@
     "reason": "price 566c broke past target (WIN)"
   },
   {
-    "iso_key": "2026-W48",
-    "broken_at": "2026-11-27T20:26:19.673182+02:00",
-    "price_at_break": 565.5,
-    "old_range": "578-594",
-    "old_stop": 594.66,
-    "old_target": 582.73,
-    "reason": "price 566c broke past target (WIN)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-11-30T11:45:05.825705+02:00",
-    "price_at_break": 566.5,
-    "old_range": "584-601",
-    "old_stop": 583.54,
-    "old_target": 595.98,
-    "reason": "price 566c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-01T03:06:53.456252+02:00",
-    "price_at_break": 588.0,
-    "old_range": "557-573",
-    "old_stop": 573.45,
-    "old_target": 561.86,
-    "reason": "price 588c broke past stop (LOSS)"
-  },
-  {
     "iso_key": "2026-W49",
     "broken_at": "2026-12-01T05:59:07.221867+02:00",
     "price_at_break": 597.75,
@@ -574,59 +529,5 @@
     "old_stop": 580.92,
     "old_target": 592.72,
     "reason": "price 598c broke past target (WIN)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-01T13:59:10.368298+02:00",
-    "price_at_break": 560.5,
-    "old_range": "592-607",
-    "old_stop": 590.77,
-    "old_target": 602.41,
-    "reason": "price 560c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-02T03:06:39.524157+02:00",
-    "price_at_break": 591.25,
-    "old_range": "552-566",
-    "old_stop": 567.15,
-    "old_target": 556.06,
-    "reason": "price 591c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-02T08:06:08.653378+02:00",
-    "price_at_break": 564.5,
-    "old_range": "584-602",
-    "old_stop": 583.1,
-    "old_target": 596.68,
-    "reason": "price 564c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-03T00:39:17.144260+02:00",
-    "price_at_break": 594.75,
-    "old_range": "556-570",
-    "old_stop": 571.11,
-    "old_target": 560.09,
-    "reason": "price 595c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-03T08:22:42.100587+02:00",
-    "price_at_break": 564.5,
-    "old_range": "587-606",
-    "old_stop": 586.27,
-    "old_target": 600.4,
-    "reason": "price 564c broke past stop (LOSS)"
-  },
-  {
-    "iso_key": "2026-W49",
-    "broken_at": "2026-12-04T13:36:46.501121+02:00",
-    "price_at_break": 566.0,
-    "old_range": "587-606",
-    "old_stop": 586.27,
-    "old_target": 600.4,
-    "reason": "price 566c broke past stop (LOSS)"
   }
 ]
