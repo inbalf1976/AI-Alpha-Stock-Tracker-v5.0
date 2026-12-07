@@ -1,5 +1,164 @@
 [
   {
+    "timestamp": "2026-12-07T04:22:32.141538+00:00",
+    "total_scanned": 210,
+    "flagged_count": 153,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 15:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 19 Nov 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 18 Nov 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+        "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 04 Dec 2026 13:57:27 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 04 Dec 2026 15:52:20 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 04 Dec 2026 06:03:37 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 04 Dec 2026 13:25:44 GMT",
+        "matched_keywords": [
+          "fed",
+          "war"
+        ]
+      },
+      {
+        "title": "U.S. Treasury yields fall after shock payrolls contraction",
+        "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
+        "source": "Investing.com Forex",
+        "published": "2026-12-04 13:42:13",
+        "matched_keywords": [
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
+        "link": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
+        "source": "Investing.com Forex",
+        "published": "2026-12-04 13:10:38",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674",
+        "source": "Investing.com Forex",
+        "published": "2026-12-03 13:36:34",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Oil slips for third session on concerns about rising supplies, US economy",
+        "link": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-07 01:01:23",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting",
+        "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-07 00:45:03",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are reacting to a surprisingly weak U.S. nonfarm payrolls drop of 6,000 in November, pushing Treasury yields lower and solidifying expectations for a modest Fed rate hike. Meanwhile, international central banks like the RBI are tightening policy more aggressively due to persistent inflation, and the OECD warns that global growth buffers are wearing thin amid tech and AI market vulnerabilities.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "WEAKENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "other_fundamental",
+      "usd_ils_impact": "NEUTRAL",
+      "key_risk": "Escalating inflation pressures globally coupled with potential financial market repricing from AI sector volatility.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": false,
+      "immediate_risk_reason": "",
+      "wheat_impact": "BULLISH"
+    }
+  },
+  {
     "timestamp": "2026-12-06T21:22:11.597492+00:00",
     "total_scanned": 219,
     "flagged_count": 157,
@@ -31905,167 +32064,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Active military strikes, tanker attacks, and shipping disruptions are unfolding in the Strait of Hormuz and Middle East.",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-01T15:37:59.050429+00:00",
-    "total_scanned": 230,
-    "flagged_count": 164,
-    "flagged_headlines": [
-      {
-        "title": "Exclusive-US tells France and Germany to release diesel stocks or face US export ban, sources say",
-        "link": "https://www.investing.com/news/commodities-news/exclusiveus-tells-france-and-germany-to-release-diesel-stocks-or-face-us-export-ban-sources-say-4926478",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-01 14:31:24",
-        "matched_keywords": [
-          "export ban"
-        ]
-      },
-      {
-        "title": "Gold stabilize amid softer inflation data, elevated yields",
-        "link": "https://www.investing.com/news/commodities-news/gold-little-changed-after-6-september-slide-as-softer-us-pce-cuts-fed-hike-bets-4926166",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-01 13:04:57",
-        "matched_keywords": [
-          "inflation",
-          "yield"
-        ]
-      },
-      {
-        "title": "Oil prices turn higher amid diplomatic uncertainty, Gulf supply recovery hopes",
-        "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-supply-risks-persist-4926155",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-01 13:01:48",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Trump unveils $200 billion South Korean investment in US; Seoul hedges on Alaska pipeline",
-        "link": "https://www.investing.com/news/commodities-news/trump-expected-to-announce-54-billion-south-korea-investment-in-alaska-lng-sources-say-4925265",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-01 10:15:12",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "Crude Oil WTI squeezed at $91 with bear flag forming: Live levels",
-        "link": "https://www.investing.com/news/commodities-news/crude-oil-wti-tests-95609773-resistance-wall-live-levels-93CH-4919472",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-01 07:11:28",
-        "matched_keywords": [
-          "crude",
-          "oil"
-        ]
-      },
-      {
-        "title": "U.S. manufacturers say inflation is bad and not getting any better",
-        "link": "https://www.marketwatch.com/story/u-s-manufacturers-say-inflation-is-bad-and-not-getting-any-better-8281edef?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Thu, 01 Oct 2026 15:19:00 GMT",
-        "matched_keywords": [
-          "inflation"
-        ]
-      },
-      {
-        "title": "Global debt rout escalates as U.S. and European yields surge to multi-decade highs",
-        "link": "https://www.investing.com/news/forex-news/uk-30year-gilt-yields-rise-to-1998-highs-french-budget-due-4926457",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 12:11:00",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Dollar holds as elevated U.S. yields overshadow cooling inflation data",
-        "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-highs-yen-slips-on-boj-signals-4926223",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 09:36:15",
-        "matched_keywords": [
-          "inflation",
-          "yield"
-        ]
-      },
-      {
-        "title": "Sterling today: Pound slips as global bond rout lifts dollar, gilt yields hit 6%",
-        "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-global-bond-rout-lifts-dollar-gilt-yields-hit-6-4926602",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 08:58:09",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "U.S. dollar sees best month since June on hawkish Fed, U.S. Treasury bond rout",
-        "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-yen-rebounds-dollar-stays-near-twomonth-high-4924061",
-        "source": "Investing.com Forex",
-        "published": "2026-09-30 21:04:47",
-        "matched_keywords": [
-          "fed",
-          "treasury"
-        ]
-      },
-      {
-        "title": "RBI forward dollar liabilities hit record $200 billion in August",
-        "link": "https://www.investing.com/news/forex-news/rbi-forward-dollar-liabilities-hit-record-200-billion-in-august-93CH-4925291",
-        "source": "Investing.com Forex",
-        "published": "2026-09-30 13:29:50",
-        "matched_keywords": [
-          "war"
-        ]
-      },
-      {
-        "title": "U.S. yields pull back from peaks as cooler PCE print curbs Oct rate-hike odds",
-        "link": "https://www.investing.com/news/forex-news/us-10year-yields-anchor-near-2007-peaks-set-for-biggest-monthly-jump-in-2-yrs-4924286",
-        "source": "Investing.com Forex",
-        "published": "2026-09-30 12:44:12",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets are gripped by a severe bond rout and surging sovereign yields pushing the U.S. dollar to multi-month highs, even as cooler PCE inflation data hints at potential rate-cut moderation. In commodities and trade, diplomatic pressure mounts over European diesel stocks, while Middle East chokepoint activity reveals ongoing tank attacks and dark-vessel transits in the Strait of Hormuz.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH with a 1-sentence reason: The combination of a globally surging U.S. dollar, aggressive rate hikes, and escalating global debt yields will exert upward pressure on the USD/ILS exchange rate.",
-      "key_risk": "Escalating global sovereign yield surges triggering broader liquidity strains and persistent maritime security risks in Middle Eastern chokepoints affecting oil and trade flows.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
       "wheat_impact": "BEARISH"
     }
   }
