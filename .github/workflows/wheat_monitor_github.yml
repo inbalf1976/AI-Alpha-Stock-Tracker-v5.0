@@ -89,6 +89,7 @@ jobs:
       env:
         TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        VISUAL_CROSSING_API_KEY: ${{ secrets.VISUAL_CROSSING_API_KEY }}
         EXTERNAL_SCHEDULED: ${{ inputs.run_job == 'monitor' }}
       run: python wheat_monitor_pro.py
     - name: Score past predictions
@@ -342,6 +343,7 @@ jobs:
         PRICE_MOVE_REASON: "Price move ${{ steps.price_check.outputs.move_pct }} detected by news scanner"
         TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        VISUAL_CROSSING_API_KEY: ${{ secrets.VISUAL_CROSSING_API_KEY }}
       run: python wheat_monitor_pro.py
     - name: Commit state immediately after price-triggered alert
       # ADDED 2026-08-28, real incident: a price-triggered alert
@@ -409,6 +411,7 @@ jobs:
         GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        
       run: python news_scanner.py
     - name: Commit news + state logs
       # UPDATED 2026-08-12: "git push || echo Nothing to push" was
