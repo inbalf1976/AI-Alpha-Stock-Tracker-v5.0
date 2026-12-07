@@ -1387,7 +1387,7 @@ def _wasde_market_proxy():
 def get_weather_signal():
     """Fetch weather for key wheat regions. Cache for 8 hours."""
     cache_file = Path("weather_cache.json")
-    api_key    = os.getenv("VISUAL_CROSSING_API_KEY", "W2FNC8VKT94JKH9ZRZYHUE63P")
+    api_key    = os.getenv("VISUAL_CROSSING_API_KEY", "").strip()
 
     # Use cache if fresh
     if cache_file.exists():
