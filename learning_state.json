@@ -22304,7 +22304,12 @@
         "high_quality": false,
         "dow_note": "WEAK_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "LOSS",
+      "spike_resolved_at": "2026-12-07T20:00:00-06:00",
+      "spike_mfe": 0.0,
+      "spike_mae": 8.25,
+      "spike_close_move": -7.75
     }
   ],
   "last_learning_update": null,
