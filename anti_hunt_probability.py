@@ -1,21 +1,35 @@
+
 #!/usr/bin/env python3
-"""AntiHunt daily probability setup. Independent of Spike Watch and Wheat Monitor.
-
-Function A (boundaries): from the last 120 usable trading days, how far did price
-travel above / below the 03:00 IL open during 03:00-21:20 IL? The boundary is the
-distance reached on at least 90% of those days (each side separately).
-
-Function B (which first): copied from weekly_range_engine.order_odds_pct().
-Kept: cent distances, pooled BUY/SELL geometry, same-bar hits excluded, unresolved
-windows excluded, 150 minimum, 2.5% gap filter.
-Adapted: (1) windows start at the 03:00 IL bar, not 19:00 Chicago; (2) windows end
-before 21:20 IL the same day, not after 95 hourly bars; (3) recent Yahoo hourly bars
-are added to zw_hourly_archive.csv in memory (the file is never written).
-
-Learning: separate log (antihunt_probability_log.json). It reports and proposes only.
-
-Modes: --scheduled (send + record, GitHub Actions only), default = dry run.
 """
+AntiHunt daily probability model.
+Independent of the original AntiHunt learning and Spike Watch.
+
+FUNCTION A — 90% BOUNDARIES
+Finds upper and lower levels independently, using historical sessions whose
+market conditions resemble the current setup.
+
+Conditions use information available at the start of each historical session:
+- Opening gap from the previous session close.
+- Previous session range.
+- Recent five-session volatility.
+- Day of week.
+
+No fixed normal range, fixed boundary distance, or maximum price distance
+is imposed. Upper and lower levels are calculated independently.
+
+FUNCTION B — FIRST TOUCH
+Keeps the separate first-touch calculation adapted from the existing
+Wheat Monitor order_odds_pct() logic. Wheat Monitor files are not modified.
+
+The model records predictions and grades them in its own separate log.
+It does not automatically change its own methodology.
+
+Modes:
+- Default: dry run; no sending and no saving.
+- --scheduled: GitHub Actions only; sends and records.
+
+"""
+
 import json
 import math
 import os
@@ -30,19 +44,28 @@ import numpy as np
 import pandas as pd
 
 sys.dont_write_bytecode = True
+
 IL = ZoneInfo("Asia/Jerusalem")
 ROOT = Path(__file__).resolve().parent
+
 LOG_NAME = "antihunt_probability_log.json"
 ARCHIVE_NAME = "zw_hourly_archive.csv"
 TICKER = "ZW=F"
+
 TICK = 0.25
 PROB = 0.90
+
 LIVE_WINDOW = 120
 SHADOW_WINDOW = 250
+
 SPREAD_C = 0.5
-SESSION_START, SESSION_END = 3 * 60, 21 * 60 + 20   # minutes after midnight IL
-SEND_FROM, SEND_BEFORE = dtime(3, 14), dtime(4, 0)
+SESSION_START = 3 * 60
+SESSION_END = 21 * 60 + 20
+
+SEND_FROM = dtime(3, 14)
+SEND_BEFORE = dtime(4, 0)
 DATA_WAIT_UNTIL = dtime(3, 50)
+
 MIN_DAY_BARS = 12
 MAX_GAP = 0.025
 MIN_RESOLVED = 150
@@ -50,17 +73,27 @@ CALIB_N = 30
 BASIS_TOL = 0.005
 GIVE_UP_DAYS = 10
 
+# Similarity calculation settings.
+# These control statistical weighting, not price boundaries.
+MIN_EFFECTIVE_DAYS = 20
+SIMILARITY_BANDWIDTH_FLOOR = 0.10
+
 
 # ── data ─────────────────────────────────────────────────────────────────────
+
 def to_il(df):
     if df is None or len(df) == 0:
         return pd.DataFrame(columns=["Open", "High", "Low", "Close"])
+
     if isinstance(df.columns, pd.MultiIndex):
         df = df.copy()
         df.columns = df.columns.get_level_values(0)
+
     df = df[["Open", "High", "Low", "Close"]].dropna().astype(float)
+
     idx = pd.DatetimeIndex(df.index)
     idx = idx.tz_localize("UTC") if idx.tz is None else idx
+
     df.index = idx.tz_convert(IL)
     return df[~df.index.duplicated(keep="last")].sort_index()
 
@@ -73,8 +106,16 @@ def load_archive(path=None):
 
 def download(period, interval):
     import yfinance as yf
-    return to_il(yf.download(TICKER, period=period, interval=interval,
-                             auto_adjust=False, progress=False))
+
+    return to_il(
+        yf.download(
+            TICKER,
+            period=period,
+            interval=interval,
+            auto_adjust=False,
+            progress=False,
+        )
+    )
 
 
 def merge(old, new):
@@ -83,7 +124,7 @@ def merge(old, new):
 
 
 def session(df, day):
-    """Bars of one Israel date that start inside 03:00-21:20."""
+    """Bars of one Israel date starting inside 03:00–21:20."""
     d = df[df.index.date == day]
     m = d.index.hour * 60 + d.index.minute
     return d[(m >= SESSION_START) & (m < SESSION_END)]
@@ -92,64 +133,366 @@ def session(df, day):
 def day_problem(w):
     if len(w) == 0 or (w.index[0].hour, w.index[0].minute) != (3, 0):
         return "no 03:00 bar"
+
     if len(w) < MIN_DAY_BARS:
         return f"only {len(w)} hourly bars"
-    if len(w) > 1 and (np.abs(w.Open.values[1:] / w.Close.values[:-1] - 1) > MAX_GAP).any():
-        return "price gap over 2.5% (likely contract switch)"
+
+    if len(w) > 1:
+        gaps = np.abs(w.Open.values[1:] / w.Close.values[:-1] - 1)
+        if (gaps > MAX_GAP).any():
+            return "price gap over 2.5% (likely contract switch)"
+
     return None
 
 
 def history_days(hourly, before):
-    """Usable completed weekdays before `before`: list of (date, bars), plus skipped count."""
+    """Usable completed weekdays before `before`."""
     m = hourly.index.hour * 60 + hourly.index.minute
     s = hourly[(m >= SESSION_START) & (m < SESSION_END)]
-    good, skipped = [], 0
+
+    good = []
+    skipped = 0
+
     for day, w in s.groupby(s.index.date):
         if day >= before or day.weekday() > 4:
             continue
+
         if day_problem(w):
             skipped += 1
         else:
             good.append((day, w))
+
     return good, skipped
 
 
-# ── Function A ───────────────────────────────────────────────────────────────
-def boundaries(days, entry, window):
+# ── FUNCTION A: market-context similarity and boundaries ─────────────────────
+
+def context_features(days, index):
+    """
+    Features known at the opening of session index.
+
+    No information from the session being predicted is used in its own
+    context features.
+    """
+    if index <= 0:
+        return None
+
+    previous = days[index - 1][1]
+    current = days[index][1]
+
+    previous_close = float(previous.Close.iloc[-1])
+    current_open = float(current.Open.iloc[0])
+
+    if previous_close <= 0 or current_open <= 0:
+        return None
+
+    opening_gap = current_open / previous_close - 1.0
+
+    previous_range = (
+        float(previous.High.max()) - float(previous.Low.min())
+    ) / previous_close
+
+    returns = []
+
+    start = max(1, index - 5)
+    for j in range(start, index):
+        prior_close = float(days[j - 1][1].Close.iloc[-1])
+        this_close = float(days[j][1].Close.iloc[-1])
+
+        if prior_close > 0:
+            returns.append(this_close / prior_close - 1.0)
+
+    if not returns:
+        return None
+
+    recent_volatility = float(np.mean(np.abs(returns)))
+
+    weekday = days[index][0].weekday()
+    weekday_angle = 2.0 * math.pi * weekday / 5.0
+
+    return np.array(
+        [
+            opening_gap,
+            previous_range,
+            recent_volatility,
+            math.sin(weekday_angle),
+            math.cos(weekday_angle),
+        ],
+        dtype=float,
+    )
+
+
+def current_context(days, entry):
+    """
+    Current day's context, using the latest completed historical session
+    and today's actual 03:00 entry.
+    """
+    if not days:
+        return None
+
+    previous = days[-1][1]
+    previous_close = float(previous.Close.iloc[-1])
+
+    if previous_close <= 0 or entry <= 0:
+        return None
+
+    opening_gap = entry / previous_close - 1.0
+
+    previous_range = (
+        float(previous.High.max()) - float(previous.Low.min())
+    ) / previous_close
+
+    returns = []
+    start = max(1, len(days) - 5)
+
+    for j in range(start, len(days)):
+        prior_close = float(days[j - 1][1].Close.iloc[-1])
+        this_close = float(days[j][1].Close.iloc[-1])
+
+        if prior_close > 0:
+            returns.append(this_close / prior_close - 1.0)
+
+    if not returns:
+        return None
+
+    recent_volatility = float(np.mean(np.abs(returns)))
+
+    # Today's weekday is not inferred from price data.
+    today = datetime.now(IL).date()
+    weekday_angle = 2.0 * math.pi * today.weekday() / 5.0
+
+    return np.array(
+        [
+            opening_gap,
+            previous_range,
+            recent_volatility,
+            math.sin(weekday_angle),
+            math.cos(weekday_angle),
+        ],
+        dtype=float,
+    )
+
+
+def weighted_quantile(values, weights, quantile):
+    """Weighted empirical quantile."""
+    values = np.asarray(values, dtype=float)
+    weights = np.asarray(weights, dtype=float)
+
+    valid = (
+        np.isfinite(values)
+        & np.isfinite(weights)
+        & (weights > 0)
+    )
+
+    values = values[valid]
+    weights = weights[valid]
+
+    if len(values) == 0:
+        raise ValueError("No valid observations for weighted quantile")
+
+    order = np.argsort(values)
+    values = values[order]
+    weights = weights[order]
+
+    cumulative = np.cumsum(weights)
+    threshold = quantile * cumulative[-1]
+
+    position = int(np.searchsorted(cumulative, threshold, side="left"))
+    position = min(position, len(values) - 1)
+
+    return float(values[position])
+
+
+def similarity_weights(features, target):
+    """
+    Robustly scale features and calculate similarity weights.
+
+    All usable observations in the selected historical window are considered.
+    Similar days receive more weight; dissimilar days receive less weight.
+    """
+    matrix = np.asarray(features, dtype=float)
+    target = np.asarray(target, dtype=float)
+
+    if matrix.ndim != 2 or len(matrix) == 0:
+        raise ValueError("No historical context features available")
+
+    median = np.nanmedian(matrix, axis=0)
+    mad = np.nanmedian(np.abs(matrix - median), axis=0)
+
+    # Robust scale; fallback to standard deviation where MAD is zero.
+    scale = 1.4826 * mad
+    std = np.nanstd(matrix, axis=0)
+
+    scale = np.where(scale > 1e-12, scale, std)
+    scale = np.where(scale > 1e-12, scale, 1.0)
+
+    distances = np.sqrt(
+        np.mean(((matrix - target) / scale) ** 2, axis=1)
+    )
+
+    finite = np.isfinite(distances)
+    if not finite.any():
+        raise ValueError("Could not calculate historical similarity")
+
+    positive = distances[finite & (distances > 0)]
+
+    if len(positive):
+        bandwidth = float(np.median(positive))
+    else:
+        bandwidth = SIMILARITY_BANDWIDTH_FLOOR
+
+    bandwidth = max(bandwidth, SIMILARITY_BANDWIDTH_FLOOR)
+
+    weights = np.exp(-0.5 * (distances / bandwidth) ** 2)
+    weights[~finite] = 0.0
+
+    total = float(weights.sum())
+    if total <= 0:
+        raise ValueError("Historical similarity weights are empty")
+
+    weights /= total
+
+    effective_n = 1.0 / float(np.sum(weights ** 2))
+
+    return weights, distances, effective_n
+
+
+def boundaries(days, entry, window, target_context=None):
+    """
+    Independently calculate upper and lower 90% touch boundaries.
+
+    A historical upper excursion is the maximum high above that day's
+    03:00 open. A lower excursion is the maximum low below that open.
+
+    The 10th percentile of excursion distance corresponds to a 90% empirical
+    touch criterion. Each side is calculated independently.
+    """
+    if len(days) < 2:
+        raise ValueError("Not enough history to calculate boundaries")
+
     use = days[-window:]
-    up = np.array([w.High.max() / w.Open.iloc[0] - 1 for _, w in use])
-    down = np.array([1 - w.Low.min() / w.Open.iloc[0] for _, w in use])
-    du = float(np.quantile(up, 1 - PROB, method="lower"))
-    dd = float(np.quantile(down, 1 - PROB, method="lower"))
-    # Round toward the entry so rounding never lowers the touch frequency.
-    upper = math.floor(entry * (1 + du) / TICK + 1e-9) * TICK
-    lower = math.ceil(entry * (1 - dd) / TICK - 1e-9) * TICK
+
+    if target_context is None:
+        target_context = current_context(days, entry)
+
+    if target_context is None:
+        raise ValueError("Could not calculate current market context")
+
+    features = []
+    up = []
+    down = []
+    valid_days = []
+
+    # Context for each historical day is calculated from earlier sessions.
+    # The day being measured never contributes to its own context.
+    first_global_index = len(days) - len(use)
+
+    for local_index, (day, bars) in enumerate(use):
+        global_index = first_global_index + local_index
+
+        feature = context_features(days, global_index)
+        if feature is None:
+            continue
+
+        opening = float(bars.Open.iloc[0])
+        if opening <= 0:
+            continue
+
+        upper_excursion = float(bars.High.max()) / opening - 1.0
+        lower_excursion = 1.0 - float(bars.Low.min()) / opening
+
+        if not (
+            np.isfinite(upper_excursion)
+            and np.isfinite(lower_excursion)
+            and upper_excursion >= 0
+            and lower_excursion >= 0
+        ):
+            continue
+
+        features.append(feature)
+        up.append(upper_excursion)
+        down.append(lower_excursion)
+        valid_days.append(day)
+
+    if len(features) < MIN_EFFECTIVE_DAYS:
+        raise ValueError(
+            f"Only {len(features)} usable comparable-history observations"
+        )
+
+    weights, distances, effective_n = similarity_weights(
+        features, target_context
+    )
+
+    if effective_n < MIN_EFFECTIVE_DAYS:
+        raise ValueError(
+            "Insufficient effective comparable history "
+            f"(effective sample size {effective_n:.1f}; "
+            f"minimum {MIN_EFFECTIVE_DAYS})"
+        )
+
+    # At least 90% of the weighted historical sessions reached these
+    # distances. No fixed price-distance cap is applied.
+    up_distance = weighted_quantile(up, weights, 1.0 - PROB)
+    down_distance = weighted_quantile(down, weights, 1.0 - PROB)
+
+    # Round toward entry so rounding does not demand a farther touch.
+    upper = math.floor(entry * (1.0 + up_distance) / TICK + 1e-9) * TICK
+    lower = math.ceil(entry * (1.0 - down_distance) / TICK - 1e-9) * TICK
+
+    # Weighted historical touch frequencies at the selected levels.
+    upper_hit = np.asarray(up) >= (upper / entry - 1.0 - 1e-12)
+    lower_hit = np.asarray(down) >= (1.0 - lower / entry - 1e-12)
+
+    upper_frequency = float(np.sum(weights * upper_hit))
+    lower_frequency = float(np.sum(weights * lower_hit))
+
     return {
-        "window": window, "days_used": len(use), "upper": upper, "lower": lower,
-        "upper_freq_in_window": round(float((up >= upper / entry - 1 - 1e-12).mean()), 4),
-        "lower_freq_in_window": round(float((down >= 1 - lower / entry - 1e-12).mean()), 4),
-        "first_day": str(use[0][0]), "last_day": str(use[-1][0]),
+        "window": window,
+        "days_used": len(valid_days),
+        "effective_sample_size": round(effective_n, 1),
+        "upper": upper,
+        "lower": lower,
+        "upper_freq_in_window": round(upper_frequency, 4),
+        "lower_freq_in_window": round(lower_frequency, 4),
+        "first_day": str(valid_days[0]),
+        "last_day": str(valid_days[-1]),
+        "method": "market_context_weighted_90pct",
     }
 
 
-# ── Function B ───────────────────────────────────────────────────────────────
+# ── FUNCTION B: separate first-touch calculation ─────────────────────────────
+
 def first_touch_counts(o, h, l, c, spans, tgt_d, stop_d):
-    """spans = [(start, end_exclusive)]. Same counting rules as order_odds_pct()."""
+    """Same-bar hits are excluded from resolved first-touch results."""
     gaps = np.abs(o[1:] / c[:-1] - 1.0) * 100.0
     bad = np.concatenate([[False], gaps > MAX_GAP * 100])
-    n = {"target": 0, "stop": 0, "same_bar": 0, "neither": 0}
+
+    n = {
+        "target": 0,
+        "stop": 0,
+        "same_bar": 0,
+        "neither": 0,
+    }
+
     for i, j in spans:
         if j > len(o) or bad[i + 1:j].any():
             continue
+
         e = o[i]
+
         for side in (1, -1):
             hi, lo = h[i:j], l[i:j]
+
             if side == 1:
-                t_hit, s_hit = hi >= e + tgt_d, lo <= e - stop_d
+                t_hit = hi >= e + tgt_d
+                s_hit = lo <= e - stop_d
             else:
-                t_hit, s_hit = lo <= e - tgt_d, hi >= e + stop_d
+                t_hit = lo <= e - tgt_d
+                s_hit = hi >= e + stop_d
+
             ti = int(np.argmax(t_hit)) if t_hit.any() else None
             si = int(np.argmax(s_hit)) if s_hit.any() else None
+
             if ti is None and si is None:
                 n["neither"] += 1
             elif ti is not None and ti == si:
@@ -158,350 +501,744 @@ def first_touch_counts(o, h, l, c, spans, tgt_d, stop_d):
                 n["target"] += 1
             else:
                 n["stop"] += 1
+
     return n
 
 
 def order_odds(days, current, lower, upper):
-    """(TARGET/upper-first % or None, counts)."""
+    """Return TARGET/upper-first percentage, or None if insufficient cases."""
     if not (lower < current < upper) or not days:
         return None, {}
+
     bars = pd.concat([w for _, w in days])
-    spans, i = [], 0
+
+    spans = []
+    i = 0
+
     for _, w in days:
         spans.append((i, i + len(w)))
         i += len(w)
-    n = first_touch_counts(bars.Open.values, bars.High.values, bars.Low.values,
-                           bars.Close.values, spans, upper - current, current - lower)
-    res = n["target"] + n["stop"]
-    return (int(round(100.0 * n["target"] / res)) if res >= MIN_RESOLVED else None), n
+
+    n = first_touch_counts(
+        bars.Open.values,
+        bars.High.values,
+        bars.Low.values,
+        bars.Close.values,
+        spans,
+        upper - current,
+        current - lower,
+    )
+
+    resolved = n["target"] + n["stop"]
+
+    probability = (
+        int(round(100.0 * n["target"] / resolved))
+        if resolved >= MIN_RESOLVED
+        else None
+    )
+
+    return probability, n
 
 
 def touch_order(bars, lower, upper):
-    """UPPER / LOWER / AMBIGUOUS / NEITHER for the first boundary touched."""
+    """UPPER / LOWER / AMBIGUOUS / NEITHER."""
     for hi, lo in zip(bars.High.values, bars.Low.values):
-        u, d = hi >= upper, lo <= lower
-        if u or d:
-            return "AMBIGUOUS" if u and d else ("UPPER" if u else "LOWER")
+        upper_hit = hi >= upper
+        lower_hit = lo <= lower
+
+        if upper_hit or lower_hit:
+            if upper_hit and lower_hit:
+                return "AMBIGUOUS"
+            return "UPPER" if upper_hit else "LOWER"
+
     return "NEITHER"
 
 
 # ── prediction ───────────────────────────────────────────────────────────────
+
 def build_prediction(hourly, intraday, day, feed_msg=""):
     w = session(intraday, day)
+
     if len(w) == 0 or (w.index[0].hour, w.index[0].minute) != (3, 0):
         raise ValueError("the 03:00 IL 15-minute bar is not available")
-    entry, current = float(w.Open.iloc[0]), float(w.Close.iloc[-1])
+
+    entry = float(w.Open.iloc[0])
+    current = float(w.Close.iloc[-1])
+
     days, skipped = history_days(hourly, day)
-    if not days:
-        raise ValueError("no usable history")
-    live = boundaries(days, entry, LIVE_WINDOW)
-    shadow = boundaries(days, entry, SHADOW_WINDOW)
+
+    if len(days) < 2:
+        raise ValueError("not enough usable history")
+
+    target_context = current_context(days, entry)
+
+    live = boundaries(
+        days,
+        entry,
+        LIVE_WINDOW,
+        target_context=target_context,
+    )
+
+    shadow = boundaries(
+        days,
+        entry,
+        SHADOW_WINDOW,
+        target_context=target_context,
+    )
+
     already = touch_order(w, live["lower"], live["upper"])
-    p, counts = (None, {})
+
+    probability, counts = (None, {})
+
     if already == "NEITHER":
-        p, counts = order_odds(days, current, live["lower"], live["upper"])
+        probability, counts = order_odds(
+            days,
+            current,
+            live["lower"],
+            live["upper"],
+        )
+
     return {
-        "date": str(day), "entry": entry, "current_price": current,
-        "upper": live["upper"], "upper_probability": PROB,
-        "lower": live["lower"], "lower_probability": PROB,
+        "date": str(day),
+        "entry": entry,
+        "current_price": current,
+
+        "upper": live["upper"],
+        "upper_probability": PROB,
+
+        "lower": live["lower"],
+        "lower_probability": PROB,
+
         "touched_before_alert": already,
-        "p_target_first_pct": p,
-        "p_stop_first_pct": None if p is None else 100 - p,
+
+        "p_target_first_pct": probability,
+        "p_stop_first_pct": (
+            None if probability is None else 100 - probability
+        ),
+
         "odds_counts": counts,
-        "model_window": live, "shadow_250": shadow,
+
+        "model_window": live,
+        "shadow_250": shadow,
+
         "data_quality": {
-            "usable_history_days": len(days), "skipped_history_days": skipped,
-            "latest_15m_bar_il": w.index[-1].isoformat(), "feed_check": feed_msg,
+            "usable_history_days": len(days),
+            "skipped_history_days": skipped,
+            "latest_15m_bar_il": w.index[-1].isoformat(),
+            "feed_check": feed_msg,
         },
+
         "outcome": None,
     }
 
 
 # ── grading + learning ───────────────────────────────────────────────────────
+
 def grade(rec, hourly, today):
-    """Fill rec['outcome'] once. Returns True if it changed. Never re-grades."""
+    """Fill rec['outcome'] once. Never re-grade."""
     if rec.get("outcome") is not None:
         return False
+
     day = datetime.strptime(rec["date"], "%Y-%m-%d").date()
+
     if day >= today:
         return False
+
     w = session(hourly, day)
     why = day_problem(w)
+
     if not why and abs(w.Open.iloc[0] / rec["entry"] - 1) > BASIS_TOL:
         why = "03:00 price in history differs over 0.5% from recorded entry"
+
     if why:
         if (today - day).days < GIVE_UP_DAYS:
             return False
-        rec["outcome"] = {"status": "NO_DATA", "reason": why, "bars": len(w)}
+
+        rec["outcome"] = {
+            "status": "NO_DATA",
+            "reason": why,
+            "bars": len(w),
+        }
         return True
 
     def one(lower, upper):
         first = touch_order(w, lower, upper)
-        return {"upper_hit": bool(w.High.max() >= upper), "lower_hit": bool(w.Low.min() <= lower),
-                "first": first, "ambiguous_same_hourly_bar": first == "AMBIGUOUS"}
+
+        return {
+            "upper_hit": bool(w.High.max() >= upper),
+            "lower_hit": bool(w.Low.min() <= lower),
+            "first": first,
+            "ambiguous_same_hourly_bar": first == "AMBIGUOUS",
+        }
 
     out = one(rec["lower"], rec["upper"])
+
     pre = rec.get("touched_before_alert", "NEITHER")
-    if pre != "NEITHER":                       # 15m bars at alert time are finer
+
+    if pre != "NEITHER":
         out["first"] = pre
         out["ambiguous_same_hourly_bar"] = False
-    s = rec["shadow_250"]
-    out.update(status="GRADED", high=float(w.High.max()), low=float(w.Low.min()),
-               bars=len(w), shadow_250=one(s["lower"], s["upper"]))
+
+    shadow = rec["shadow_250"]
+
+    out.update(
+        status="GRADED",
+        high=float(w.High.max()),
+        low=float(w.Low.min()),
+        bars=len(w),
+        shadow_250=one(shadow["lower"], shadow["upper"]),
+    )
+
     rec["outcome"] = out
     return True
 
 
 def wilson(k, n, z=1.96):
     p = k / n
+
     mid = (p + z * z / (2 * n)) / (1 + z * z / n)
-    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
-    return [round(max(0.0, mid - half), 3), round(min(1.0, mid + half), 3)]
+
+    half = (
+        z
+        * math.sqrt(
+            p * (1 - p) / n + z * z / (4 * n * n)
+        )
+        / (1 + z * z / n)
+    )
+
+    return [
+        round(max(0.0, mid - half), 3),
+        round(min(1.0, mid + half), 3),
+    ]
 
 
 def learning_report(records):
-    graded = [r for r in records if (r.get("outcome") or {}).get("status") == "GRADED"]
+    graded = [
+        r for r in records
+        if (r.get("outcome") or {}).get("status") == "GRADED"
+    ]
+
     last = graded[-CALIB_N:]
-    rep = {"graded_total": len(graded), "rolling_n": len(last), "required": CALIB_N,
-           "status": "INSUFFICIENT", "model_window": LIVE_WINDOW}
-    odds = [r for r in graded if r.get("p_target_first_pct") is not None
-            and r["outcome"]["first"] in ("UPPER", "LOWER")][-CALIB_N:]
+
+    rep = {
+        "graded_total": len(graded),
+        "rolling_n": len(last),
+        "required": CALIB_N,
+        "status": "INSUFFICIENT",
+        "model_window": LIVE_WINDOW,
+    }
+
+    odds = [
+        r for r in graded
+        if r.get("p_target_first_pct") is not None
+        and r["outcome"]["first"] in ("UPPER", "LOWER")
+    ][-CALIB_N:]
+
     if odds:
-        err = [(r["p_target_first_pct"] / 100 - (r["outcome"]["first"] == "UPPER")) ** 2 for r in odds]
+        errors = [
+            (
+                r["p_target_first_pct"] / 100
+                - (r["outcome"]["first"] == "UPPER")
+            ) ** 2
+            for r in odds
+        ]
+
         rep["first_touch"] = {
-            "n": len(odds), "brier": round(float(np.mean(err)), 4), "coin_flip_brier": 0.25,
-            "mean_stated_target_first": round(float(np.mean([r["p_target_first_pct"] for r in odds])) / 100, 3),
-            "observed_target_first": round(float(np.mean([r["outcome"]["first"] == "UPPER" for r in odds])), 3),
+            "n": len(odds),
+            "brier": round(float(np.mean(errors)), 4),
+            "coin_flip_brier": 0.25,
+            "mean_stated_target_first": round(
+                float(np.mean([
+                    r["p_target_first_pct"] for r in odds
+                ])) / 100,
+                3,
+            ),
+            "observed_target_first": round(
+                float(np.mean([
+                    r["outcome"]["first"] == "UPPER"
+                    for r in odds
+                ])),
+                3,
+            ),
             "enough_data": len(odds) >= CALIB_N,
         }
+
     if not last:
         return rep
+
     n = len(last)
-    for label, src in (("live_120", lambda r: r["outcome"]), ("shadow_250", lambda r: r["outcome"]["shadow_250"])):
+
+    for label, source in (
+        ("live_120", lambda r: r["outcome"]),
+        ("shadow_250", lambda r: r["outcome"]["shadow_250"]),
+    ):
         block = {}
+
         for side in ("upper", "lower"):
-            k = sum(bool(src(r)[side + "_hit"]) for r in last)
-            ci = wilson(k, n)
-            block[side] = {"hit_rate": round(k / n, 3), "ci95": ci, "90_inside_ci": ci[0] <= PROB <= ci[1]}
+            hits = sum(
+                bool(source(r)[side + "_hit"])
+                for r in last
+            )
+
+            ci = wilson(hits, n)
+
+            block[side] = {
+                "hit_rate": round(hits / n, 3),
+                "ci95": ci,
+                "90_inside_ci": ci[0] <= PROB <= ci[1],
+            }
+
         rep[label] = block
+
     if n >= CALIB_N:
-        ok = all(rep["live_120"][s]["90_inside_ci"] for s in ("upper", "lower"))
+        ok = all(
+            rep["live_120"][side]["90_inside_ci"]
+            for side in ("upper", "lower")
+        )
+
         rep["status"] = "NOT_REJECTED" if ok else "MISCALIBRATED"
-        miss = {k: sum(abs(rep[k][s]["hit_rate"] - PROB) for s in ("upper", "lower")) / 2
-                for k in ("live_120", "shadow_250")}
+
+        miss = {
+            key: sum(
+                abs(rep[key][side]["hit_rate"] - PROB)
+                for side in ("upper", "lower")
+            ) / 2
+            for key in ("live_120", "shadow_250")
+        }
+
         if miss["live_120"] - miss["shadow_250"] >= 0.05:
-            rep["proposal"] = ("250-day window was closer to 90% over the last 30 graded days. "
-                               "Proposal only; the model is unchanged.")
+            rep["proposal"] = (
+                "250-day window was closer to 90% over the last "
+                "30 graded days. Proposal only; the model is unchanged."
+            )
+
     return rep
 
 
 def update_learning(log):
-    rep = learning_report(log["records"])
-    log["learning"] = rep
-    prior = log.setdefault("proposals", [])
-    if "proposal" in rep and (not prior or rep["graded_total"] - prior[-1]["graded_total"] >= CALIB_N):
-        prior.append({"graded_total": rep["graded_total"], "text": rep["proposal"]})
+    report = learning_report(log["records"])
+    log["learning"] = report
+
+    proposals = log.setdefault("proposals", [])
+
+    if "proposal" in report and (
+        not proposals
+        or report["graded_total"] - proposals[-1]["graded_total"] >= CALIB_N
+    ):
+        proposals.append({
+            "graded_total": report["graded_total"],
+            "text": report["proposal"],
+        })
 
 
 # ── message ──────────────────────────────────────────────────────────────────
-def format_alert(p, rep):
-    up_c, dn_c = p["upper"] - p["entry"], p["entry"] - p["lower"]
-    L = ["ANTI HUNT — DAILY PROBABILITY SETUP", "",
-         f"Date: {p['date']}", f"Entry: {p['entry']:.2f}c (03:00 IL)",
-         f"Current price: {p['current_price']:.2f}c", "",
-         f"TARGET / UPPER BOUNDARY: {p['upper']:.2f}c (+{up_c:.2f}c)",
-         "Estimated probability of being reached: 90%", "",
-         f"STOP / LOWER BOUNDARY: {p['lower']:.2f}c (-{dn_c:.2f}c)",
-         "Estimated probability of being reached: 90%", ""]
-    pre = p["touched_before_alert"]
+
+def format_alert(prediction, report):
+    upper_distance = prediction["upper"] - prediction["entry"]
+    lower_distance = prediction["entry"] - prediction["lower"]
+
+    lines = [
+        "ANTI HUNT — DAILY PROBABILITY SETUP",
+        "",
+        f"Date: {prediction['date']}",
+        f"Entry: {prediction['entry']:.2f}c (03:00 IL)",
+        f"Current price: {prediction['current_price']:.2f}c",
+        "",
+        f"TARGET / UPPER BOUNDARY: {prediction['upper']:.2f}c "
+        f"(+{upper_distance:.2f}c)",
+        "Estimated probability of being reached: 90%",
+        "",
+        f"STOP / LOWER BOUNDARY: {prediction['lower']:.2f}c "
+        f"(-{lower_distance:.2f}c)",
+        "Estimated probability of being reached: 90%",
+        "",
+        "Boundary selection: historical market-context similarity.",
+    ]
+
+    pre = prediction["touched_before_alert"]
+
     if pre != "NEITHER":
-        L.append({"UPPER": "UPPER boundary was ALREADY REACHED before this alert.",
-                  "LOWER": "LOWER boundary was ALREADY REACHED before this alert.",
-                  "AMBIGUOUS": "BOTH boundaries touched in one bar before this alert."}[pre])
-        L.append("No first-touch odds today.")
-    elif p["p_target_first_pct"] is None:
-        L.append("TARGET FIRST / STOP FIRST: not available (not enough resolved history).")
+        lines.append({
+            "UPPER": "UPPER boundary was ALREADY REACHED before this alert.",
+            "LOWER": "LOWER boundary was ALREADY REACHED before this alert.",
+            "AMBIGUOUS": "BOTH boundaries touched in one bar before this alert.",
+        }[pre])
+
+        lines.append("No first-touch odds today.")
+
+    elif prediction["p_target_first_pct"] is None:
+        lines.append(
+            "TARGET FIRST / STOP FIRST: not available "
+            "(not enough resolved history)."
+        )
+
     else:
-        L += [f"TARGET FIRST: {p['p_target_first_pct']}%", f"STOP FIRST: {p['p_stop_first_pct']}%"]
-        c = p["odds_counts"]
-        total = sum(c.values())
-        L.append(f"(from {c['target'] + c['stop']} of {total} history cases; "
-                 f"{c['same_bar']} order unknown, {c['neither']} neither)")
-    L += ["", "Prediction period: 03:00–21:20 Israel time."]
-    if p["model_window"]["days_used"] < LIVE_WINDOW:
-        L.append(f"WARNING: only {p['model_window']['days_used']} history days (need {LIVE_WINDOW}).")
-    if rep["status"] == "INSUFFICIENT":
-        L.append(f"WARNING: not yet checked live ({rep['rolling_n']}/{CALIB_N} graded days).")
-    elif rep["status"] == "MISCALIBRATED":
-        L.append("WARNING: last 30 days do NOT match the stated 90%.")
-    if min(up_c, dn_c) < 4 * SPREAD_C:
-        L.append(f"WARNING: a boundary is under 4x the ~{SPREAD_C}c spread.")
-    if rep.get("proposal"):
-        L.append(rep["proposal"])
-    return "\n".join(L)
+        lines += [
+            f"TARGET FIRST: {prediction['p_target_first_pct']}%",
+            f"STOP FIRST: {prediction['p_stop_first_pct']}%",
+        ]
+
+        counts = prediction["odds_counts"]
+        total = sum(counts.values())
+
+        lines.append(
+            f"(from {counts['target'] + counts['stop']} of {total} "
+            f"history cases; {counts['same_bar']} order unknown, "
+            f"{counts['neither']} neither)"
+        )
+
+    lines += ["", "Prediction period: 03:00–21:20 Israel time."]
+
+    model = prediction["model_window"]
+
+    lines.append(
+        f"Comparable history: {model['days_used']} days; "
+        f"effective sample size: {model['effective_sample_size']}."
+    )
+
+    if report["status"] == "INSUFFICIENT":
+        lines.append(
+            f"WARNING: not yet checked live "
+            f"({report['rolling_n']}/{CALIB_N} graded days)."
+        )
+
+    elif report["status"] == "MISCALIBRATED":
+        lines.append(
+            "WARNING: last 30 graded days do NOT match the stated 90%."
+        )
+
+    if min(upper_distance, lower_distance) < 4 * SPREAD_C:
+        lines.append(
+            f"WARNING: a boundary is under 4x the ~{SPREAD_C}c spread."
+        )
+
+    if report.get("proposal"):
+        lines.append(report["proposal"])
+
+    return "\n".join(lines)
 
 
 # ── log + git claim ──────────────────────────────────────────────────────────
+
 def load_log(root):
-    # A damaged log raises: never replace history with an empty file.
-    log = json.loads((Path(root) / LOG_NAME).read_text(encoding="utf-8"))
+    # A damaged log raises; history is never silently replaced.
+    log = json.loads(
+        (Path(root) / LOG_NAME).read_text(encoding="utf-8")
+    )
+
     if not isinstance(log.get("records"), list):
         raise ValueError("log has no records list")
+
     return log
 
 
 def save_log(root, log):
-    tmp = Path(root) / (LOG_NAME + ".tmp")
-    tmp.write_text(json.dumps(log, indent=2), encoding="utf-8")
-    os.replace(tmp, Path(root) / LOG_NAME)
+    temporary = Path(root) / (LOG_NAME + ".tmp")
+
+    temporary.write_text(
+        json.dumps(log, indent=2),
+        encoding="utf-8",
+    )
+
+    os.replace(temporary, Path(root) / LOG_NAME)
 
 
 def git(root, *args, check=True):
-    r = subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
-    if check and r.returncode:
-        raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()}")
-    return r
+    result = subprocess.run(
+        ["git", *args],
+        cwd=root,
+        capture_output=True,
+        text=True,
+    )
+
+    if check and result.returncode:
+        raise RuntimeError(
+            f"git {' '.join(args)}: {result.stderr.strip()}"
+        )
+
+    return result
 
 
-def sync_and_commit(root, branch, change, message, attempts=6):
-    """Compare-and-swap on the remote branch: reset to its tip, apply `change`, push
-    (no merge, no force). A rejected push starts over from the new tip.
-    `change(log)` returning False means nothing to do. Returns True if pushed."""
+def sync_and_commit(
+    root,
+    branch,
+    change,
+    message,
+    attempts=6,
+):
+    """Compare-and-swap update of the separate probability log."""
     if os.environ.get("GITHUB_ACTIONS") != "true":
-        raise RuntimeError("refusing git reset outside GitHub Actions")
+        raise RuntimeError(
+            "refusing git reset outside GitHub Actions"
+        )
+
     for attempt in range(attempts):
         git(root, "fetch", "origin", branch)
         git(root, "reset", "--hard", f"origin/{branch}")
+
         log = load_log(root)
+
         if change(log) is False:
             return False
+
         save_log(root, log)
+
         git(root, "add", LOG_NAME)
-        if git(root, "diff", "--cached", "--quiet", check=False).returncode == 0:
+
+        if git(
+            root,
+            "diff",
+            "--cached",
+            "--quiet",
+            check=False,
+        ).returncode == 0:
             return False
+
         git(root, "commit", "-m", f"{message} [skip ci]")
-        if git(root, "push", "origin", f"HEAD:{branch}", check=False).returncode == 0:
+
+        pushed = git(
+            root,
+            "push",
+            "origin",
+            f"HEAD:{branch}",
+            check=False,
+        )
+
+        if pushed.returncode == 0:
             return True
+
         time.sleep(2 * (attempt + 1))
+
     raise RuntimeError("could not push the probability log")
 
 
 def find(log, day):
-    return next((r for r in log["records"] if r["date"] == day), None)
+    return next(
+        (record for record in log["records"] if record["date"] == day),
+        None,
+    )
 
 
 def deliver(root, branch, pred, send, now_fn, run_id=""):
-    """Claim the date (pushed) -> send once -> record the result."""
+    """Claim date, send once, then record delivery result."""
     day = pred["date"]
 
     def claim(log):
         if find(log, day):
             return False
-        rec = dict(pred, delivery={"status": "claimed", "run_id": run_id,
-                                   "claimed_at": now_fn().isoformat()})
-        log["records"].append(rec)
 
-    if not sync_and_commit(root, branch, claim, f"antihunt probability: claim {day}"):
+        record = dict(
+            pred,
+            delivery={
+                "status": "claimed",
+                "run_id": run_id,
+                "claimed_at": now_fn().isoformat(),
+            },
+        )
+
+        log["records"].append(record)
+
+    if not sync_and_commit(
+        root,
+        branch,
+        claim,
+        f"antihunt probability: claim {day}",
+    ):
         print(f"{day} already claimed by another run; nothing sent.")
         return "duplicate"
 
-    rep = load_log(root).get("learning") or learning_report(load_log(root)["records"])
+    log = load_log(root)
+    report = log.get("learning") or learning_report(log["records"])
+
     if now_fn().time() >= SEND_BEFORE:
         status = "not_sent_after_cutoff"
+
     else:
         try:
-            status = "sent" if send(format_alert(pred, rep)) else "send_failed"
+            status = (
+                "sent"
+                if send(format_alert(pred, report))
+                else "send_failed"
+            )
+
         except Exception as exc:
             print(f"send error: {exc}")
             status = "send_failed"
 
-    def result(log):
-        find(log, day)["delivery"].update(status=status, finished_at=now_fn().isoformat())
+    def record_result(log):
+        find(log, day)["delivery"].update(
+            status=status,
+            finished_at=now_fn().isoformat(),
+        )
 
-    sync_and_commit(root, branch, result, f"antihunt probability: {status} {day}")
+    sync_and_commit(
+        root,
+        branch,
+        record_result,
+        f"antihunt probability: {status} {day}",
+    )
+
     return status
 
 
 def grade_and_save(root, branch, hourly, today):
     def change(log):
-        changed = [grade(r, hourly, today) for r in log["records"]]
+        changed = [
+            grade(record, hourly, today)
+            for record in log["records"]
+        ]
+
         if not any(changed):
             return False
+
         update_learning(log)
 
-    sync_and_commit(root, branch, change, "antihunt probability: grade outcomes")
+    sync_and_commit(
+        root,
+        branch,
+        change,
+        "antihunt probability: grade outcomes",
+    )
 
 
 # ── main ─────────────────────────────────────────────────────────────────────
+
 def main():
     scheduled = "--scheduled" in sys.argv
+
     now_fn = lambda: datetime.now(IL)
     now = now_fn()
     today = now.date()
-    # Reused read-only from the existing AntiHunt file (its main() does not run on import).
+
+    # Read-only import from existing AntiHunt code.
     import anti_hunt_filter_v5_SPIKE_WATCH_SETUP_RECOMMENDATION_PRICES as ah
+
     branch = os.environ.get("GITHUB_REF_NAME", "main")
 
     if scheduled:
         if today.weekday() > 4 or today in ah.HOLIDAYS:
             print(f"{today}: weekend or exchange holiday. Nothing sent.")
             return 0
+
         git(ROOT, "fetch", "origin", branch)
+
         if os.environ.get("GITHUB_ACTIONS") == "true":
             git(ROOT, "reset", "--hard", f"origin/{branch}")
-        rec = find(load_log(ROOT), str(today))
-        if rec:
-            status = rec["delivery"]["status"]
+
+        existing = find(load_log(ROOT), str(today))
+
+        if existing:
+            status = existing["delivery"]["status"]
             print(f"{today} already handled: {status}.")
-            # An unfinished claim means delivery is unknown: report it, do not resend.
             return 0 if status == "sent" else 1
+
         if now.time() < SEND_FROM:
             print("Before 03:15 IL. Nothing sent.")
             return 0
+
         if now.time() >= SEND_BEFORE:
-            print("::error::After 04:00 IL and no probability alert today. No late alert.")
+            print(
+                "::error::After 04:00 IL and no probability alert today. "
+                "No late alert."
+            )
             return 1
 
     while True:
         try:
-            hourly = merge(load_archive(), download("730d", "1h"))
+            hourly = merge(
+                load_archive(),
+                download("730d", "1h"),
+            )
+
             intraday = download("5d", "15m")
+
             ok, feed_msg = ah.front_month_feed_check(
-                intraday.tz_convert("UTC"))
+                intraday.tz_convert("UTC")
+            )
+
             print(f"FEED GUARD | {feed_msg}")
+
             if not ok:
                 raise ValueError(f"feed guard: {feed_msg}")
+
             day = today
-            if not scheduled:   # dry run works at any hour: use the latest date with a 03:00 bar
-                day = max(t.date() for t in intraday.index if (t.hour, t.minute) == (3, 0))
-            pred = build_prediction(hourly, intraday, day, feed_msg)
+
+            if not scheduled:
+                # Dry run: use the latest date with a 03:00 bar.
+                available = [
+                    stamp.date()
+                    for stamp in intraday.index
+                    if (stamp.hour, stamp.minute) == (3, 0)
+                ]
+
+                if not available:
+                    raise ValueError("no 03:00 bar found in intraday data")
+
+                day = max(available)
+
+            prediction = build_prediction(
+                hourly,
+                intraday,
+                day,
+                feed_msg,
+            )
+
             break
+
         except Exception as exc:
             print(f"Data not ready: {exc}")
+
             if not scheduled or now_fn().time() >= DATA_WAIT_UNTIL:
-                print("::error::No usable data; no probability alert sent.")
+                print(
+                    "::error::No usable data; "
+                    "no probability alert sent."
+                )
                 return 1
+
             time.sleep(180)
 
     if not scheduled:
         log = load_log(ROOT)
+
         print("DRY RUN: nothing sent, nothing saved.\n")
-        print(format_alert(pred, learning_report(log["records"])))
+        print(
+            format_alert(
+                prediction,
+                learning_report(log["records"]),
+            )
+        )
+
         return 0
 
-    # Grading problems must not block today's alert.
+    # Grading failure must not prevent today's alert.
     grading_failed = False
+
     try:
-        grade_and_save(ROOT, branch, hourly, today)
+        grade_and_save(
+            ROOT,
+            branch,
+            hourly,
+            today,
+        )
+
     except Exception as exc:
         print(f"::error::grading failed: {exc}")
         grading_failed = True
 
-    status = deliver(ROOT, branch, pred, ah.send_telegram_alert, now_fn,
-                     os.environ.get("GITHUB_RUN_ID", ""))
+    status = deliver(
+        ROOT,
+        branch,
+        prediction,
+        ah.send_telegram_alert,
+        now_fn,
+        os.environ.get("GITHUB_RUN_ID", ""),
+    )
+
     print(f"RESULT: {status}")
+
     if status in ("send_failed", "not_sent_after_cutoff") or grading_failed:
         return 1
+
     return 0
 
 
