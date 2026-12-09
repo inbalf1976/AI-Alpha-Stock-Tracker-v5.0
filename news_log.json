@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2026-12-09T23:40:54.412607+00:00",
+    "total_scanned": 216,
+    "flagged_count": 160,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 15:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 19 Nov 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll",
+        "link": "https://www.investing.com/news/commodities-news/japan-firms-see-middle-east-conflict-oil-prices-as-top-risk-for-2027-reuters-poll-5077794",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 23:06:22",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Brent settles lower as solid U.S. crude build offsets tanker attacks",
+        "link": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 22:19:17",
+        "matched_keywords": [
+          "crude"
+        ]
+      },
+      {
+        "title": "US wheat futures hit contract lows as global supply weighs",
+        "link": "https://www.investing.com/news/commodities-news/us-wheat-futures-hit-contract-lows-as-global-supply-weighs-93CH-5077475",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 21:23:57",
+        "matched_keywords": [
+          "wheat"
+        ]
+      },
+      {
+        "title": "Oil settles $1 lower on hefty US crude stock build",
+        "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 20:30:35",
+        "matched_keywords": [
+          "crude",
+          "oil"
+        ]
+      },
+      {
+        "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
+        "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 19:21:33",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "’Loss of innocence’: Saudis adjust to life in the shadow of war",
+        "link": "https://www.investing.com/news/commodities-news/loss-of-innocence-saudis-adjust-to-life-in-the-shadow-of-war-5077110",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 18:12:59",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "CBOT March wheat hits contract low on ample supply",
+        "link": "https://www.investing.com/news/commodities-news/cbot-march-wheat-hits-contract-low-on-ample-supply-93CH-5076753",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 14:23:07",
+        "matched_keywords": [
+          "wheat"
+        ]
+      },
+      {
+        "title": "EU should weigh sanctions to counter Russia’s recruitment of foreign fighters, diplomatic service says",
+        "link": "https://www.investing.com/news/commodities-news/eu-should-weigh-sanctions-to-counter-russias-recruitment-of-foreign-fighters-diplomatic-service-says-5076207",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-09 12:18:44",
+        "matched_keywords": [
+          "sanction"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global wheat futures fell to contract lows due to ample global supplies, while energy markets saw Brent oil settle lower on solid U.S. crude stock builds despite Middle East tensions and maritime security issues. Meanwhile, the Federal Reserve maintained hawkish signaling, adding upward pressure to the U.S. dollar and weighing on commodities like gold.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "other_fundamental",
+      "usd_ils_impact": {
+        "direction": "BULLISH",
+        "reason": "Federal Reserve rate hike expectations and tightening outlook strengthen the U.S. dollar against regional emerging market currencies."
+      },
+      "key_risk": "Escalating Middle Eastern geopolitical tensions impacting vital maritime chokepoints like the Strait of Hormuz and Red Sea, potentially spilling over into broader supply chain and energy shocks.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": false,
+      "immediate_risk_reason": "",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-09T07:46:07.424356+00:00",
     "total_scanned": 208,
     "flagged_count": 150,
@@ -31910,164 +32074,6 @@
       "immediate_risk": true,
       "immediate_risk_reason": "Ongoing Houthi attacks on Aramco facilities and strikes on tankers transiting the Strait of Hormuz present an active, escalating disruption to regional transit and energy infrastructure.",
       "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-03T17:25:49.842233+00:00",
-    "total_scanned": 222,
-    "flagged_count": 157,
-    "flagged_headlines": [
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with former employee of Sandy Spring Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Tue, 22 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement actions with former employee of Northstar Bank, former employee of American Express Travel Related Services Company, Inc., and former employee of Regions Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 18 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "The Treasury Department started Trump accounts for 60 million kids — but families still have to take this step if they want one",
-        "link": "https://www.marketwatch.com/story/the-treasury-department-started-trump-accounts-for-60-million-kids-but-families-still-have-to-take-this-step-if-they-want-one-003d9282?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Sat, 03 Oct 2026 15:06:00 GMT",
-        "matched_keywords": [
-          "treasury"
-        ]
-      },
-      {
-        "title": "Beyond the gas pump: How much oil do we really consume?",
-        "link": "https://www.investing.com/news/commodities-news/beyond-the-gas-pump-how-much-oil-do-we-really-consume-4930832",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-03 10:51:54",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil set for weekly loss on supply recovery, G7’s release of emergency stocks",
-        "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-us-weighs-more-middle-east-military-presence-4928800",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-02 20:56:20",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Gold set for fifth negative week in six amid surging dollar, Treasury bond rout",
-        "link": "https://www.investing.com/news/commodities-news/gold-steadies-as-stronger-dollar-higher-yields-weigh-us-jobs-data-awaited-4928890",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-02 20:04:44",
-        "matched_keywords": [
-          "treasury"
-        ]
-      },
-      {
-        "title": "London Gas Oil clings to support in strong downtrend: Live levels",
-        "link": "https://www.investing.com/news/commodities-news/london-gas-oil-tests-1400-support-in-distribution-range-live-93CH-4921028",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-02 19:19:02",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Crude Oil WTI stuck in $88-$94 range: Live levels",
-        "link": "https://www.investing.com/news/commodities-news/crude-oil-wti-tests-95609773-resistance-wall-live-levels-93CH-4919472",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-02 19:19:01",
-        "matched_keywords": [
-          "crude",
-          "oil"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Financial markets are digesting Federal Reserve regulatory updates and a surging US dollar that is weighing heavily on commodities like gold. Meanwhile, crude oil faces weekly losses due to supply recoveries and emergency stock releases, while geopolitical tensions persist in the Strait of Hormuz with Iranian tanker incidents.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH with a 1-sentence reason: A surging US dollar and ongoing regional geopolitical tensions typically support strength in USD against emerging market currencies like the Israeli Shekel (ILS).",
-      "key_risk": "Escalating maritime security incidents and attacks in the Strait of Hormuz threatening broader energy and commodity trade flows.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Active tanker strikes by Iran in the Strait of Hormuz and a high volume of vessels transiting dark present an ongoing, immediate maritime security risk.",
-      "wheat_impact": "BEARISH"
     }
   }
 ]
