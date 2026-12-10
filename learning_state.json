@@ -23118,7 +23118,12 @@
         "high_quality": false,
         "dow_note": "STRONG_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "EXPIRED",
+      "spike_resolved_at": "2026-12-10T09:45:00-06:00",
+      "spike_mfe": 5.5,
+      "spike_mae": 5.25,
+      "spike_close_move": -1.0
     },
     {
       "outcome_version": 5,
