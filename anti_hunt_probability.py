@@ -76,6 +76,8 @@ GIVE_UP_DAYS = 10
 # These control statistical weighting, not price boundaries.
 MIN_EFFECTIVE_DAYS = 20
 
+MONITOR_STATE_FILE = Path("wheat_monitor_state.json")
+
 # Percentage moves from the 03:00 entry shown in the alert table.
 TABLE_THRESHOLDS = (0.50, 0.75, 1.00, 1.50, 1.75, 2.00, 2.50)
 SIMILARITY_BANDWIDTH_FLOOR = 0.10
@@ -552,6 +554,51 @@ def threshold_table(days, entry, window, target_context=None):
     return rows
 
 
+def close_direction(days, entry, window, target_context=None):
+    """
+    Weighted history: did the day close (last 03:00-21:20 bar) above or
+    below its 03:00 open? Same window and market-context weights as
+    boundaries() and threshold_table().
+    """
+    use = days[-window:]
+    first_global_index = len(days) - len(use)
+
+    if target_context is None:
+        target_context = current_context(days, entry)
+
+    if target_context is None:
+        raise ValueError("Could not calculate current market context")
+
+    features = []
+    moves = []
+
+    for local_index, (day, bars) in enumerate(use):
+        feature = context_features(days, first_global_index + local_index)
+        if feature is None:
+            continue
+
+        opening = float(bars.Open.iloc[0])
+        if opening <= 0:
+            continue
+
+        features.append(feature)
+        moves.append(float(bars.Close.iloc[-1]) - opening)
+
+    if len(features) < MIN_EFFECTIVE_DAYS:
+        raise ValueError("Not enough history for close direction")
+
+    weights, _, _ = similarity_weights(features, target_context)
+
+    up = sum(w for w, mv in zip(weights, moves) if mv > 0)
+    down = sum(w for w, mv in zip(weights, moves) if mv < 0)
+
+    return {
+        "up": round(float(up), 4),
+        "down": round(float(down), 4),
+        "flat": round(float(1.0 - up - down), 4),
+    }
+
+
 # ── FUNCTION B: separate first-touch calculation ─────────────────────────────
 
 def first_touch_counts(o, h, l, c, spans, tgt_d, stop_d):
@@ -648,6 +695,34 @@ def touch_order(bars, lower, upper):
 
 # ── prediction ───────────────────────────────────────────────────────────────
 
+def monitor_daily_direction(today):
+    """
+    The wheat monitor's own daily closing direction (UP/DOWN vs the day's
+    open) and its confidence, read from wheat_monitor_state.json, which the
+    monitor writes at ~03:06 IL. Returns None unless that state was saved
+    today, so a stale call is never shown as today's.
+    """
+    try:
+        state = json.loads(MONITOR_STATE_FILE.read_text())
+        checked = datetime.fromisoformat(state["last_check"]).astimezone(IL)
+        direction = state.get("last_direction")
+        confidence = state.get("last_confidence")
+
+        if checked.date() != today:
+            return None
+        if direction not in ("UP", "DOWN") or confidence is None:
+            return None
+
+        return {
+            "direction": direction,
+            "confidence": round(float(confidence), 4),
+            "checked_at": checked.strftime("%H:%M"),
+        }
+    except Exception as exc:
+        print(f"Monitor daily direction unavailable: {exc}")
+        return None
+
+
 def build_prediction(hourly, intraday, day, feed_msg=""):
     w = session(intraday, day)
 
@@ -691,6 +766,19 @@ def build_prediction(hourly, intraday, day, feed_msg=""):
         print(f"Threshold table unavailable: {exc}")
         table = None
 
+    monitor_dir = monitor_daily_direction(day)
+
+    try:
+        close_dir = close_direction(
+            days,
+            entry,
+            LIVE_WINDOW,
+            target_context=target_context,
+        )
+    except Exception as exc:
+        print(f"Close direction unavailable: {exc}")
+        close_dir = None
+
     # Threshold levels already reached today, before this alert.
     table_touched = []
     if table:
@@ -727,6 +815,8 @@ def build_prediction(hourly, intraday, day, feed_msg=""):
 
         "touched_before_alert": already,
         "threshold_table": table,
+        "close_direction": close_dir,
+        "monitor_direction": monitor_dir,
         "threshold_touched_before_alert": table_touched,
 
         "p_target_first_pct": probability,
@@ -971,6 +1061,34 @@ def format_alert(prediction, report):
         "Estimated probability of being reached: 90%",
         "",
     ]
+
+    close_dir = prediction.get("close_direction")
+    monitor_dir = prediction.get("monitor_direction")
+
+    if monitor_dir:
+        below_above = "below" if monitor_dir["direction"] == "DOWN" else "above"
+        lines += [
+            f"Daily direction ({monitor_dir['checked_at']} IL wheat monitor): "
+            f"{monitor_dir['direction']} "
+            f"{monitor_dir['confidence'] * 100:.0f}% model confidence "
+            f"— closing {below_above} open price "
+            f"{prediction['entry']:.2f}c",
+            "",
+        ]
+    elif close_dir:
+        if close_dir["up"] >= close_dir["down"]:
+            lean, lean_p = "UP", close_dir["up"]
+        else:
+            lean, lean_p = "DOWN", close_dir["down"]
+
+        lines += [
+            f"Open price: {prediction['entry']:.2f}c | "
+            f"Close direction vs open (21:20 IL): "
+            f"{lean} {lean_p * 100:.0f}% probability "
+            f"(UP {close_dir['up'] * 100:.0f}% / "
+            f"DOWN {close_dir['down'] * 100:.0f}%)",
+            "",
+        ]
 
     table = prediction.get("threshold_table")
 
