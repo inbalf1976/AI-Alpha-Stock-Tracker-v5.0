@@ -1,6 +1,56 @@
 {
   "version": 1,
-  "records": [],
+  "records": [
+    {
+      "date": "2026-12-10",
+      "entry": 567.75,
+      "current_price": 569.5,
+      "upper": 569.0,
+      "upper_probability": 0.9,
+      "lower": 566.75,
+      "lower_probability": 0.9,
+      "touched_before_alert": "UPPER",
+      "p_target_first_pct": null,
+      "p_stop_first_pct": null,
+      "odds_counts": {},
+      "model_window": {
+        "window": 120,
+        "days_used": 120,
+        "effective_sample_size": 108.1,
+        "upper": 569.0,
+        "lower": 566.75,
+        "upper_freq_in_window": 0.9023,
+        "lower_freq_in_window": 0.9166,
+        "first_day": "2026-06-17",
+        "last_day": "2026-12-09",
+        "method": "market_context_weighted_90pct"
+      },
+      "shadow_250": {
+        "window": 250,
+        "days_used": 250,
+        "effective_sample_size": 215.5,
+        "upper": 569.0,
+        "lower": 566.75,
+        "upper_freq_in_window": 0.9075,
+        "lower_freq_in_window": 0.9084,
+        "first_day": "2025-11-26",
+        "last_day": "2026-12-09",
+        "method": "market_context_weighted_90pct"
+      },
+      "data_quality": {
+        "usable_history_days": 541,
+        "skipped_history_days": 93,
+        "latest_15m_bar_il": "2026-12-10T03:00:00+02:00",
+        "feed_check": "ZW=F 569.50c agrees with ZWH27.CBT 569.50c (0.0% apart)"
+      },
+      "outcome": null,
+      "delivery": {
+        "status": "claimed",
+        "run_id": "48446819228",
+        "claimed_at": "2026-12-10T03:15:49.946289+02:00"
+      }
+    }
+  ],
   "learning": null,
   "proposals": []
 }
