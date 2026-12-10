@@ -1,5 +1,171 @@
 [
   {
+    "timestamp": "2026-12-10T11:22:44.698451+00:00",
+    "total_scanned": 226,
+    "flagged_count": 170,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 15:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 19 Nov 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+        "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Thu, 10 Dec 2026 10:09:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "war"
+        ]
+      },
+      {
+        "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+        "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Thu, 10 Dec 2026 01:05:00 GMT",
+        "matched_keywords": [
+          "war",
+          "warns of"
+        ]
+      },
+      {
+        "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+        "link": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 10:49:00",
+        "matched_keywords": [
+          "rate hike"
+        ]
+      },
+      {
+        "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+        "link": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 10:35:35",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 10:24:15",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Global yields cling near multi-month lows as haven flows defy Fed hike",
+        "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 09:15:39",
+        "matched_keywords": [
+          "fed",
+          "yield"
+        ]
+      },
+      {
+        "title": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615",
+        "source": "Investing.com Forex",
+        "published": "2026-12-09 19:26:22",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "U.S. dollar jumps after Fed hikes key interest rate",
+        "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+        "source": "Investing.com Forex",
+        "published": "2026-12-09 19:13:37",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are reacting to a hawkish Federal Reserve stance following a rate hike and signals of further tightening in 2027, sending the U.S. dollar to a multi-month high. Meanwhile, maritime tracking in the Strait of Hormuz indicates continued geopolitical tensions, GPS spoofing, and dark vessel activity following recent strikes, though no direct physical disruption to commercial wheat shipping routes has been confirmed.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH - A stronger U.S. dollar supported by hawkish Federal Reserve rate expectations and safe-haven flows tends to pressure emerging market currencies, including the Israeli Shekel.",
+      "key_risk": "Escalating geopolitical tensions and GPS jamming in the Strait of Hormuz spilling over into broader energy and freight market disruptions.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": false,
+      "immediate_risk_reason": "",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-10T04:18:09.697688+00:00",
     "total_scanned": 216,
     "flagged_count": 162,
@@ -31918,165 +32084,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Active military attacks on merchant vessels and oil infrastructure in the Strait of Hormuz and surrounding regions are disrupting maritime trade and tanker loadings.",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-04T14:20:19.402346+00:00",
-    "total_scanned": 220,
-    "flagged_count": 155,
-    "flagged_headlines": [
-      {
-        "title": "Iran’s rial hits fresh low as $2 billion currency intervention fails to stem slide",
-        "link": "https://www.investing.com/news/forex-news/irans-rial-hits-fresh-low-as-2-billion-currency-intervention-fails-to-stem-slide-4930880",
-        "source": "Investing.com Forex",
-        "published": "2026-10-03 20:13:19",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "U.S. 10-year yield drops after September non-farm payrolls miss forecasts",
-        "link": "https://www.investing.com/news/forex-news/french-debt-set-for-5th-weekly-rise-at-2002-peaks-bunds-at-over-1week-lows-4929025",
-        "source": "Investing.com Forex",
-        "published": "2026-10-02 12:44:26",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Canadian dollar weakens as U.S. dollar strength, yield gap keeps pressure",
-        "link": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-us-dollar-strength-yield-gap-keeps-pressure-4928043",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 17:46:09",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Global debt rout escalates as U.S. and European yields surge to multi-decade highs",
-        "link": "https://www.investing.com/news/forex-news/uk-30year-gilt-yields-rise-to-1998-highs-french-budget-due-4926457",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 12:11:00",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with former employee of Sandy Spring Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Tue, 22 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement actions with former employee of Northstar Bank, former employee of American Express Travel Related Services Company, Inc., and former employee of Regions Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260918a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 18 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Fed’s preferred gauge showed core inflation at 3.0% in August, much lighter than expected",
-        "link": "https://www.cnbc.com/2026/09/30/feds-preferred-gauge-showed-core-inflation-at-3point0percent-in-august-much-lighter-than-expected.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 30 Sep 2026 15:14:57 GMT",
-        "matched_keywords": [
-          "fed",
-          "inflation"
-        ]
-      },
-      {
-        "title": "The Fed's main inflation measure will be released Wednesday. Here's what to expect",
-        "link": "https://www.cnbc.com/2026/09/29/the-feds-main-inflation-measure-will-be-released-wednesday-heres-what-to-expect.html",
-        "source": "CNBC Economy",
-        "published": "Tue, 29 Sep 2026 20:51:43 GMT",
-        "matched_keywords": [
-          "fed",
-          "inflation"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets face intense downward pressure on equities and currencies, driven by surging sovereign yields, persistent core inflation, and aggressive Federal Reserve rate expectations. Meanwhile, maritime disruptions in the Strait of Hormuz escalate as Iran targets multiple dark-transiting tankers, heightening regional security risks.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH",
-      "key_risk": "Escalating geopolitical conflict and tanker attacks in the Strait of Hormuz threatening critical energy and commodity transport channels.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Ongoing and active military strikes by Iran on multiple oil tankers transiting the Strait of Hormuz present an immediate, volatile risk to regional maritime trade and energy flows.",
       "wheat_impact": "BEARISH"
     }
   }
