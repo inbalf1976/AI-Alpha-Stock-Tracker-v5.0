@@ -45,9 +45,10 @@
       },
       "outcome": null,
       "delivery": {
-        "status": "claimed",
+        "status": "sent",
         "run_id": "48446819228",
-        "claimed_at": "2026-12-10T03:15:49.946289+02:00"
+        "claimed_at": "2026-12-10T03:15:49.946289+02:00",
+        "finished_at": "2026-12-10T03:15:52.205140+02:00"
       }
     }
   ],
