@@ -1,12 +1,12 @@
 {
   "month_key": "2026-12",
-  "frozen_at": "2026-12-03T11:45:19.799192+02:00",
+  "frozen_at": "2026-12-10T03:06:46.894102+02:00",
   "regenerated_after_breach": true,
   "monthly": {
-    "monthly_low": 569.92,
-    "monthly_high": 620.73,
-    "bias": "UP",
-    "avg_return": 0.86,
+    "monthly_low": 540.57,
+    "monthly_high": 588.97,
+    "bias": "NEUTRAL",
+    "avg_return": -0.31,
     "month_label": "December"
   }
 }
