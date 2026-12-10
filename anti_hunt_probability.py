@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 """
 AntiHunt daily probability model.
@@ -76,6 +75,9 @@ GIVE_UP_DAYS = 10
 # Similarity calculation settings.
 # These control statistical weighting, not price boundaries.
 MIN_EFFECTIVE_DAYS = 20
+
+# Percentage moves from the 03:00 entry shown in the alert table.
+TABLE_THRESHOLDS = (0.50, 0.75, 1.00, 1.50, 1.75, 2.00, 2.50)
 SIMILARITY_BANDWIDTH_FLOOR = 0.10
 
 
@@ -460,6 +462,96 @@ def boundaries(days, entry, window, target_context=None):
     }
 
 
+def threshold_table(days, entry, window, target_context=None):
+    """
+    Weighted history table of +/-t% moves from the 03:00 entry.
+
+    Uses the same window, the same market-context weights and the same
+    03:00-21:20 session bars as boundaries(). Percentages are shares of
+    the weighted comparable days:
+      up_first / down_first : that level was reached in an earlier hourly
+                              bar than the other (or the other never was)
+      both                  : both levels reached at some point in the day
+      either                : at least one level reached
+    A day where both levels are reached inside the same hourly bar has an
+    unknown order: it counts in both/either, never in up_first/down_first,
+    and its share is returned as same_bar.
+    """
+    use = days[-window:]
+    first_global_index = len(days) - len(use)
+
+    if target_context is None:
+        target_context = current_context(days, entry)
+
+    if target_context is None:
+        raise ValueError("Could not calculate current market context")
+
+    features = []
+    day_bars = []
+
+    for local_index, (day, bars) in enumerate(use):
+        feature = context_features(days, first_global_index + local_index)
+        if feature is None:
+            continue
+
+        opening = float(bars.Open.iloc[0])
+        if opening <= 0:
+            continue
+
+        features.append(feature)
+        day_bars.append((opening, bars.High.values, bars.Low.values))
+
+    if len(features) < MIN_EFFECTIVE_DAYS:
+        raise ValueError("Not enough history for threshold table")
+
+    weights, _, _ = similarity_weights(features, target_context)
+
+    rows = []
+
+    for t in TABLE_THRESHOLDS:
+        up_first = down_first = both = either = same_bar = 0.0
+
+        for weight, (opening, highs, lows) in zip(weights, day_bars):
+            up_hits = highs >= opening * (1.0 + t / 100.0) - 1e-9
+            dn_hits = lows <= opening * (1.0 - t / 100.0) + 1e-9
+
+            iu = int(np.argmax(up_hits)) if up_hits.any() else None
+            idn = int(np.argmax(dn_hits)) if dn_hits.any() else None
+
+            if iu is None and idn is None:
+                continue
+
+            either += weight
+
+            if iu is not None and idn is not None:
+                both += weight
+
+                if iu == idn:
+                    same_bar += weight
+                elif iu < idn:
+                    up_first += weight
+                else:
+                    down_first += weight
+
+            elif iu is not None:
+                up_first += weight
+            else:
+                down_first += weight
+
+        rows.append(
+            {
+                "threshold_pct": t,
+                "up_first": round(float(up_first), 4),
+                "down_first": round(float(down_first), 4),
+                "both": round(float(both), 4),
+                "either": round(float(either), 4),
+                "same_bar": round(float(same_bar), 4),
+            }
+        )
+
+    return rows
+
+
 # ── FUNCTION B: separate first-touch calculation ─────────────────────────────
 
 def first_touch_counts(o, h, l, c, spans, tgt_d, stop_d):
@@ -588,6 +680,30 @@ def build_prediction(hourly, intraday, day, feed_msg=""):
 
     already = touch_order(w, live["lower"], live["upper"])
 
+    try:
+        table = threshold_table(
+            days,
+            entry,
+            LIVE_WINDOW,
+            target_context=target_context,
+        )
+    except Exception as exc:
+        print(f"Threshold table unavailable: {exc}")
+        table = None
+
+    # Threshold levels already reached today, before this alert.
+    table_touched = []
+    if table:
+        day_high = float(w.High.max())
+        day_low = float(w.Low.min())
+
+        for row in table:
+            t = row["threshold_pct"]
+            if day_high >= entry * (1.0 + t / 100.0) - 1e-9:
+                table_touched.append(f"+{t:.2f}%")
+            if day_low <= entry * (1.0 - t / 100.0) + 1e-9:
+                table_touched.append(f"-{t:.2f}%")
+
     probability, counts = (None, {})
 
     if already == "NEITHER":
@@ -610,6 +726,8 @@ def build_prediction(hourly, intraday, day, feed_msg=""):
         "lower_probability": PROB,
 
         "touched_before_alert": already,
+        "threshold_table": table,
+        "threshold_touched_before_alert": table_touched,
 
         "p_target_first_pct": probability,
         "p_stop_first_pct": (
@@ -852,8 +970,43 @@ def format_alert(prediction, report):
         f"(-{lower_distance:.2f}c)",
         "Estimated probability of being reached: 90%",
         "",
-        "Boundary selection: historical market-context similarity.",
     ]
+
+    table = prediction.get("threshold_table")
+
+    if table:
+        lines += [
+            "Move from entry (share of comparable days):",
+            "Threshold | up first | down first | both sides | either side",
+        ]
+
+        for row in table:
+            lines.append(
+                f"{row['threshold_pct']:.2f}% | "
+                f"{row['up_first'] * 100:.0f}% | "
+                f"{row['down_first'] * 100:.0f}% | "
+                f"{row['both'] * 100:.0f}% | "
+                f"{row['either'] * 100:.0f}%"
+            )
+
+        same_bar = max(row["same_bar"] for row in table)
+        lines.append(
+            "First-touch order is unknown when both levels fall in one "
+            f"hourly bar (up to {same_bar * 100:.0f}% of days); those "
+            "days count in both/either only."
+        )
+
+        touched = prediction.get("threshold_touched_before_alert") or []
+        if touched:
+            lines.append(
+                "Already reached before this alert: "
+                + ", ".join(touched)
+                + " (table is from the 03:00 entry)."
+            )
+
+        lines.append("")
+
+    lines.append("Boundary selection: historical market-context similarity.")
 
     pre = prediction["touched_before_alert"]
 
