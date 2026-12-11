@@ -1,5 +1,170 @@
 [
   {
+    "timestamp": "2026-12-11T01:56:46.675609+00:00",
+    "total_scanned": 226,
+    "flagged_count": 165,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 15:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Oil heads for weekly loss as supply outlook outweighs Middle East risks",
+        "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-11 01:18:57",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "WCS crude discount widens to $22.70 below WTI",
+        "link": "https://www.investing.com/news/commodities-news/wcs-crude-discount-widens-to-2270-below-wti-93CH-5080586",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-10 22:12:37",
+        "matched_keywords": [
+          "crude"
+        ]
+      },
+      {
+        "title": "Oil prices mixed as Middle East shipping risks offset supply glu",
+        "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-10 21:33:06",
+        "matched_keywords": [
+          "ppi",
+          "oil",
+          "shipping"
+        ]
+      },
+      {
+        "title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
+        "link": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-10 20:24:57",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Morning Bid: Fed delivers lump of coal",
+        "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-10 11:49:18",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 23:08:34",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
+        "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 13:40:17",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "cpi",
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+        "link": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 10:49:00",
+        "matched_keywords": [
+          "rate hike"
+        ]
+      },
+      {
+        "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+        "link": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 10:35:35",
+        "matched_keywords": [
+          "war"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are driven by a hawkish Federal Reserve signaling ongoing monetary tightening, which has pushed the U.S. dollar near a 21-month high. Meanwhile, crude oil prices remain volatile as fluctuating supply concerns and Middle East shipping route complexities—including dark vessel activity and GPS spoofing in the Strait of Hormuz—offset oversupply fears.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Escalating maritime and geopolitical friction in key energy chokepoints like the Strait of Hormuz spilling over into broader supply chain disruptions.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": false,
+      "immediate_risk_reason": "",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-10T11:22:44.698451+00:00",
     "total_scanned": 226,
     "flagged_count": 170,
@@ -31922,168 +32087,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Active attacks on commercial shipping vessels in the Strait of Hormuz and a sudden drop of Iranian crude loadings to zero represent an active, unfolding disruption to maritime chokepoints.",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-04T17:39:55.887883+00:00",
-    "total_scanned": 219,
-    "flagged_count": 154,
-    "flagged_headlines": [
-      {
-        "title": "Fed minutes coming this week could give markets important clues about future rate hikes",
-        "link": "https://www.marketwatch.com/story/fed-minutes-coming-this-week-could-give-markets-important-clues-about-future-rate-hikes-31bfba5b?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Sun, 04 Oct 2026 12:00:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "rate hike"
-        ]
-      },
-      {
-        "title": "Falling wages, soaring energy prices and inflation: It’s beginning to look a lot like the 1970s",
-        "link": "https://www.marketwatch.com/story/falling-wages-soaring-energy-prices-and-inflation-its-beginning-to-look-a-lot-like-the-1970s-d645cbca?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Sat, 03 Oct 2026 23:58:00 GMT",
-        "matched_keywords": [
-          "inflation"
-        ]
-      },
-      {
-        "title": "Iran’s rial hits fresh low as $2 billion currency intervention fails to stem slide",
-        "link": "https://www.investing.com/news/forex-news/irans-rial-hits-fresh-low-as-2-billion-currency-intervention-fails-to-stem-slide-4930880",
-        "source": "Investing.com Forex",
-        "published": "2026-10-03 20:13:19",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "U.S. 10-year yield drops after September non-farm payrolls miss forecasts",
-        "link": "https://www.investing.com/news/forex-news/french-debt-set-for-5th-weekly-rise-at-2002-peaks-bunds-at-over-1week-lows-4929025",
-        "source": "Investing.com Forex",
-        "published": "2026-10-02 12:44:26",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Canadian dollar weakens as U.S. dollar strength, yield gap keeps pressure",
-        "link": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-us-dollar-strength-yield-gap-keeps-pressure-4928043",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 17:46:09",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Global debt rout escalates as U.S. and European yields surge to multi-decade highs",
-        "link": "https://www.investing.com/news/forex-news/uk-30year-gilt-yields-rise-to-1998-highs-french-budget-due-4926457",
-        "source": "Investing.com Forex",
-        "published": "2026-10-01 12:11:00",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Fed’s preferred gauge showed core inflation at 3.0% in August, much lighter than expected",
-        "link": "https://www.cnbc.com/2026/09/30/feds-preferred-gauge-showed-core-inflation-at-3point0percent-in-august-much-lighter-than-expected.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 30 Sep 2026 15:14:57 GMT",
-        "matched_keywords": [
-          "fed",
-          "inflation"
-        ]
-      },
-      {
-        "title": "The Fed's main inflation measure will be released Wednesday. Here's what to expect",
-        "link": "https://www.cnbc.com/2026/09/29/the-feds-main-inflation-measure-will-be-released-wednesday-heres-what-to-expect.html",
-        "source": "CNBC Economy",
-        "published": "Tue, 29 Sep 2026 20:51:43 GMT",
-        "matched_keywords": [
-          "fed",
-          "inflation"
-        ]
-      },
-      {
-        "title": "Merz unveils fresh military aid in Kyiv, says Germany won’t be intimidated",
-        "link": "https://www.investing.com/news/commodities-news/germanys-merz-arrives-in-kyiv-to-the-sound-of-sirens-and-explosions-4930915",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-04 16:12:23",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "OPEC+ holds output targets steady as Middle East conflict tightens supply",
-        "link": "https://www.investing.com/news/commodities-news/opec-set-to-hold-november-oil-quotas-steady-as-middle-east-conflict-hits-output-4930914",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-04 12:38:26",
-        "matched_keywords": [
-          "opec"
-        ]
-      },
-      {
-        "title": "OPEC+ agrees to keep November oil output targets steady",
-        "link": "https://www.investing.com/news/commodities-news/opec-agrees-in-principle-to-keep-november-oil-output-targets-steady-sources-say-4930923",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-04 12:12:28",
-        "matched_keywords": [
-          "opec",
-          "oil"
-        ]
-      },
-      {
-        "title": "Yemen’s Houthis say they attacked Aramco facility in Riyadh with missiles, drones",
-        "link": "https://www.investing.com/news/commodities-news/yemens-houthis-say-they-attacked-aramco-facility-in-riyadh-with-missiles-drones-4930877",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-04 01:12:30",
-        "matched_keywords": [
-          "missile"
-        ]
-      },
-      {
-        "title": "Iraq’s state tanker firm moves crude through Hormuz strait",
-        "link": "https://www.investing.com/news/commodities-news/iraqs-state-tanker-firm-moves-crude-through-hormuz-strait-93CH-4930883",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-03 20:38:15",
-        "matched_keywords": [
-          "crude",
-          "hormuz"
-        ]
-      },
-      {
-        "title": "Beyond the gas pump: How much oil do we really consume?",
-        "link": "https://www.investing.com/news/commodities-news/beyond-the-gas-pump-how-much-oil-do-we-really-consume-4930832",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-03 10:51:54",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets face escalating stress from soaring energy prices and surging multi-decade bond yields, while Middle East conflict tightens oil supply and disrupts tanker traffic in the Strait of Hormuz. Meanwhile, the Fed's preferred inflation gauge showed core PCE at 3.0% in August, bolstering expectations that the central bank may pause rate hikes in October.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH",
-      "key_risk": "Escalating Middle East conflict disrupting critical energy supply chains and shipping routes.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Active military attacks on merchant vessels and oil infrastructure in the Strait of Hormuz and surrounding regions are disrupting maritime trade and tanker loadings.",
       "wheat_impact": "BEARISH"
     }
   }
