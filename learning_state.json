@@ -23320,7 +23320,12 @@
         "high_quality": false,
         "dow_note": "NORMAL_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "WIN",
+      "spike_resolved_at": "2026-12-10T19:00:00-06:00",
+      "spike_mfe": 10.5,
+      "spike_mae": 4.25,
+      "spike_close_move": 10.0
     },
     {
       "outcome_version": 5,
@@ -23517,7 +23522,12 @@
         "high_quality": false,
         "dow_note": "NORMAL_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "LOSS",
+      "spike_resolved_at": "2026-12-10T19:00:00-06:00",
+      "spike_mfe": 1.5,
+      "spike_mae": 13.25,
+      "spike_close_move": -12.75
     }
   ],
   "last_learning_update": null,
