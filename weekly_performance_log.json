@@ -1208,5 +1208,16 @@
     "position_in_range_pct": 60.0,
     "within_range": true,
     "bias": "DOWN"
+  },
+  {
+    "iso_key": "2026-W50",
+    "date": "2026-12-11",
+    "day_name": "Friday",
+    "price": 566.25,
+    "range_low": 557.72,
+    "range_high": 572.35,
+    "position_in_range_pct": 58.3,
+    "within_range": true,
+    "bias": "DOWN"
   }
 ]
