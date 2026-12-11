@@ -1093,19 +1093,25 @@ def format_alert(prediction, report):
     table = prediction.get("threshold_table")
 
     if table:
-        lines += [
-            "Move from entry (share of comparable days):",
-            "Threshold | up first | down first | both sides | either side",
+        lines.append("Move from entry (share of comparable days):")
+
+        # Telegram sends with parse_mode=HTML, so <pre> gives a
+        # fixed-width font and the columns line up.
+        table_rows = [
+            f"{'Move':<6}{'Up 1st':>8}{'Down 1st':>10}"
+            f"{'Both':>7}{'Either':>8}"
         ]
 
         for row in table:
-            lines.append(
-                f"{row['threshold_pct']:.2f}% | "
-                f"{row['up_first'] * 100:.0f}% | "
-                f"{row['down_first'] * 100:.0f}% | "
-                f"{row['both'] * 100:.0f}% | "
-                f"{row['either'] * 100:.0f}%"
+            table_rows.append(
+                f"{row['threshold_pct']:.2f}%".ljust(6)
+                + f"{row['up_first'] * 100:.0f}%".rjust(8)
+                + f"{row['down_first'] * 100:.0f}%".rjust(10)
+                + f"{row['both'] * 100:.0f}%".rjust(7)
+                + f"{row['either'] * 100:.0f}%".rjust(8)
             )
+
+        lines.append("<pre>" + "\n".join(table_rows) + "</pre>")
 
         same_bar = max(row["same_bar"] for row in table)
         lines.append(
