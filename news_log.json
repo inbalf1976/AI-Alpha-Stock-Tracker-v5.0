@@ -1,5 +1,171 @@
 [
   {
+    "timestamp": "2026-12-12T06:37:00.038846+00:00",
+    "total_scanned": 228,
+    "flagged_count": 160,
+    "flagged_headlines": [
+      {
+        "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+        "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Fri, 11 Dec 2026 21:41:00 GMT",
+        "matched_keywords": [
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
+        "link": "https://www.investing.com/news/forex-news/where-is-the-us-dollar-headed-after-the-latest-fed-and-inflation-signals-93CH-5082031",
+        "source": "Investing.com Forex",
+        "published": "2026-12-11 13:26:05",
+        "matched_keywords": [
+          "fed",
+          "inflation"
+        ]
+      },
+      {
+        "title": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
+        "link": "https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025",
+        "source": "Investing.com Forex",
+        "published": "2026-12-11 13:20:10",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
+        "link": "https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024",
+        "source": "Investing.com Forex",
+        "published": "2026-12-11 13:20:09",
+        "matched_keywords": [
+          "cpi"
+        ]
+      },
+      {
+        "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 23:08:34",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
+        "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 13:40:17",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "cpi",
+          "yield",
+          "treasury"
+        ]
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 22:59:12 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 21:38:45 GMT",
+        "matched_keywords": [
+          "cpi",
+          "inflation"
+        ]
+      },
+      {
+        "title": "Here is what changed in the new Fed statement",
+        "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 19:17:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "The Federal Reserve raised interest rates by a quarter point under Chairman Kevin Warsh, signaling a determination to tighten financial conditions despite equity market volatility and political lobbying. Meanwhile, inflation reports show sticky core pressures alongside falling headline energy prices, driving a strong U.S. dollar and keeping near-term rate hike expectations alive. In commodities and shipping, heightened tensions and active tanker attacks in Middle Eastern chokepoints continue to disrupt regional maritime traffic.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Aggressive monetary tightening by the Federal Reserve clashing with ongoing geopolitical supply chain and maritime risks in the Middle East.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Confirmed physical strikes on multiple tankers at anchor off the UAE East Coast and Houthi threats severely impacting arrivals at Red Sea ports like Jeddah.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-12T01:50:54.836016+00:00",
     "total_scanned": 227,
     "flagged_count": 160,
@@ -31943,164 +32109,6 @@
       "immediate_risk": true,
       "immediate_risk_reason": "Multiple merchant tankers have been struck in the Strait of Hormuz over recent days, accompanied by sharply constrained crude outflows and heightened GPS jamming.",
       "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-06T03:09:34.412808+00:00",
-    "total_scanned": 224,
-    "flagged_count": 159,
-    "flagged_headlines": [
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with former employee of Sandy Spring Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Tue, 22 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Loonie slips as early gains fade, oil weakness keeps pressure on Canadian dollar",
-        "link": "https://www.investing.com/news/forex-news/loonie-slips-as-early-gains-fade-oil-weakness-keeps-pressure-on-canadian-dollar-4932479",
-        "source": "Investing.com Forex",
-        "published": "2026-10-05 14:30:09",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "U.S. Treasuries pause; French debt yields retreat after violent shock",
-        "link": "https://www.investing.com/news/forex-news/french-debt-yields-rise-as-fiscal-worries-mount-4931106",
-        "source": "Investing.com Forex",
-        "published": "2026-10-05 12:21:10",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Iran’s rial hits fresh low as $2 billion currency intervention fails to stem slide",
-        "link": "https://www.investing.com/news/forex-news/irans-rial-hits-fresh-low-as-2-billion-currency-intervention-fails-to-stem-slide-4930880",
-        "source": "Investing.com Forex",
-        "published": "2026-10-03 20:13:19",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "Gold retains key reserve status despite surging bond yields, central bankers say",
-        "link": "https://www.investing.com/news/commodities-news/gold-retains-key-reserve-status-despite-surging-bond-yields-central-bankers-say-4931551",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 02:36:31",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Gold holds near $4,140 as dollar, yields offset lower Fed hike expectations",
-        "link": "https://www.investing.com/news/commodities-news/gold-holds-near-4140-as-dollar-yields-offset-lower-fed-hike-expectations-4933176",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 00:53:06",
-        "matched_keywords": [
-          "fed",
-          "yield"
-        ]
-      },
-      {
-        "title": "Oil prices slip as traders weigh strong Mideast exports against Gulf tensions",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-slip-as-traders-weigh-strong-mideast-exports-against-gulf-tensions-4933163",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 00:42:22",
-        "matched_keywords": [
-          "oil"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Geopolitical tensions in the Middle East continue to severely disrupt maritime traffic through the Strait of Hormuz, with multiple tankers struck and Iranian conditions stalling normalization. Meanwhile, the US dollar faces pressure from falling oil prices and shifting foreign debt yields, while the Federal Reserve proceeds with regulatory updates and stablecoin frameworks.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "NEUTRAL",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "NEUTRAL with no direct data provided on the Israeli New Shekel or specific macroeconomic drivers affecting USD/ILS currency pairs in the current news set.",
-      "key_risk": "Escalation of maritime attacks and prolonged closures in the Strait of Hormuz threatening global energy supplies and macro trade flows.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Active attacks on multiple merchant vessels and tankers in the Strait of Hormuz alongside falling crude outflows and surging GPS jamming present an active, unfolding disruption to Middle East shipping.",
-      "wheat_impact": "NEUTRAL"
     }
   }
 ]
