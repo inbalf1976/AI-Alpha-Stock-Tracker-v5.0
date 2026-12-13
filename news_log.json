@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-13T00:29:05.946914+00:00",
+    "total_scanned": 218,
+    "flagged_count": 154,
+    "flagged_headlines": [
+      {
+        "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+        "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sat, 12 Dec 2026 19:50:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "war"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Texas OKs draft permit for discharging oil-drilling waste water in rivers",
+        "link": "https://www.investing.com/news/commodities-news/texas-oks-draft-permit-for-discharging-oildrilling-waste-water-in-rivers-5082946",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-11 23:48:22",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+        "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-11 22:12:56",
+        "matched_keywords": [
+          "oil",
+          "war"
+        ]
+      },
+      {
+        "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
+        "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-11 21:39:17",
+        "matched_keywords": [
+          "oil",
+          "war"
+        ]
+      },
+      {
+        "title": "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
+        "link": "https://www.investing.com/news/forex-news/where-is-the-us-dollar-headed-after-the-latest-fed-and-inflation-signals-93CH-5082031",
+        "source": "Investing.com Forex",
+        "published": "2026-12-11 13:26:05",
+        "matched_keywords": [
+          "fed",
+          "inflation"
+        ]
+      },
+      {
+        "title": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
+        "link": "https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025",
+        "source": "Investing.com Forex",
+        "published": "2026-12-11 13:20:10",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
+        "link": "https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024",
+        "source": "Investing.com Forex",
+        "published": "2026-12-11 13:20:09",
+        "matched_keywords": [
+          "cpi"
+        ]
+      },
+      {
+        "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 23:08:34",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
+        "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+        "source": "Investing.com Forex",
+        "published": "2026-12-10 13:40:17",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "cpi",
+          "yield",
+          "treasury"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Financial markets are digesting a stronger-than-expected U.S. dollar supported by hawkish Federal Reserve signals and inflation pressures. Meanwhile, oil prices have plummeted amid easing Iran war risk premiums and legislative efforts, though Middle East chokepoints like the Strait of Hormuz and Red Sea continue to experience localized tanker attacks and reduced traffic.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Escalation of Middle East shipping disruptions impacting broader commodity logistics and freight costs.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Ongoing maritime attacks and security threats in the Strait of Hormuz and off the UAE and Jeddah coasts continue to disrupt regional shipping lanes and vessel tracking.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-12T12:22:37.142429+00:00",
     "total_scanned": 228,
     "flagged_count": 159,
@@ -31945,168 +32113,6 @@
       "immediate_risk": false,
       "immediate_risk_reason": "",
       "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-06T18:56:46.658934+00:00",
-    "total_scanned": 226,
-    "flagged_count": 156,
-    "flagged_headlines": [
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with former employee of Sandy Spring Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Tue, 22 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "US EIA hikes oil price forecasts again as Iran war drains global stockpile",
-        "link": "https://www.investing.com/news/commodities-news/us-eia-hikes-oil-price-forecasts-again-as-iran-war-drains-global-stockpile-4934987",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 17:42:20",
-        "matched_keywords": [
-          "oil",
-          "war"
-        ]
-      },
-      {
-        "title": "The world has nearly burned through its oil stockpile buffer, executives say",
-        "link": "https://www.investing.com/news/commodities-news/the-world-has-nearly-burned-through-its-oil-stockpile-buffer-executives-say-4935037",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 17:30:49",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil prices stable as market weighs supply risks, rising Middle East exports",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-stable-as-market-weighs-supply-risks-rising-middle-east-exports-4935024",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 17:19:12",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "IEA to decide on details of diesel stocks release next week, sources say, as market confusion grows",
-        "link": "https://www.investing.com/news/commodities-news/iea-to-decide-details-of-g7-diesel-and-oil-stocks-release-on-october-1415-sources-say-4934649",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 15:06:24",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "Gold firms as easing oil prices soothe some inflation worries",
-        "link": "https://www.investing.com/news/commodities-news/gold-holds-near-4140-as-dollar-yields-offset-lower-fed-hike-expectations-4933176",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 13:43:40",
-        "matched_keywords": [
-          "inflation",
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil prices slide amid upbeat Mideast supply data, G7 stockpile release pledge",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-edge-lower-as-markets-weigh-aramco-price-cuts-meast-supplies-4933124",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-06 13:42:18",
-        "matched_keywords": [
-          "oil"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global energy markets are severely strained as active Middle East conflict disrupts oil transit through the Strait of Hormuz, driving down crude outflows and depleting global stockpile buffers. Meanwhile, the Federal Reserve continues routine regulatory and enforcement actions while exploring stablecoin frameworks under the GENIUS Act.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "NEUTRAL",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": {
-        "direction": "BULLISH",
-        "reason": "Escalating regional conflict in the Middle East and threats around the Strait of Hormuz typically drive safe-haven demand, strengthening the US dollar relative to the Israeli shekel."
-      },
-      "key_risk": "Further escalation in the Strait of Hormuz leading to permanent or prolonged blockages of critical energy and maritime shipping lanes.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Multiple merchant vessels have been physically struck and disabled in the Strait of Hormuz over recent days amid ongoing regional hostilities and Iranian transit restrictions.",
-      "wheat_impact": "NEUTRAL"
     }
   }
 ]
