@@ -1,15 +1,27 @@
 [
   {
-    "alert_number": 114,
-    "alert_timestamp": "2026-12-13T00:29:05.946914+00:00",
-    "reason": "Ongoing maritime attacks and security threats in the Strait of Hormuz and off the UAE and Jeddah coasts continue to disrupt regional shipping lanes and vessel tracking.",
+    "alert_number": 115,
+    "alert_timestamp": "2026-12-14T04:27:18.211891+00:00",
+    "reason": "Active attacks on tankers near Fujairah and ongoing disruptions in the Strait of Hormuz and Red Sea pose an immediate threat to regional maritime trade and energy logistics.",
     "predicted_direction": "BEARISH",
-    "price_at_alert": 560.25,
+    "price_at_alert": 558.0,
     "scored": false,
     "outcome": null,
     "price_at_scoring": null,
     "pct_change": null,
     "scored_at": null
+  },
+  {
+    "alert_number": 114,
+    "alert_timestamp": "2026-12-13T00:29:05.946914+00:00",
+    "reason": "Ongoing maritime attacks and security threats in the Strait of Hormuz and off the UAE and Jeddah coasts continue to disrupt regional shipping lanes and vessel tracking.",
+    "predicted_direction": "BEARISH",
+    "price_at_alert": 560.25,
+    "scored": true,
+    "outcome": "HIT",
+    "price_at_scoring": 558.0,
+    "pct_change": -0.402,
+    "scored_at": "2026-12-14T04:27:22.360715+00:00"
   },
   {
     "alert_number": 113,
