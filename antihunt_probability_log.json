@@ -202,6 +202,124 @@
         "claimed_at": "2026-12-11T03:15:48.988739+02:00",
         "finished_at": "2026-12-11T03:15:50.977161+02:00"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "entry": 560.25,
+      "current_price": 559.75,
+      "upper": 561.0,
+      "upper_probability": 0.9,
+      "lower": 559.0,
+      "lower_probability": 0.9,
+      "touched_before_alert": "AMBIGUOUS",
+      "threshold_table": [
+        {
+          "threshold_pct": 0.5,
+          "up_first": 0.4114,
+          "down_first": 0.5667,
+          "both": 0.5545,
+          "either": 1.0,
+          "same_bar": 0.0219
+        },
+        {
+          "threshold_pct": 0.75,
+          "up_first": 0.4324,
+          "down_first": 0.5494,
+          "both": 0.2999,
+          "either": 0.9916,
+          "same_bar": 0.0098
+        },
+        {
+          "threshold_pct": 1.0,
+          "up_first": 0.4622,
+          "down_first": 0.4729,
+          "both": 0.1276,
+          "either": 0.935,
+          "same_bar": 0.0
+        },
+        {
+          "threshold_pct": 1.5,
+          "up_first": 0.2863,
+          "down_first": 0.4124,
+          "both": 0.0135,
+          "either": 0.6987,
+          "same_bar": 0.0
+        },
+        {
+          "threshold_pct": 1.75,
+          "up_first": 0.2622,
+          "down_first": 0.3178,
+          "both": 0.0094,
+          "either": 0.58,
+          "same_bar": 0.0
+        },
+        {
+          "threshold_pct": 2.0,
+          "up_first": 0.2134,
+          "down_first": 0.2236,
+          "both": 0.0094,
+          "either": 0.437,
+          "same_bar": 0.0
+        },
+        {
+          "threshold_pct": 2.5,
+          "up_first": 0.1336,
+          "down_first": 0.1981,
+          "both": 0.0,
+          "either": 0.3317,
+          "same_bar": 0.0
+        }
+      ],
+      "close_direction": {
+        "up": 0.4439,
+        "down": 0.5346,
+        "flat": 0.0214
+      },
+      "monitor_direction": {
+        "direction": "DOWN",
+        "confidence": 0.9468,
+        "checked_at": "03:06"
+      },
+      "threshold_touched_before_alert": [],
+      "p_target_first_pct": null,
+      "p_stop_first_pct": null,
+      "odds_counts": {},
+      "model_window": {
+        "window": 120,
+        "days_used": 120,
+        "effective_sample_size": 102.7,
+        "upper": 561.0,
+        "lower": 559.0,
+        "upper_freq_in_window": 0.9192,
+        "lower_freq_in_window": 0.9118,
+        "first_day": "2026-06-22",
+        "last_day": "2026-12-11",
+        "method": "market_context_weighted_90pct"
+      },
+      "shadow_250": {
+        "window": 250,
+        "days_used": 250,
+        "effective_sample_size": 206.4,
+        "upper": 561.5,
+        "lower": 559.25,
+        "upper_freq_in_window": 0.9042,
+        "lower_freq_in_window": 0.9175,
+        "first_day": "2025-12-02",
+        "last_day": "2026-12-11",
+        "method": "market_context_weighted_90pct"
+      },
+      "data_quality": {
+        "usable_history_days": 543,
+        "skipped_history_days": 93,
+        "latest_15m_bar_il": "2026-12-14T03:00:00+02:00",
+        "feed_check": "ZW=F 559.75c agrees with ZWH27.CBT 559.75c (0.0% apart)"
+      },
+      "outcome": null,
+      "delivery": {
+        "status": "claimed",
+        "run_id": "49190463880",
+        "claimed_at": "2026-12-14T03:15:45.432818+02:00"
+      }
     }
   ],
   "learning": {
