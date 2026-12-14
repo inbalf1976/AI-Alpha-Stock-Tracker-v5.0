@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-14T00:04:40.091520+00:00",
+    "total_scanned": 218,
+    "flagged_count": 163,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+        "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 13 Dec 2026 15:56:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "inflation"
+        ]
+      },
+      {
+        "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+        "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sun, 13 Dec 2026 14:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+        "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Sat, 12 Dec 2026 19:50:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike",
+          "war"
+        ]
+      },
+      {
+        "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "source": "CNBC Economy",
+        "published": "Sun, 13 Dec 2026 22:47:31 GMT",
+        "matched_keywords": [
+          "fed",
+          "war"
+        ]
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 22:59:12 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 21:38:45 GMT",
+        "matched_keywords": [
+          "cpi",
+          "inflation"
+        ]
+      },
+      {
+        "title": "Here is what changed in the new Fed statement",
+        "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 19:17:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 17:41:15 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Will a global tanker shortage eventually constrain crude oil production?",
+        "link": "https://www.investing.com/news/commodities-news/will-a-global-tanker-shortage-eventually-constrain-crude-oil-production-5084103",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-13 21:48:02",
+        "matched_keywords": [
+          "crude",
+          "oil"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "The Federal Reserve raised interest rates by a quarter point under Chairman Kevin Warsh, signaling a determination to tighten financial conditions despite White House pressure and equity market sell-offs. Concurrently, Middle East maritime disruptions continue with tanker attacks near the UAE and reduced traffic in the Red Sea, raising concerns over global tanker shortages and higher energy costs.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": {
+        "direction": "BULLISH",
+        "reason": "The Federal Reserve's ongoing rate hikes and tightening financial conditions reinforce US dollar strength against global currencies, including the Israeli Shekel."
+      },
+      "key_risk": "Escalating geopolitical conflict in the Middle East threatening global shipping chokepoints and driving up energy and logistics costs.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": false,
+      "immediate_risk_reason": "",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-13T10:05:55.481549+00:00",
     "total_scanned": 218,
     "flagged_count": 158,
@@ -31965,166 +32133,6 @@
         "reason": "The broad-based strengthening of the U.S. dollar against major currencies following the latest Fed minutes and European political developments inherently supports strength in USD/ILS."
       },
       "key_risk": "Broad USD appreciation tightening global financial conditions and weighing on commodities.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-07T19:23:35.679492+00:00",
-    "total_scanned": 230,
-    "flagged_count": 156,
-    "flagged_headlines": [
-      {
-        "title": "Dollar rises as Fed minutes reinforce higher-for-longer rate outlook",
-        "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-gains-yen-weakens-near-158-4935567",
-        "source": "Investing.com Forex",
-        "published": "2026-10-07 18:43:34",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Global yield sell-off resumes as U.S. 30-year yield touches 24-year highs",
-        "link": "https://www.investing.com/news/forex-news/french-bond-yields-resume-upward-marchfollowing-brief-relief-rally-4935716",
-        "source": "Investing.com Forex",
-        "published": "2026-10-07 12:09:33",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Dollar slips as euro rebounds after France’s Le Pen unveils budget proposals",
-        "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-climbs-euro-nears-17month-low-4933337",
-        "source": "Investing.com Forex",
-        "published": "2026-10-06 21:06:19",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "Gold down as Fed minutes showed policymakers see another rate hike by year end",
-        "link": "https://www.investing.com/news/commodities-news/gold-holds-gains-as-oil-flows-recover-treasury-yields-ease-4935492",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-07 18:37:57",
-        "matched_keywords": [
-          "fed",
-          "rate hike"
-        ]
-      },
-      {
-        "title": "Attacks on tankers in Hormuz hit highest of any week since start of Iran war, sources say",
-        "link": "https://www.investing.com/news/commodities-news/attacks-on-tankers-in-hormuz-hit-highest-of-any-week-since-start-of-iran-war-sources-say-4937056",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-07 15:25:02",
-        "matched_keywords": [
-          "war",
-          "hormuz"
-        ]
-      },
-      {
-        "title": "Oil prices rise amid concerns over Mideast, U.S. supply disruptions",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-meast-supply-jitters-persist-4935465",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-07 13:09:02",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "EU energy task force to meet on G7 oil stock release plan",
-        "link": "https://www.investing.com/news/commodities-news/eu-energy-task-force-to-meet-on-g7-oil-stock-release-plan-93CH-4936748",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-07 13:02:08",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Poland ready to release oil stocks pending group agreement",
-        "link": "https://www.investing.com/news/commodities-news/poland-ready-to-release-oil-stocks-pending-group-agreement-93CH-4936086",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-07 10:22:34",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Fed’s minutes show no appetite for a series of interest-rate hikes",
-        "link": "https://www.marketwatch.com/story/fed-minutes-show-no-appetite-for-a-series-of-interest-rate-hikes-8b1c6436?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Wed, 07 Oct 2026 18:28:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "rate hike"
-        ]
-      },
-      {
-        "title": "Should I put my nest egg in a 30-year Treasury bond?",
-        "link": "https://www.marketwatch.com/story/should-i-put-my-nest-egg-in-a-30-year-treasury-bond-89db6e09?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Wed, 07 Oct 2026 14:34:00 GMT",
-        "matched_keywords": [
-          "treasury"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets are driven by shifting Federal Reserve rate expectations and escalating Middle East tensions, with U.S. Treasury yields hitting multi-year highs and the dollar fluctuating on foreign political developments. In the commodities space, gold prices retreated on rate-hike fears, while oil markets reacted to tanker attacks and tightening maritime conditions in the Strait of Hormuz.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH",
-      "key_risk": "Escalating military conflicts and tanker attacks in the Strait of Hormuz threatening broader energy and supply chain disruptions.",
       "headline_overstated": false,
       "headline_vs_article_note": "",
       "immediate_risk": false,
