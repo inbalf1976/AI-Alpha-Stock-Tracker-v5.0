@@ -24299,7 +24299,12 @@
         "high_quality": false,
         "dow_note": "WEAK_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "EXPIRED",
+      "spike_resolved_at": "2026-12-15T09:45:00-06:00",
+      "spike_mfe": 7.5,
+      "spike_mae": 2.5,
+      "spike_close_move": -0.0
     },
     {
       "outcome_version": 5,
