@@ -1,5 +1,167 @@
 [
   {
+    "timestamp": "2026-12-15T10:53:14.623398+00:00",
+    "total_scanned": 225,
+    "flagged_count": 162,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 14 Dec 2026 11:07:32 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 14 Dec 2026 13:08:20 GMT",
+        "matched_keywords": [
+          "fed",
+          "war"
+        ]
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 09 Dec 2026 22:59:12 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+        "link": "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777",
+        "source": "Investing.com Forex",
+        "published": "2026-12-14 19:32:33",
+        "matched_keywords": [
+          "cpi"
+        ]
+      },
+      {
+        "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+        "link": "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
+        "source": "Investing.com Forex",
+        "published": "2026-12-13 10:23:51",
+        "matched_keywords": [
+          "fomc"
+        ]
+      },
+      {
+        "title": "Gold rises as oil eases ahead of U.S. inflation gauge",
+        "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-15 10:38:41",
+        "matched_keywords": [
+          "inflation",
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil prices edge lower on surplus concerns, even as Saudi Arabia cuts output",
+        "link": "https://www.investing.com/news/commodities-news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-5086101",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-15 09:30:25",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil holds near 4-mth lows as supply glut fears outweigh Middle East risks",
+        "link": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-as-supply-glut-fears-outweigh-middle-east-risks-5086097",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-15 06:30:30",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil settles flat at 4-month low despite Hormuz attacks, Saudi production cuts",
+        "link": "https://www.investing.com/news/commodities-news/oil-ticks-higher-after-hitting-4mth-lows-as-oversupply-concerns-dominate-5084179",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-14 22:27:27",
+        "matched_keywords": [
+          "oil",
+          "hormuz"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are navigating a hawkish pivot from the Federal Reserve under Chairman Kevin Warsh, who signaled an openness to further rate hikes despite equity market volatility and political pressure. Meanwhile, crude oil remains pinned near four-month lows amid surplus concerns and persistent Middle East shipping disruptions, while India grapples with elevated retail inflation driven by El Niño-related agricultural shocks.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "DAMAGING",
+      "wheat_impact_category": "weather_crop_damage",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Aggressive monetary tightening by the Federal Reserve clashing with escalating global geopolitical and supply-chain vulnerabilities.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Ongoing military strikes on tankers near the UAE East Coast and Houthi threats against shipping lanes create an active, high-stakes disruption to regional maritime transit through key energy chokepoints.",
+      "wheat_impact": "NEUTRAL"
+    }
+  },
+  {
     "timestamp": "2026-12-15T05:35:23.235848+00:00",
     "total_scanned": 225,
     "flagged_count": 163,
@@ -31986,163 +32148,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Active Houthi strikes on Riyadh and multiple tanker attacks in the Strait of Hormuz and Red Sea are causing immediate volatility and a sharp reduction in regional transit volumes.",
-      "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-09T02:59:54.871502+00:00",
-    "total_scanned": 227,
-    "flagged_count": 166,
-    "flagged_headlines": [
-      {
-        "title": "Oil falls as Trump comments on Iran talks ease supply concerns",
-        "link": "https://www.investing.com/news/commodities-news/oil-falls-as-trump-comments-on-iran-talks-ease-supply-concerns-4940126",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-09 02:30:20",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil prices dip after Trump says no Iran attack before midterms",
-        "link": "https://www.investing.com/news/commodities-news/oil-falls-slightly-after-trump-says-no-iran-attack-before-midterms-4940011",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-08 23:46:15",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil settles below session high after Trump says no Iran attack before midterms",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-markets-brace-for-us-gulf-coast-supply-disruptions-4937767",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-08 21:37:03",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Gold inches up amid weaker dollar and bond rout halt, but oil surge caps gains",
-        "link": "https://www.investing.com/news/stock-market-news/gold-holds-near-nineweek-low-as-hormuz-tensions-raise-fed-hike-bets-4937808",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-08 20:29:27",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Euronext wheat rises as weak euro lifts export outlook",
-        "link": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-weak-euro-lifts-export-outlook-93CH-4939681",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-08 20:01:35",
-        "matched_keywords": [
-          "wheat"
-        ]
-      },
-      {
-        "title": "Oil rises 4% on revived Middle East worries, Hurricane Isaias supply disruption",
-        "link": "https://www.investing.com/news/commodities-news/oil-jumps-as-middle-east-supply-concerns-persist-amid-shipping-attacks-4938452",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-08 19:43:32",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 24 Sep 2026 18:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Crude oil markets fluctuated amid shifting Middle East tensions and diplomatic comments regarding Iran, while maritime telemetry showed continued vessel transits and elevated GPS jamming in the Strait of Hormuz. Meanwhile, Euronext wheat edged higher supported by a weaker euro boosting export competitiveness, and the Federal Reserve released policy minutes alongside new regulatory updates.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "WEAKENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "other_fundamental",
-      "usd_ils_impact": "NEUTRAL",
-      "key_risk": "Potential escalation of Middle East geopolitical tensions impacting broader energy and supply chain stability.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
       "wheat_impact": "BULLISH"
     }
   }
