@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-16T19:06:03.575808+00:00",
+    "total_scanned": 173,
+    "flagged_count": 104,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve announces College Fed Challenge winners",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 14 Dec 2026 11:07:32 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 14 Dec 2026 13:08:20 GMT",
+        "matched_keywords": [
+          "fed",
+          "war"
+        ]
+      },
+      {
+        "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
+        "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Wed, 16 Dec 2026 18:49:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+        "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Wed, 16 Dec 2026 18:15:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+        "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Wed, 16 Dec 2026 17:35:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+        "source": "Investing.com Forex",
+        "published": "2026-12-16 13:44:29",
+        "matched_keywords": [
+          "cpi"
+        ]
+      },
+      {
+        "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301",
+        "source": "Investing.com Forex",
+        "published": "2026-12-16 13:21:31",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Dollar halts relentless rally after mixed U.S. producer inflation report",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371",
+        "source": "Investing.com Forex",
+        "published": "2026-12-15 20:45:00",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
+        "link": "https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074",
+        "source": "Investing.com Forex",
+        "published": "2026-12-15 18:53:41",
+        "matched_keywords": [
+          "inflation"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are navigating mixed U.S. economic data, persistent retail inflation pressures in India driven by El Niño drought conditions, and ongoing maritime security disruptions in the Strait of Hormuz where tankers increasingly operate with dark AIS signals. Meanwhile, Federal Reserve developments—including the FOMC statement, economic projections, and White House oversight of Governor Lisa Cook—keep monetary policy and central bank independence in focus.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "DAMAGING",
+      "wheat_impact_category": "weather_crop_damage",
+      "usd_ils_impact": "BULLISH with a 1-sentence reason: The U.S. dollar maintains broad resilience supported by stable yield bounces and mixed producer inflation data, providing upward pressure against emerging market currencies.",
+      "key_risk": "Escalating maritime tracking disruptions in the Strait of Hormuz combined with persistent agricultural droughts in key global breadbaskets threatening supply chains.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Widespread maritime tracking evasion (dark AIS signals) in the Strait of Hormuz and drought-driven farm sector impacts in major agricultural regions are actively threatening key supply corridors.",
+      "wheat_impact": "NEUTRAL"
+    }
+  },
+  {
     "timestamp": "2026-12-16T10:14:28.228181+00:00",
     "total_scanned": 223,
     "flagged_count": 154,
@@ -31981,169 +32141,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Multiple recent attacks on tankers and sharply falling transit volumes in the Strait of Hormuz represent an active, developing disruption to key maritime trade routes.",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-10T17:54:30.793617+00:00",
-    "total_scanned": 226,
-    "flagged_count": 163,
-    "flagged_headlines": [
-      {
-        "title": "‘What you don’t know is greater than anything you do know’: How Ray Dalio would build a portfolio to withstand a popping AI bubble",
-        "link": "https://www.marketwatch.com/story/what-you-dont-know-is-greater-than-anything-you-do-know-how-ray-dalio-would-build-a-portfolio-to-withstand-a-popping-ai-bubble-2491ac6b?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Sat, 10 Oct 2026 12:00:00 GMT",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "Americans' debt problems are flashing a warning not seen since the Great Recession",
-        "link": "https://www.cnbc.com/2026/10/09/american-debt-delinquency.html",
-        "source": "CNBC Economy",
-        "published": "Fri, 09 Oct 2026 19:18:24 GMT",
-        "matched_keywords": [
-          "war",
-          "recession"
-        ]
-      },
-      {
-        "title": "Treasury's Bessent hires Trump's controversial former Fed board pick, Judy Shelton, as advisor",
-        "link": "https://www.cnbc.com/2026/10/09/judy-shelton-scott-bessent-treasury.html",
-        "source": "CNBC Economy",
-        "published": "Fri, 09 Oct 2026 13:09:19 GMT",
-        "matched_keywords": [
-          "fed",
-          "treasury"
-        ]
-      },
-      {
-        "title": "Inflation on many everyday items was entirely due to tariffs, NY Fed says",
-        "link": "https://www.cnbc.com/2026/10/08/inflation-tariffs-trump-fed-consumer-goods.html",
-        "source": "CNBC Economy",
-        "published": "Thu, 08 Oct 2026 17:31:03 GMT",
-        "matched_keywords": [
-          "fed",
-          "inflation",
-          "tariff"
-        ]
-      },
-      {
-        "title": "Inflation fears on the rise as one-year outlook in Fed survey hits highest level since May 2023",
-        "link": "https://www.cnbc.com/2026/10/07/inflation-fears-on-the-rise-as-one-year-outlook-in-fed-survey-hits-highest-since-may-2023.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 07 Oct 2026 18:44:36 GMT",
-        "matched_keywords": [
-          "fed",
-          "inflation"
-        ]
-      },
-      {
-        "title": "India’s central bank hikes rates for the first time since 2023 as inflation risks build",
-        "link": "https://www.cnbc.com/2026/10/07/india-rbi-interest-rates-inflation.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 07 Oct 2026 11:55:36 GMT",
-        "matched_keywords": [
-          "inflation"
-        ]
-      },
-      {
-        "title": "Trade deficit hits $105.6 billion, widest since just before Trump tariffs enacted last year",
-        "link": "https://www.cnbc.com/2026/10/06/trade-deficit-hits-105point6-billion-widest-since-just-before-trump-tariffs-enacted-last-year.html",
-        "source": "CNBC Economy",
-        "published": "Tue, 06 Oct 2026 15:52:22 GMT",
-        "matched_keywords": [
-          "tariff"
-        ]
-      },
-      {
-        "title": "World Bank warns of AI concentration risks as it lifts East Asia and Pacific growth outlook to 4.5%",
-        "link": "https://www.cnbc.com/2026/10/06/world-bank-east-asia-growth-inflation-ai-exports-.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 07 Oct 2026 03:00:22 GMT",
-        "matched_keywords": [
-          "war",
-          "warns of"
-        ]
-      },
-      {
-        "title": "The 2029 tipping point: Western populations are about to start shrinking, piling pressure on public finances",
-        "link": "https://www.cnbc.com/2026/10/05/aging-population-moodys-public-finances.html",
-        "source": "CNBC Economy",
-        "published": "Mon, 05 Oct 2026 05:00:01 GMT",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Financial and commodity markets are grappling with rising inflation expectations, tight monetary policies globally, and severe supply chain risks highlighted by escalating tanker attacks in the Strait of Hormuz and the Middle East. Meanwhile, the U.S. consumer financial health shows strain with rising debt delinquencies, and trade deficits widen amid AI-driven infrastructure demand and tariff impacts.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "NEUTRAL",
-      "key_risk": "Escalating geopolitical conflict and tanker strikes in the Middle East chokepoints threatening global energy and trade flows.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Multiple tankers have been struck by projectiles near the Strait of Hormuz, causing transit numbers to plummet and escalating physical risks to vital maritime shipping lanes.",
       "wheat_impact": "BEARISH"
     }
   }

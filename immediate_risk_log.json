@@ -1,15 +1,27 @@
 [
   {
-    "alert_number": 116,
-    "alert_timestamp": "2026-12-15T10:53:14.623398+00:00",
-    "reason": "Ongoing military strikes on tankers near the UAE East Coast and Houthi threats against shipping lanes create an active, high-stakes disruption to regional maritime transit through key energy chokepoints.",
+    "alert_number": 117,
+    "alert_timestamp": "2026-12-16T19:06:03.575808+00:00",
+    "reason": "Widespread maritime tracking evasion (dark AIS signals) in the Strait of Hormuz and drought-driven farm sector impacts in major agricultural regions are actively threatening key supply corridors.",
     "predicted_direction": "NEUTRAL",
-    "price_at_alert": 551.75,
+    "price_at_alert": 546.5,
     "scored": false,
     "outcome": null,
     "price_at_scoring": null,
     "pct_change": null,
     "scored_at": null
+  },
+  {
+    "alert_number": 116,
+    "alert_timestamp": "2026-12-15T10:53:14.623398+00:00",
+    "reason": "Ongoing military strikes on tankers near the UAE East Coast and Houthi threats against shipping lanes create an active, high-stakes disruption to regional maritime transit through key energy chokepoints.",
+    "predicted_direction": "NEUTRAL",
+    "price_at_alert": 551.75,
+    "scored": true,
+    "outcome": "UNSCOREABLE (no clear predicted direction)",
+    "price_at_scoring": 546.5,
+    "pct_change": -0.952,
+    "scored_at": "2026-12-16T19:06:13.626066+00:00"
   },
   {
     "alert_number": 115,
