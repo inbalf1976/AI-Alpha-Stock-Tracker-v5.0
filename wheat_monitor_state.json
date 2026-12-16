@@ -1,14 +1,14 @@
 {
   "stats_cutoff_date": "2026-08-23",
   "last_direction": "DOWN",
-  "last_price": 562.75,
+  "last_price": 554.5,
   "alerts_sent": 410,
   "last_model_reset": "2026-02-15T14:35:19.561201",
   "model_version": 1,
   "reset_count": 0,
   "last_alert_date": "2026-12-16",
   "daily_alert_sent": true,
-  "last_check": "2026-12-16T03:06:28.070326+02:00",
+  "last_check": "2026-12-16T14:14:05.886325+02:00",
   "alerts_today": {
     "2026-11-16_morning": "03:07",
     "2026-11-17_morning": "03:07",
