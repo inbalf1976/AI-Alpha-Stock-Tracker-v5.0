@@ -24690,7 +24690,12 @@
         "high_quality": false,
         "dow_note": "NORMAL_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "EXPIRED",
+      "spike_resolved_at": "2026-12-16T09:45:00-06:00",
+      "spike_mfe": 6.75,
+      "spike_mae": 5.0,
+      "spike_close_move": -1.75
     },
     {
       "outcome_version": 5,
@@ -24887,7 +24892,12 @@
         "high_quality": false,
         "dow_note": "STRONG_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "WIN",
+      "spike_resolved_at": "2026-12-16T12:30:00-06:00",
+      "spike_mfe": 8.5,
+      "spike_mae": 2.25,
+      "spike_close_move": 8.25
     },
     {
       "outcome_version": 5,
@@ -25084,7 +25094,12 @@
         "high_quality": false,
         "dow_note": "STRONG_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "LOSS",
+      "spike_resolved_at": "2026-12-16T11:45:00-06:00",
+      "spike_mfe": 1.25,
+      "spike_mae": 8.25,
+      "spike_close_move": -8.0
     }
   ],
   "last_learning_update": null,
