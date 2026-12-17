@@ -574,5 +574,14 @@
     "old_stop": 566.67,
     "old_target": 555.97,
     "reason": "price 554c broke past target (WIN)"
+  },
+  {
+    "iso_key": "2026-W51",
+    "broken_at": "2026-12-17T03:06:41.554510+02:00",
+    "price_at_break": 546.25,
+    "old_range": "547-560",
+    "old_stop": 560.46,
+    "old_target": 550.53,
+    "reason": "price 546c broke past target (WIN)"
   }
 ]
