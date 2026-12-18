@@ -25493,10 +25493,15 @@
         "high_quality": false,
         "dow_note": "NORMAL_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "WIN",
+      "spike_resolved_at": "2026-12-17T20:00:00-06:00",
+      "spike_mfe": 8.5,
+      "spike_mae": 3.0,
+      "spike_close_move": 7.0
     }
   ],
   "last_learning_update": null,
   "learning_updates": [],
-  "last_spike_watch_key": "2026-12-17:SPIKE_WATCH:4"
+  "last_spike_watch_key": "2026-12-18:SPIKE_WATCH:7"
 }
