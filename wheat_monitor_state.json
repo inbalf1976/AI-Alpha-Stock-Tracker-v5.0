@@ -1,16 +1,15 @@
 {
   "stats_cutoff_date": "2026-08-23",
   "last_direction": "DOWN",
-  "last_price": 550.5,
-  "alerts_sent": 411,
+  "last_price": 551.25,
+  "alerts_sent": 412,
   "last_model_reset": "2026-02-15T14:35:19.561201",
   "model_version": 1,
   "reset_count": 0,
-  "last_alert_date": "2026-12-17",
+  "last_alert_date": "2026-12-18",
   "daily_alert_sent": true,
-  "last_check": "2026-12-17T09:03:54.810764+02:00",
+  "last_check": "2026-12-18T03:06:44.090317+02:00",
   "alerts_today": {
-    "2026-11-17_morning": "03:07",
     "2026-11-18_morning": "03:06",
     "2026-11-19_morning": "03:06",
     "2026-11-20_morning": "03:06",
@@ -32,7 +31,8 @@
     "2026-12-14_morning": "03:06",
     "2026-12-15_morning": "03:06",
     "2026-12-16_morning": "03:06",
-    "2026-12-17_morning": "03:06"
+    "2026-12-17_morning": "03:06",
+    "2026-12-18_morning": "03:06"
   },
   "last_session": "afternoon",
   "last_confidence": 0.9467848169677314
