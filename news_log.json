@@ -1,5 +1,168 @@
 [
   {
+    "timestamp": "2026-12-18T02:31:45.745923+00:00",
+    "total_scanned": 203,
+    "flagged_count": 142,
+    "flagged_headlines": [
+      {
+        "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+        "source": "Investing.com Forex",
+        "published": "2026-12-17 14:26:14",
+        "matched_keywords": [
+          "fed",
+          "inflation",
+          "yield"
+        ]
+      },
+      {
+        "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+        "source": "Investing.com Forex",
+        "published": "2026-12-16 20:49:22",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301",
+        "source": "Investing.com Forex",
+        "published": "2026-12-16 13:21:31",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Oil steady after two-day rally as Iran tanker attacks threaten supply",
+        "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-18 02:04:41",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+        "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-18 02:00:26",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil gains nearly 4%, settles at highest level in a week amid surge in ship attacks",
+        "link": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-17 22:22:39",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "US in early talks to send oil to China for refining, energy secretary says",
+        "link": "https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-17 21:50:17",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-17 20:07:20",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+        "link": "https://www.investing.com/news/commodities-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea-5093344",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-17 19:37:30",
+        "matched_keywords": [
+          "black sea",
+          "ceasefire"
+        ]
+      },
+      {
+        "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 18 Dec 2026 02:27:51 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 15:09:51 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 03:52:12 GMT",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 00:01:01 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 14 Dec 2026 11:07:32 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are driven by hawkish central bank rate hikes and strong U.S. dollar momentum as inflation concerns persist. Meanwhile, crude oil and maritime shipping face heightened volatility due to surging ship attacks in the Middle East and Strait of Hormuz chokepoints.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Escalating maritime attacks in the Strait of Hormuz and Fujairah anchorages threatening global energy supplies and broader supply chain stability.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Multiple active ship attacks in the Strait of Hormuz and Fujairah anchorages, with tankers turning off AIS transponders, creating an acute physical disruption risk to maritime trade corridors.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-17T18:30:32.966536+00:00",
     "total_scanned": 223,
     "flagged_count": 153,
@@ -31985,167 +32148,6 @@
       "immediate_risk": true,
       "immediate_risk_reason": "Recent drone and projectile attacks on oil tankers and infrastructure in the Persian Gulf and Saudi Arabia represent an active disruption to regional maritime transit and energy logistics.",
       "wheat_impact": "NEUTRAL"
-    }
-  },
-  {
-    "timestamp": "2026-10-12T18:10:22.296887+00:00",
-    "total_scanned": 219,
-    "flagged_count": 159,
-    "flagged_headlines": [
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 25 Sep 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "The bull market is turning 4 years old — but yields could crash the party",
-        "link": "https://www.marketwatch.com/story/the-bull-market-is-turning-4-years-old-but-yields-could-crash-the-party-1305fe6c?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Mon, 12 Oct 2026 13:42:00 GMT",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Oil prices rise 2% as attacks on Saudi Arabia overshadow Trump’s diesel deal",
-        "link": "https://www.investing.com/news/commodities-news/oil-climbs-as-mideast-conflict-tanker-attacks-persist-4942900",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-12 15:36:58",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil climbs as Riyadh airport attack offsets Trump’s energy-ceasefire claim",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-dip-after-trump-announces-russiaukraine-energy-ceasefire-4942934",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-12 11:56:35",
-        "matched_keywords": [
-          "oil",
-          "ceasefire"
-        ]
-      },
-      {
-        "title": "European gas rises as Middle East tanker attacks and cold snap outweigh ceasefire",
-        "link": "https://www.investing.com/news/commodities-news/european-gas-rises-as-middle-east-tanker-attacks-and-cold-snap-outweigh-ceasefire-4943911",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-12 10:41:25",
-        "matched_keywords": [
-          "ceasefire"
-        ]
-      },
-      {
-        "title": "India’s retail inflation jumps to 5.54% in September, above estimates",
-        "link": "https://www.cnbc.com/2026/10/12/india-inflation-oil-energy-iran-war.html",
-        "source": "CNBC Economy",
-        "published": "Mon, 12 Oct 2026 10:49:24 GMT",
-        "matched_keywords": [
-          "inflation"
-        ]
-      },
-      {
-        "title": "Nobel prize in economics awarded to Robert E. Hall and Michael Woodford",
-        "link": "https://www.cnbc.com/2026/10/12/nobel-economics-prize-winner-woodford-hall.html",
-        "source": "CNBC Economy",
-        "published": "Mon, 12 Oct 2026 14:09:02 GMT",
-        "matched_keywords": [
-          "war"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Geopolitical tensions in the Middle East continue to drive oil and gas prices higher following active tanker attacks in the Strait of Hormuz, while macroeconomic pressures mount with India reporting higher-than-expected retail inflation. Simultaneously, central bank updates and economic research models remain in focus as the Federal Reserve processes enforcement actions and survey data.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "NEUTRAL",
-      "weather_crop_signal": "DAMAGING",
-      "wheat_impact_category": "weather_crop_damage",
-      "usd_ils_impact": {
-        "direction": "NEUTRAL",
-        "reason": "The provided news items lack direct exchange rate drivers or monetary policy divergences specifically impacting the USD/ILS pair."
-      },
-      "key_risk": "Escalating maritime attacks in the Strait of Hormuz threatening global energy supply chains and shipping stability.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Active drone and projectile strikes on oil tankers in the Strait of Hormuz are disrupting regional maritime transit and safety in real time.",
-      "wheat_impact": "BULLISH"
     }
   }
 ]

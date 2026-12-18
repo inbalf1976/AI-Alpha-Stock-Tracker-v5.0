@@ -17,11 +17,11 @@
     "reason": "Widespread maritime tracking evasion (dark AIS signals) in the Strait of Hormuz and drought-driven farm sector impacts in major agricultural regions are actively threatening key supply corridors.",
     "predicted_direction": "NEUTRAL",
     "price_at_alert": 546.5,
-    "scored": false,
-    "outcome": null,
-    "price_at_scoring": null,
-    "pct_change": null,
-    "scored_at": null
+    "scored": true,
+    "outcome": "UNSCOREABLE (no clear predicted direction)",
+    "price_at_scoring": 554.0,
+    "pct_change": 1.372,
+    "scored_at": "2026-12-18T02:31:53.573758+00:00"
   },
   {
     "alert_number": 116,
