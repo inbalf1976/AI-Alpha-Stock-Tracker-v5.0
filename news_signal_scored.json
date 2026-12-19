@@ -2998,43 +2998,79 @@
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Esc retaliations in Middle Eastern shipping lanes impacting global trade flows and driving up freight and input costs.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
+    }
   },
   "2026-12-12T06:37:00.038846+00:00": {
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Aggressive monetary tightening by the Federal Reserve clashing with ongoing geopolitical supply chain and maritime risks in the Middle East.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
+    }
   },
   "2026-12-11T12:10:17.078269+00:00": {
     "signal": "BEARISH",
     "category": "other_fundamental",
     "key_phrase": "Potential overvaluation in equity markets colliding with persistent recession risks and tightening monetary conditions.",
-    "result": null
+    "result": {
+      "outcome": "WIN",
+      "raw_wheat_pct": 0.45,
+      "corn_baseline_pct": 3.86,
+      "abnormal_pct": -3.42,
+      "checked_date": "2026-12-15"
+    }
   },
   "2026-12-11T06:39:59.417882+00:00": {
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Aggressive monetary tightening by the Federal Reserve and ECB constraining global liquidity, combined with persistent maritime transit bottlenecks in the Strait of Hormuz.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
+    }
   },
   "2026-12-11T01:56:46.675609+00:00": {
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Escalating maritime and geopolitical friction in key energy chokepoints like the Strait of Hormuz spilling over into broader supply chain disruptions.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
+    }
   },
   "2026-12-10T11:22:44.698451+00:00": {
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Escalating geopolitical tensions and GPS jamming in the Strait of Hormuz spilling over into broader energy and freight market disruptions.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.053,
+      "vol_after_pct": 1.93,
+      "checked_date": "2026-12-17"
+    }
   },
   "2026-12-10T04:18:09.697688+00:00": {
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Further escalation of geopolitical tensions in key maritime chokepoints combined with aggressive Federal Reserve monetary tightening.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.053,
+      "vol_after_pct": 1.93,
+      "checked_date": "2026-12-17"
+    }
   },
   "2026-12-09T23:40:54.412607+00:00": {
     "signal": "BEARISH",
@@ -3052,7 +3088,12 @@
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Persistent geopolitical escalation in the Middle East impacting major maritime transit and fueling energy-driven inflation fears.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 0.913,
+      "vol_after_pct": 1.667,
+      "checked_date": "2026-12-16"
+    }
   },
   "2026-12-09T00:10:34.235594+00:00": {
     "signal": "BULLISH",
@@ -3070,19 +3111,34 @@
     "signal": "BEARISH",
     "category": "speculative_tension",
     "key_phrase": "Escalating central bank rate hikes and geopolitical tensions impacting global financial liquidity and shipping corridors.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 0.485,
+      "vol_after_pct": 1.003,
+      "checked_date": "2026-12-15"
+    }
   },
   "2026-12-08T08:22:00.209689+00:00": {
     "signal": "BULLISH",
     "category": "speculative_tension",
     "key_phrase": "Escalation of Middle East conflict impacting maritime shipping chokepoints and energy prices, alongside potential financial market turbulence from tech/AI asset repricing.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 0.485,
+      "vol_after_pct": 1.003,
+      "checked_date": "2026-12-15"
+    }
   },
   "2026-12-07T22:05:24.964332+00:00": {
     "signal": "BULLISH",
     "category": "speculative_tension",
     "key_phrase": "Escalating geopolitical conflicts and energy price pressures fueling broader inflation risks while global economic buffers wear thin.",
-    "result": null
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 0.612,
+      "vol_after_pct": 1.118,
+      "checked_date": "2026-12-14"
+    }
   },
   "2026-12-07T04:22:32.141538+00:00": {
     "signal": "BULLISH",
@@ -3139,6 +3195,111 @@
       "vol_before_pct": 0.549,
       "vol_after_pct": 1.231,
       "checked_date": "2026-12-11"
+    }
+  },
+  "2026-12-19T02:24:29.898786+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating Middle East maritime attacks potentially causing severe logistical bottlenecks and higher energy costs.",
+    "result": null
+  },
+  "2026-12-18T18:12:41.422496+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating maritime attacks and heightened geopolitical tensions in key energy and shipping chokepoints threatening global supply chains.",
+    "result": null
+  },
+  "2026-12-18T15:16:01.222222+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating Middle Eastern maritime attacks spilling over into broader regional logistics and sustained elevated shipping costs.",
+    "result": null
+  },
+  "2026-12-18T02:31:45.745923+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating maritime attacks in the Strait of Hormuz and Fujairah anchorages threatening global energy supplies and broader supply chain stability.",
+    "result": null
+  },
+  "2026-12-17T18:30:32.966536+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating maritime attacks in the Strait of Hormuz and surrounding chokepoints threatening broader energy supply chains and risk sentiment.",
+    "result": null
+  },
+  "2026-12-16T21:50:40.282400+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating Middle East maritime security disruptions and dark shipping activity driving up global supply chain and energy risk premiums.",
+    "result": null
+  },
+  "2026-12-16T06:39:22.983199+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating maritime tracking disruptions and dark sailings in the Strait of Hormuz translating into broader logistical bottlenecks and surging shipping insurance costs.",
+    "result": null
+  },
+  "2026-12-16T03:54:35.390273+00:00": {
+    "signal": "BULLISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating maritime security issues and dark-sailing activity in key crude and bulk shipping chokepoints.",
+    "result": null
+  },
+  "2026-12-15T05:35:23.235848+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating Middle East maritime disruptions spilling over into broader energy and freight transport costs.",
+    "result": null
+  },
+  "2026-12-14T10:53:11.624748+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating Middle East maritime security incidents and continued hawkish Fed signals driving further USD appreciation.",
+    "result": null
+  },
+  "2026-12-14T04:27:18.211891+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating geopolitical conflict in the Middle East severely disrupting vital maritime trade routes and energy supplies.",
+    "result": null
+  },
+  "2026-12-14T00:04:40.091520+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalating geopolitical conflict in the Middle East threatening global shipping chokepoints and driving up energy and logistics costs.",
+    "result": null
+  },
+  "2026-12-13T10:05:55.481549+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalation of Middle Eastern maritime shipping attacks spilling over from tanker traffic to broader bulk carrier disruptions.",
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
+    }
+  },
+  "2026-12-13T05:16:39.413760+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalation or prolonged volatility in Middle East chokepoints affecting global trade flows and energy costs.",
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
+    }
+  },
+  "2026-12-13T00:29:05.946914+00:00": {
+    "signal": "BEARISH",
+    "category": "speculative_tension",
+    "key_phrase": "Escalation of Middle East shipping disruptions impacting broader commodity logistics and freight costs.",
+    "result": {
+      "outcome": "VOL_UP",
+      "vol_before_pct": 1.066,
+      "vol_after_pct": 1.918,
+      "checked_date": "2026-12-18"
     }
   }
 }
