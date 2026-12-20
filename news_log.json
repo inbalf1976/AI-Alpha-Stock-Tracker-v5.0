@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2026-12-20T17:50:54.814483+00:00",
+    "total_scanned": 208,
+    "flagged_count": 143,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
+        "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+        "source": "Investing.com Forex",
+        "published": "2026-12-17 14:26:14",
+        "matched_keywords": [
+          "fed",
+          "inflation",
+          "yield"
+        ]
+      },
+      {
+        "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
+        "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+        "source": "Investing.com Forex",
+        "published": "2026-12-16 20:49:22",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 18 Dec 2026 03:58:03 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 15:09:51 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 03:52:12 GMT",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 00:01:01 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+        "source": "CNBC Economy",
+        "published": "Mon, 14 Dec 2026 11:07:32 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global central banks including the Fed, ECB, and Bank of Japan are maintaining or accelerating hawkish monetary policy amid persistent energy-driven inflation, while maritime chokepoints face ongoing security threats with tankers transiting dark in the Strait of Hormuz. Meanwhile, India reports rising retail inflation driven by food prices and El Niño conditions, and Singapore's export growth cools significantly.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "DAMAGING",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH with the U.S. dollar strengthening on elevated Fed rate hike expectations and hawkish global central bank actions, upward pressure is exerted on the USD/ILS exchange rate.",
+      "key_risk": "Escalating geopolitical conflict in the Middle East threatening key maritime shipping chokepoints like the Strait of Hormuz alongside persistent energy inflation.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": false,
+      "immediate_risk_reason": "",
+      "wheat_impact": "NEUTRAL"
+    }
+  },
+  {
     "timestamp": "2026-12-20T14:47:06.121899+00:00",
     "total_scanned": 216,
     "flagged_count": 152,
@@ -32014,168 +32178,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Ongoing kinetic attacks on commercial vessels in the Strait of Hormuz are directly disrupting maritime traffic and threatening regional supply chains.",
-      "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-15T01:36:23.809266+00:00",
-    "total_scanned": 230,
-    "flagged_count": 168,
-    "flagged_headlines": [
-      {
-        "title": "Oil edges lower after hot U.S. CPI; IEA meeting in focus",
-        "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-after-hot-us-cpi-iea-meeting-in-focus-4950316",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-15 00:25:52",
-        "matched_keywords": [
-          "cpi",
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil rises as Houthi-Saudi clashes, Iranian attacks on ships boost supply fears",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-houthisaudi-attacks-spur-supply-uncertainty-4947751",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-14 21:20:00",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Spot gold slips 1.5% as hot CPI report boosts Fed October rate hike expectations",
-        "link": "https://www.investing.com/news/commodities-news/gold-holds-twoday-slide-as-fed-signals-one-more-hike-us-cpi-in-focus-4947854",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-14 20:31:34",
-        "matched_keywords": [
-          "fed",
-          "rate hike",
-          "cpi"
-        ]
-      },
-      {
-        "title": "Crude Oil WTI stalls at $97 resistance: Live levels",
-        "link": "https://www.investing.com/news/commodities-news/crude-oil-wti-stuck-in-tight-range-near-91-live-levels-93CH-4943297",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-14 19:18:48",
-        "matched_keywords": [
-          "crude",
-          "oil"
-        ]
-      },
-      {
-        "title": "London Gas Oil tests $1,476 Fibonacci resistance: Live levels",
-        "link": "https://www.investing.com/news/commodities-news/london-gas-oil-tests-200sma-support-after-double-top-live-93CH-4943301",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-14 19:18:47",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Brent Oil coils at $106 with ADX near zero: Live levels",
-        "link": "https://www.investing.com/news/commodities-news/brent-oil-stuck-in-1025010600-range-live-levels-93CH-4943298",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-14 19:18:43",
-        "matched_keywords": [
-          "ils",
-          "oil"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "The AI trade is splintering as inflation fears rattle hyped-up tech stocks",
-        "link": "https://www.marketwatch.com/story/the-ai-trade-is-splintering-as-inflation-fears-rattle-hyped-up-tech-stocks-dbf49369?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Wed, 14 Oct 2026 23:36:00 GMT",
-        "matched_keywords": [
-          "inflation"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Hot U.S. inflation data has driven up Federal Reserve rate hike expectations, strengthening the dollar and pressuring gold and oil prices while fueling inflation fears that are splintering the tech sector. Meanwhile, intense Middle Eastern conflict continues to escalate with surging commercial vessel attacks in the Strait of Hormuz and Red Sea, pushing energy supply fears and crude prices higher.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH with a 1-sentence reason. A strengthening U.S. dollar driven by hotter-than-expected inflation and firming Fed rate hike expectations typically drives capital flows toward USD, supporting the USD/ILS exchange rate.",
-      "key_risk": "Escalating maritime attacks and geopolitical conflict in the Strait of Hormuz threatening global energy supplies and shipping lanes.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
       "wheat_impact": "BEARISH"
     }
   }
