@@ -855,7 +855,22 @@
         "latest_15m_bar_il": "2026-12-18T03:00:00+02:00",
         "feed_check": "ZW=F 553.25c agrees with ZWH27.CBT 553.25c (0.0% apart)"
       },
-      "outcome": null,
+      "outcome": {
+        "upper_hit": true,
+        "lower_hit": true,
+        "first": "UPPER",
+        "ambiguous_same_hourly_bar": false,
+        "status": "GRADED",
+        "high": 555.0,
+        "low": 547.25,
+        "bars": 19,
+        "shadow_250": {
+          "upper_hit": true,
+          "lower_hit": true,
+          "first": "AMBIGUOUS",
+          "ambiguous_same_hourly_bar": true
+        }
+      },
       "delivery": {
         "status": "sent",
         "run_id": "50199548426",
@@ -865,24 +880,24 @@
     }
   ],
   "learning": {
-    "graded_total": 6,
-    "rolling_n": 6,
+    "graded_total": 7,
+    "rolling_n": 7,
     "required": 30,
     "status": "INSUFFICIENT",
     "model_window": 120,
     "live_120": {
       "upper": {
-        "hit_rate": 0.833,
+        "hit_rate": 0.857,
         "ci95": [
-          0.436,
-          0.97
+          0.487,
+          0.974
         ],
         "90_inside_ci": true
       },
       "lower": {
         "hit_rate": 1.0,
         "ci95": [
-          0.61,
+          0.646,
           1.0
         ],
         "90_inside_ci": true
@@ -890,17 +905,17 @@
     },
     "shadow_250": {
       "upper": {
-        "hit_rate": 0.833,
+        "hit_rate": 0.857,
         "ci95": [
-          0.436,
-          0.97
+          0.487,
+          0.974
         ],
         "90_inside_ci": true
       },
       "lower": {
         "hit_rate": 1.0,
         "ci95": [
-          0.61,
+          0.646,
           1.0
         ],
         "90_inside_ci": true
