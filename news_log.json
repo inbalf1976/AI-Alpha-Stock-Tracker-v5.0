@@ -1,5 +1,166 @@
 [
   {
+    "timestamp": "2026-12-22T04:00:05.415725+00:00",
+    "total_scanned": 216,
+    "flagged_count": 148,
+    "flagged_headlines": [
+      {
+        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "source": "CNBC Economy",
+        "published": "Tue, 22 Dec 2026 02:48:32 GMT",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 18 Dec 2026 03:58:03 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 15:09:51 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 03:52:12 GMT",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 00:01:01 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Oil holds steady as Middle East risks offset rising supply",
+        "link": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-22 02:36:24",
+        "matched_keywords": [
+          "oil"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global central banks continue tightening or holding high rates to manage persistent inflation driven by energy costs, while China faces severe economic stagnation and record-low bond yields reminiscent of Japan's Lost Decades. Meanwhile, maritime data shows ongoing security incidents and dark vessel activity around the Strait of Hormuz and Fujairah anchorages, keeping geopolitical risk premiums elevated.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "NEUTRAL",
+      "key_risk": "Escalating Middle East maritime attacks and shipping disruptions impacting global trade and energy costs.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Vessels turning off AIS tracking and increased anchorages attacks in the Strait of Hormuz and Fujairah indicate active regional maritime security risks.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-21T21:43:56.017931+00:00",
     "total_scanned": 224,
     "flagged_count": 154,
@@ -32027,164 +32188,6 @@
       "headline_vs_article_note": "",
       "immediate_risk": true,
       "immediate_risk_reason": "Attacks on container ships in the Strait of Hormuz mark a widening of Iranian targeting into non-tanker commercial shipping.",
-      "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-16T13:30:10.430749+00:00",
-    "total_scanned": 230,
-    "flagged_count": 166,
-    "flagged_headlines": [
-      {
-        "title": "U.S. yields edge up after rally as markets digest AI debt worries",
-        "link": "https://www.investing.com/news/forex-news/eurozone-yields-languish-near-multiweek-lows-as-safehaven-inflows-4953291",
-        "source": "Investing.com Forex",
-        "published": "2026-10-16 11:57:09",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Dollar slips as U.S. bond rally offsets hot PPI; euro sees best day in two months",
-        "link": "https://www.investing.com/news/forex-news/asia-fx-mixed-dollar-slips-after-hot-us-cpi-yen-firmson-intervention-warnings-4950494",
-        "source": "Investing.com Forex",
-        "published": "2026-10-15 20:47:27",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "Canadian dollar gains as dollar retreats, hot U.S. PPI clouds outlook",
-        "link": "https://www.investing.com/news/forex-news/canadian-dollar-gains-as-dollar-retreats-hot-us-ppi-clouds-outlook-4952606",
-        "source": "Investing.com Forex",
-        "published": "2026-10-15 20:20:09",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "Argentina halts local dollar bond sales as yields surge",
-        "link": "https://www.investing.com/news/forex-news/argentina-halts-local-dollar-bond-sales-as-yields-surge-93CH-4952498",
-        "source": "Investing.com Forex",
-        "published": "2026-10-15 19:30:14",
-        "matched_keywords": [
-          "yield"
-        ]
-      },
-      {
-        "title": "Oil heads for weekly gain with focus on Middle East supply",
-        "link": "https://www.investing.com/news/commodities-news/oil-edges-down-as-investors-weigh-possible-us-sanctions-on-shadow-fleet-4952926",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 11:30:54",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Morning Bid: Tipping Point",
-        "link": "https://www.investing.com/news/commodities-news/morning-bid-tipping-point-4953827",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 11:24:22",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "Exclusive-Iran ships some LPG, jet fuel despite US blockade, data shows",
-        "link": "https://www.investing.com/news/commodities-news/exclusiveiran-ships-some-lpg-jet-fuel-despite-us-blockade-data-shows-4953711",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 10:54:37",
-        "matched_keywords": [
-          "blockade"
-        ]
-      },
-      {
-        "title": "Two ships sink near Hormuz after being hit by projectiles amid surge in attacks",
-        "link": "https://www.investing.com/news/commodities-news/two-ships-sink-near-hormuz-after-being-hit-by-projectiles-amid-surge-in-attacks-4950603",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 10:42:45",
-        "matched_keywords": [
-          "hormuz"
-        ]
-      },
-      {
-        "title": "Yemen’s Houthis hit palace in Aden, coalition details attacks on Saudi infrastructure",
-        "link": "https://www.investing.com/news/commodities-news/yemens-houthis-hit-palace-in-aden-coalition-details-attacks-on-saudi-infrastructure-4952575",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 10:42:30",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "Gold inches higher as dollar softens, investors eye Fed rate outlook",
-        "link": "https://www.investing.com/news/commodities-news/gold-steadies-near-4160-as-stock-selloff-drives-bond-rally-treasury-yields-fall-4952940",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 09:13:53",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Oil prices on track for weekly gain amid Middle East supply worries",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-edge-lower-on-improving-supplies-wti-set-for-strong-week-4952863",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-16 08:52:37",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Here are the key things Fed Chairman Kevin Warsh said — and didn’t say — while Americans were sleeping Thursday night",
-        "link": "https://www.marketwatch.com/story/here-are-the-key-things-fed-chairman-kevin-warsh-said-and-didnt-say-while-americans-were-sleeping-thursday-night-b82238a1?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Fri, 16 Oct 2026 09:16:00 GMT",
-        "matched_keywords": [
-          "fed",
-          "war"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets are digesting hot U.S. PPI data and shifting Fed rate expectations, causing the U.S. dollar to soften and other major currencies like the euro and Canadian dollar to gain. Meanwhile, escalating Middle East conflict and shipping attacks near the Strait of Hormuz are driving oil prices toward weekly gains and fueling supply risk concerns.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "WEAKENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "NEUTRAL",
-      "key_risk": "Escalating military conflict and vessel strikes in the Strait of Hormuz threatening broader energy and commodity trade flows.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
       "wheat_impact": "BULLISH"
     }
   }
