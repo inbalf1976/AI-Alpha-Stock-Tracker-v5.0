@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-23T19:38:16.598532+00:00",
+    "total_scanned": 227,
+    "flagged_count": 166,
+    "flagged_headlines": [
+      {
+        "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Exclusive-Venezuelan shipping tycoon Ruperti says his detention followed bid to recoup $610 million from PDVSA",
+        "link": "https://www.investing.com/news/commodities-news/exclusivevenezuelan-shipping-tycoon-ruperti-says-his-detention-followed-bid-to-recoup-610-million-from-pdvsa-5102644",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-23 17:54:39",
+        "matched_keywords": [
+          "ppi",
+          "shipping"
+        ]
+      },
+      {
+        "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
+        "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-23 17:30:18",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "US crude and fuel stockpiles rise in latest weekly EIA data",
+        "link": "https://www.investing.com/news/commodities-news/us-crude-and-fuel-stockpiles-rise-in-latest-weekly-eia-data-93CH-5102604",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-23 16:06:22",
+        "matched_keywords": [
+          "crude"
+        ]
+      },
+      {
+        "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
+        "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-23 14:52:44",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Gold prices reverse course after U.S. inflation hotter than expected in November",
+        "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-23 14:00:25",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "Latin American currencies mixed as inflation pressures persist",
+        "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
+        "source": "Investing.com Forex",
+        "published": "2026-12-23 16:03:48",
+        "matched_keywords": [
+          "inflation"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Oil prices dropped about 3% as President Trump ruled out immediate military action against Iran, easing geopolitical risk premiums despite ongoing tanker attacks near the Strait of Hormuz and Fujairah anchorages. Meanwhile, the Federal Reserve maintained key capital requirements for complex banks and released FOMC projections showing inflation pressures persisting, while U.S. crude and fuel stockpiles rose.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "NEUTRAL",
+      "key_risk": "Escalation of maritime attacks around the Strait of Hormuz and Fujairah anchorages impacting broader regional energy and shipping flows.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Multiple ships have been actively attacked in recent days around the Strait of Hormuz and Fujairah anchorages, representing a confirmed and ongoing maritime security threat.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2026-12-23T15:58:12.204622+00:00",
     "total_scanned": 227,
     "flagged_count": 167,
@@ -32034,167 +32194,6 @@
       "immediate_risk": true,
       "immediate_risk_reason": "Active military targeting and strikes on container ships in the Strait of Hormuz are disrupting maritime traffic and threatening critical chokepoints.",
       "wheat_impact": "BULLISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-18T01:16:25.020259+00:00",
-    "total_scanned": 222,
-    "flagged_count": 166,
-    "flagged_headlines": [
-      {
-        "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 16 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Analysis: Everyone expects the Fed to hold rates in October. Kevin Warsh could surprise us all",
-        "link": "https://www.cnbc.com/2026/10/16/kevin-warsh-fed-october-rate-hike-interest-rates-markets.html",
-        "source": "CNBC Economy",
-        "published": "Fri, 16 Oct 2026 16:27:31 GMT",
-        "matched_keywords": [
-          "fed",
-          "war"
-        ]
-      },
-      {
-        "title": "Economists: Hot PPI shows Fed's work is not done",
-        "link": "https://www.cnbc.com/2026/10/15/pce-ppi-september-fed-reserve-rate-hike.html",
-        "source": "CNBC Economy",
-        "published": "Thu, 15 Oct 2026 15:37:59 GMT",
-        "matched_keywords": [
-          "fed",
-          "ppi"
-        ]
-      },
-      {
-        "title": "U.S. Treasury dismisses IMF debt warning and 'messy' forecasting",
-        "link": "https://www.cnbc.com/2026/10/15/zervos-imf-us-debt-warning.html",
-        "source": "CNBC Economy",
-        "published": "Thu, 15 Oct 2026 13:42:32 GMT",
-        "matched_keywords": [
-          "war",
-          "treasury"
-        ]
-      },
-      {
-        "title": "Analysis: Why a $2 trillion deficit and 5% Treasury yields are becoming America's biggest economic challenge",
-        "link": "https://www.cnbc.com/2026/10/15/treasury-yields-deficit-national-debt-ai.html",
-        "source": "CNBC Economy",
-        "published": "Fri, 16 Oct 2026 22:33:05 GMT",
-        "matched_keywords": [
-          "yield",
-          "treasury"
-        ]
-      },
-      {
-        "title": "How high inflation became a 'fact of life' in the U.S.",
-        "link": "https://www.cnbc.com/2026/10/14/high-inflation-fed-expectations.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 14 Oct 2026 17:20:23 GMT",
-        "matched_keywords": [
-          "inflation"
-        ]
-      },
-      {
-        "title": "U.S. yields fall for the week as AI debt jitters drive traders to safe-haven bonds",
-        "link": "https://www.investing.com/news/forex-news/eurozone-yields-languish-near-multiweek-lows-as-safehaven-inflows-4953291",
-        "source": "Investing.com Forex",
-        "published": "2026-10-16 21:27:03",
-        "matched_keywords": [
-          "yield"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Financial markets are grappling with hot PPI inflation readings and persistent fiscal deficits, leading to elevated Treasury yields and speculation over potential Federal Reserve rate hikes under Chairman Kevin Warsh. Meanwhile, Middle East conflict risks continue to impact maritime shipping in the Strait of Hormuz, driving safe-haven demand.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "NEUTRAL",
-      "key_risk": "Escalating Middle East conflict disrupting critical energy and shipping chokepoints alongside stubbornly high U.S. inflation and fiscal debt pressures.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Ongoing military strikes and security incidents in the Strait of Hormuz, including container ships being hit by projectiles, posing active risks to maritime trade.",
-      "wheat_impact": "BEARISH"
     }
   }
 ]
