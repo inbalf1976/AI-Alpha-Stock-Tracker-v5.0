@@ -27104,7 +27104,12 @@
         "high_quality": false,
         "dow_note": "STRONG_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "EXPIRED",
+      "spike_resolved_at": "2026-12-24T09:45:00-06:00",
+      "spike_mfe": 0.0,
+      "spike_mae": 6.0,
+      "spike_close_move": -3.0
     },
     {
       "outcome_version": 5,
