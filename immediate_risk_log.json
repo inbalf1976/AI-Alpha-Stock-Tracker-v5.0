@@ -17,11 +17,11 @@
     "reason": "Escalating maritime attacks and vessels turning off AIS tracking near Fujairah and the Strait of Hormuz present an active, unfolding disruption to regional shipping chokepoints.",
     "predicted_direction": "BEARISH",
     "price_at_alert": 548.75,
-    "scored": false,
-    "outcome": null,
-    "price_at_scoring": null,
-    "pct_change": null,
-    "scored_at": null
+    "scored": true,
+    "outcome": "MISS",
+    "price_at_scoring": 553.0,
+    "pct_change": 0.774,
+    "scored_at": "2026-12-24T03:31:48.186627+00:00"
   },
   {
     "alert_number": 122,
