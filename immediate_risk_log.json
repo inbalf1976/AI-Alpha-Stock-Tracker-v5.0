@@ -1,15 +1,27 @@
 [
   {
-    "alert_number": 125,
-    "alert_timestamp": "2026-12-24T15:53:44.822080+00:00",
-    "reason": "Multiple tankers and LNG carriers have been recently reported hit in the Arabian Gulf, Red Sea, and Strait of Hormuz, posing active risks to regional maritime transit.",
+    "alert_number": 126,
+    "alert_timestamp": "2026-12-25T15:56:46.016165+00:00",
+    "reason": "Ongoing attacks on multiple tankers and LNG carriers in the Arabian Gulf, Red Sea, and Strait of Hormuz continue to disrupt vital maritime shipping corridors.",
     "predicted_direction": "BEARISH",
-    "price_at_alert": 551.75,
+    "price_at_alert": 550.25,
     "scored": false,
     "outcome": null,
     "price_at_scoring": null,
     "pct_change": null,
     "scored_at": null
+  },
+  {
+    "alert_number": 125,
+    "alert_timestamp": "2026-12-24T15:53:44.822080+00:00",
+    "reason": "Multiple tankers and LNG carriers have been recently reported hit in the Arabian Gulf, Red Sea, and Strait of Hormuz, posing active risks to regional maritime transit.",
+    "predicted_direction": "BEARISH",
+    "price_at_alert": 551.75,
+    "scored": true,
+    "outcome": "FLAT",
+    "price_at_scoring": 550.25,
+    "pct_change": -0.272,
+    "scored_at": "2026-12-25T15:56:56.857164+00:00"
   },
   {
     "alert_number": 124,
