@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-29T04:46:07.317179+00:00",
+    "total_scanned": 199,
+    "flagged_count": 141,
+    "flagged_headlines": [
+      {
+        "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+        "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Mon, 28 Dec 2026 20:59:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+        "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Mon, 28 Dec 2026 20:55:00 GMT",
+        "matched_keywords": [
+          "ppi",
+          "shipping"
+        ]
+      },
+      {
+        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+        "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-29 04:30:44",
+        "matched_keywords": [
+          "sanction",
+          "blockade"
+        ]
+      },
+      {
+        "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
+        "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-29 01:49:35",
+        "matched_keywords": [
+          "fed",
+          "geopolitical"
+        ]
+      },
+      {
+        "title": "Oil edges up as Hormuz attacks stoke supply concern",
+        "link": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-29 01:48:36",
+        "matched_keywords": [
+          "oil",
+          "hormuz"
+        ]
+      },
+      {
+        "title": "Oil steadies as Hormuz shipping risks persist, Iran talks remain stalled",
+        "link": "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-29 01:00:29",
+        "matched_keywords": [
+          "ppi",
+          "oil",
+          "shipping",
+          "hormuz"
+        ]
+      },
+      {
+        "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+        "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-28 22:18:57",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Oil mixed as global surplus fears outweigh renewed Middle East tensions",
+        "link": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-28 22:14:05",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Oil prices settle lower, shaking off US strike on Cuba",
+        "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-28 20:42:23",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+        "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+        "source": "Investing.com Forex",
+        "published": "2026-12-25 08:07:09",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+        "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+        "source": "Investing.com Forex",
+        "published": "2026-12-24 22:26:04",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
+        "link": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
+        "source": "Investing.com Forex",
+        "published": "2026-12-24 13:14:44",
+        "matched_keywords": [
+          "inflation",
+          "yield"
+        ]
+      },
+      {
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 23 Dec 2026 15:16:06 GMT",
+        "matched_keywords": [
+          "fed",
+          "inflation"
+        ]
+      },
+      {
+        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "source": "CNBC Economy",
+        "published": "Tue, 22 Dec 2026 02:48:32 GMT",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 18 Dec 2026 03:58:03 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets are driven by persistent geopolitical tensions in the Middle East—including confirmed tanker attacks in the Strait of Hormuz—alongside sticky inflation and aggressive monetary policy signals from the Federal Reserve. Meanwhile, energy prices face downward pressure from mild weather forecasts, while central banks globally grapple with diverging inflation and growth dynamics.",
+      "physical_supply_disruption_confirmed": true,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Escalating maritime attacks in the Strait of Hormuz threatening critical energy and supply chain flows.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Multiple tankers have been reported hit in the Arabian Gulf, Red Sea, and Strait of Hormuz, indicating an active and escalating physical disruption to regional shipping chokepoints.",
+      "wheat_impact": "NEUTRAL"
+    }
+  },
+  {
     "timestamp": "2026-12-28T23:26:02.781209+00:00",
     "total_scanned": 218,
     "flagged_count": 157,
@@ -32070,168 +32238,6 @@
       "immediate_risk": false,
       "immediate_risk_reason": "",
       "wheat_impact": "NEUTRAL"
-    }
-  },
-  {
-    "timestamp": "2026-10-23T13:46:13.477018+00:00",
-    "total_scanned": 227,
-    "flagged_count": 168,
-    "flagged_headlines": [
-      {
-        "title": "Over 40% of Americans are heading toward retirement ‘blind’ — with no plan",
-        "link": "https://www.marketwatch.com/story/over-40-of-americans-are-heading-toward-retirement-blind-with-no-plan-e49b502f?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Fri, 23 Oct 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "war"
-        ]
-      },
-      {
-        "title": "Smart financial advisers are dropping ROI, NAV and QCD for plain English when talking to clients",
-        "link": "https://www.marketwatch.com/story/smart-financial-advisers-are-dropping-roi-nav-and-qcd-for-plain-english-when-talking-to-clients-2a16fc6f?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Fri, 23 Oct 2026 12:30:00 GMT",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "My spouse was awarded $90,000 from my 401(k) in our divorce. How is that fair?",
-        "link": "https://www.marketwatch.com/story/my-spouse-was-awarded-90-000-from-my-401-k-in-our-divorce-how-is-that-fair-dc839aa3?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Fri, 23 Oct 2026 12:16:00 GMT",
-        "matched_keywords": [
-          "war"
-        ]
-      },
-      {
-        "title": "Treasury yields log biggest drop since the 2023 banking crisis. Here’s what’s going on.",
-        "link": "https://www.marketwatch.com/story/treasury-yields-see-extreme-plunge-why-investors-are-ducking-for-cover-60044c66?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Fri, 23 Oct 2026 11:01:00 GMT",
-        "matched_keywords": [
-          "yield",
-          "treasury"
-        ]
-      },
-      {
-        "title": "France is getting its credit rating reviewed. The French debt turmoil has helped turn U.S. Treasury yields around. What comes next?",
-        "link": "https://www.marketwatch.com/story/france-is-getting-its-credit-rating-reviewed-by-moodys-what-to-expect-as-french-debt-turmoil-spills-overseas-e39de111?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Fri, 23 Oct 2026 10:45:00 GMT",
-        "matched_keywords": [
-          "oil",
-          "yield",
-          "treasury"
-        ]
-      },
-      {
-        "title": "Brent crude hits more than five-month high on Houthi-Saudi attacks, UAE oil spill",
-        "link": "https://www.investing.com/news/commodities-news/oil-little-changed-as-supply-concern-lingers-amid-houthi-attacks-on-saudi-arabia-4967907",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-23 13:18:20",
-        "matched_keywords": [
-          "crude",
-          "oil"
-        ]
-      },
-      {
-        "title": "UBS sees dip buyers stepping in to support gold at this level",
-        "link": "https://www.investing.com/news/commodities-news/ubs-sees-dip-buyers-stepping-in-to-support-gold-at-this-level-4968750",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-23 10:30:39",
-        "matched_keywords": [
-          "ppi"
-        ]
-      },
-      {
-        "title": "Gold on track for sharp weekly drop as oil price surge fuels rate concerns",
-        "link": "https://www.investing.com/news/commodities-news/gold-hits-3mth-low-as-oil-rally-fuels-rate-concerns-set-for-weekly-drop-4967928",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-23 09:14:54",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "European gas caps strong weekly gain on Middle East supply escalation",
-        "link": "https://www.investing.com/news/commodities-news/european-gas-caps-strong-weekly-gain-on-middle-east-supply-escalation-4968473",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-23 08:58:38",
-        "matched_keywords": [
-          "escalation"
-        ]
-      },
-      {
-        "title": "Oil prices touch $114 for first time since May amid Mideast supply jitters",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-cool-from-5month-highs-as-trump-invokes-defense-production-act-4967880",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-23 08:56:48",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Trump invokes Cold War-era Defense Production Act for oil production, refining",
-        "link": "https://www.investing.com/news/commodities-news/trump-invokes-cold-war-era-defense-production-act-for-oil-production-refining-4967625",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-23 08:42:51",
-        "matched_keywords": [
-          "oil",
-          "war"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 16 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global markets are reacting to a significant escalation in Middle Eastern supply disruptions—with Brent crude surging past $114 and European gas rallying—alongside a sharp downward move in U.S. Treasury yields driven by French debt turmoil and safe-haven demand. Meanwhile, maritime data shows increased transit volatility through the Strait of Hormuz and Red Sea chokepoints, amplifying broader inflationary and interest rate concerns.",
-      "physical_supply_disruption_confirmed": true,
-      "usd_strength_signal": "WEAKENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "BULLISH",
-      "key_risk": "Escalating Middle Eastern conflict threatening critical energy and maritime supply chains, which could fuel broader commodity inflation and disrupt trade routes.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": true,
-      "immediate_risk_reason": "Ongoing Middle Eastern military strikes, an oil spill, and Houthi-Saudi attacks are actively disrupting maritime chokepoints and driving crude prices toward multi-month highs.",
-      "wheat_impact": "BULLISH"
     }
   }
 ]
