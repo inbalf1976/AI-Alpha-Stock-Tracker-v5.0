@@ -1,13 +1,13 @@
 {
   "version": 5,
   "shadow_only": true,
-  "samples": 63,
+  "samples": 65,
   "wins": 21,
-  "losses": 42,
+  "losses": 44,
   "ready": true,
   "model": "LogisticRegression",
-  "brier_score": 0.396635,
-  "log_loss": 1.972236,
-  "accuracy": 0.6,
+  "brier_score": 0.494521,
+  "log_loss": 2.475553,
+  "accuracy": 0.5,
   "test_samples": 20
 }
