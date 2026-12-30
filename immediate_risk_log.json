@@ -17,11 +17,11 @@
     "reason": "Ongoing attacks on multiple tankers and LNG carriers in the Arabian Gulf and Red Sea represent an active, unfolding maritime security threat to vital shipping chokepoints.",
     "predicted_direction": "BULLISH",
     "price_at_alert": 549.0,
-    "scored": false,
-    "outcome": null,
-    "price_at_scoring": null,
-    "pct_change": null,
-    "scored_at": null
+    "scored": true,
+    "outcome": "HIT",
+    "price_at_scoring": 552.25,
+    "pct_change": 0.592,
+    "scored_at": "2026-12-30T20:18:42.810293+00:00"
   },
   {
     "alert_number": 129,
