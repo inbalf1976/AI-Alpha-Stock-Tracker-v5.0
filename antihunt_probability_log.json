@@ -1522,7 +1522,22 @@
         "latest_15m_bar_il": "2026-12-28T03:00:00+02:00",
         "feed_check": "ZW=F 541.75c agrees with ZWH27.CBT 541.75c (0.0% apart)"
       },
-      "outcome": null,
+      "outcome": {
+        "upper_hit": false,
+        "lower_hit": true,
+        "first": "LOWER",
+        "ambiguous_same_hourly_bar": false,
+        "status": "GRADED",
+        "high": 550.0,
+        "low": 536.75,
+        "bars": 19,
+        "shadow_250": {
+          "upper_hit": false,
+          "lower_hit": true,
+          "first": "LOWER",
+          "ambiguous_same_hourly_bar": false
+        }
+      },
       "delivery": {
         "status": "sent",
         "run_id": "52200854141",
@@ -1646,7 +1661,22 @@
         "latest_15m_bar_il": "2026-12-29T03:00:00+02:00",
         "feed_check": "ZW=F 539.00c agrees with ZWH27.CBT 539.00c (0.0% apart)"
       },
-      "outcome": null,
+      "outcome": {
+        "upper_hit": true,
+        "lower_hit": false,
+        "first": "UPPER",
+        "ambiguous_same_hourly_bar": false,
+        "status": "GRADED",
+        "high": 553.0,
+        "low": 537.5,
+        "bars": 19,
+        "shadow_250": {
+          "upper_hit": true,
+          "lower_hit": true,
+          "first": "LOWER",
+          "ambiguous_same_hourly_bar": false
+        }
+      },
       "delivery": {
         "status": "sent",
         "run_id": "52423583748",
@@ -1656,50 +1686,50 @@
     }
   ],
   "learning": {
-    "graded_total": 10,
-    "rolling_n": 10,
+    "graded_total": 12,
+    "rolling_n": 12,
     "required": 30,
     "status": "INSUFFICIENT",
     "model_window": 120,
     "first_touch": {
-      "n": 1,
-      "brier": 0.4489,
+      "n": 2,
+      "brier": 0.2823,
       "coin_flip_brier": 0.25,
-      "mean_stated_target_first": 0.67,
-      "observed_target_first": 0.0,
+      "mean_stated_target_first": 0.665,
+      "observed_target_first": 0.5,
       "enough_data": false
     },
     "live_120": {
       "upper": {
-        "hit_rate": 0.9,
+        "hit_rate": 0.833,
         "ci95": [
-          0.596,
-          0.982
+          0.552,
+          0.953
         ],
         "90_inside_ci": true
       },
       "lower": {
-        "hit_rate": 1.0,
+        "hit_rate": 0.917,
         "ci95": [
-          0.722,
-          1.0
+          0.646,
+          0.985
         ],
         "90_inside_ci": true
       }
     },
     "shadow_250": {
       "upper": {
-        "hit_rate": 0.9,
+        "hit_rate": 0.833,
         "ci95": [
-          0.596,
-          0.982
+          0.552,
+          0.953
         ],
         "90_inside_ci": true
       },
       "lower": {
         "hit_rate": 1.0,
         "ci95": [
-          0.722,
+          0.757,
           1.0
         ],
         "90_inside_ci": true
