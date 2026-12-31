@@ -111,15 +111,25 @@ def load_archive(path=None):
 def download(period, interval):
     import yfinance as yf
 
-    return to_il(
-        yf.download(
+    # Yahoo sometimes returns nothing for a short period (31.12.2026: 5d of
+    # 15m). Ask once more with a longer one before giving up.
+    periods = [period, "1mo"] if period == "5d" else [period]
+
+    for p in periods:
+        df = yf.download(
             TICKER,
-            period=period,
+            period=p,
             interval=interval,
             auto_adjust=False,
             progress=False,
         )
-    )
+
+        if df is not None and not df.empty:
+            return to_il(df)
+
+        print(f"Yahoo returned no {interval} data for {TICKER} (period={p})")
+
+    raise ValueError(f"Yahoo returned no {interval} data for {TICKER}")
 
 
 def merge(old, new):
