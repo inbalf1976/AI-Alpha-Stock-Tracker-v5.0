@@ -274,18 +274,32 @@ def apply_feed_exclusions(state, basis_break_ts=None):
     return n_known, n_break
 
 
+def _download_recent(days, interval):
+    """Last `days` trading dates. Yahoo sometimes returns nothing for a short
+    period (31.12.2026), so fall back to 1mo and cut it to the same length."""
+    df = _flatten(yf.download(
+        TICKER, period=f"{days}d", interval=interval,
+        auto_adjust=False, progress=False
+    ))
+    if not df.empty:
+        return df
+    print(f"Empty {days}d {interval} data, trying 1mo", file=sys.stderr)
+    df = _flatten(yf.download(
+        TICKER, period="1mo", interval=interval,
+        auto_adjust=False, progress=False
+    ))
+    if df.empty:
+        return df
+    keep = sorted(set(df.index.date))[-days:]
+    return df[[d in keep for d in df.index.date]]
+
+
 def fetch_market_data():
     last_error = None
     for attempt in range(1, MAX_FETCH_ATTEMPTS + 1):
         try:
-            intraday = _flatten(yf.download(
-                TICKER, period="2d", interval="15m",
-                auto_adjust=False, progress=False
-            ))
-            hourly = _flatten(yf.download(
-                TICKER, period="5d", interval="60m",
-                auto_adjust=False, progress=False
-            ))
+            intraday = _download_recent(2, "15m")
+            hourly = _download_recent(5, "60m")
             # Keep enough daily history to detect the type of multi-month/year
             # compression and breakout visible in the long-term charts. Five
             # days is not enough for this layer.
