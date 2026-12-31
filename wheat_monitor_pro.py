@@ -1562,6 +1562,26 @@ def align_daily_to_front_month(df_raw, front_ticker=None):
         return df_raw, []
 
 
+def clean_bad_wicks(df_raw, max_wick=0.10):
+    """
+    ADDED 2026-12-31: a daily High/Low more than 10% beyond that day's Open/Close
+    is treated as a bad print and cut back to the Open/Close. 2026-12-31 incident:
+    weekly range blew out to 474-669c. Prints the raw values it changes.
+    """
+    out = df_raw.copy()
+    body_high = out[['Open', 'Close']].max(axis=1)
+    body_low = out[['Open', 'Close']].min(axis=1)
+    bad_high = out['High'] > body_high * (1 + max_wick)
+    bad_low = out['Low'] < body_low * (1 - max_wick)
+    for ts in out.index[bad_high | bad_low]:
+        r = out.loc[ts]
+        print(f"   ⚠️ BAD BAR {ts.date()}: O={r['Open']:.2f} H={r['High']:.2f} "
+              f"L={r['Low']:.2f} C={r['Close']:.2f} - High/Low cut back")
+    out.loc[bad_high, 'High'] = body_high[bad_high]
+    out.loc[bad_low, 'Low'] = body_low[bad_low]
+    return out
+
+
 def get_volume_signal(df):
     """
     UPDATED 2026-07-10/11: the Vol: Xx display now uses accurate,
@@ -1863,6 +1883,7 @@ def main():
 
     # ADDED 2026-12-03: keep the recent daily bars on the SAME contract as the live quote (see function).
     df_raw, _roll_replaced = align_daily_to_front_month(df_raw)
+    df_raw = clean_bad_wicks(df_raw)
 
     last_candle_date  = df_raw.index[-1].date()
     today_date        = datetime.now(IL).date()
