@@ -165,6 +165,11 @@ class WeeklyRangeEngine:
 
         df = df[~df['year'].isin(exclude_years)]
 
+        # 2026-12-31: the unfinished current week is not history for itself
+        today = datetime.now(IL).date()
+        monday = today - timedelta(days=today.weekday())
+        df = df[df.index < pd.Timestamp(monday)]
+
         weekly = df.groupby(['year', 'week']).agg(
             open  =('Close', 'first'),
             high  =('High',  'max'),
@@ -278,10 +283,11 @@ class WeeklyRangeEngine:
         # Monday of the current ISO week, for a clear, stable label
         week_monday = today - timedelta(days=today.isoweekday() - 1)
 
-        if target_week_num in self.weekly_stats.index:
-            ws = self.weekly_stats.loc[target_week_num]
-        else:
-            ws = self.weekly_stats.iloc[min(target_week_num, len(self.weekly_stats)-1)]
+        # 2026-12-31: a week with under 3 years of data (e.g. week 53) borrows
+        # the nearest earlier week that has enough
+        usable = self.weekly_stats[self.weekly_stats['count'] >= 3]
+        earlier = usable[usable.index <= target_week_num]
+        ws = earlier.iloc[-1] if len(earlier) else usable.iloc[0]
 
         # OUTER SAFETY BOUNDS ONLY — the real forecast below can be
         # (and usually should be) much narrower than this; these are
