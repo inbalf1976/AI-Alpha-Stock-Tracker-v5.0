@@ -28312,7 +28312,8 @@
         "high_quality": false,
         "dow_note": "NORMAL_DAY",
         "version": 3
-      }
+      },
+      "spike_outcome": "NO_DATA"
     },
     {
       "outcome_version": 5,
