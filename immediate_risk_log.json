@@ -1,15 +1,27 @@
 [
   {
-    "alert_number": 132,
-    "alert_timestamp": "2026-12-31T16:41:41.472504+00:00",
-    "reason": "Multiple oil and LNG tankers have been physically attacked and hit in the Arabian Gulf, Red Sea, and Strait of Hormuz, causing severe regional chokepoint transit risks.",
-    "predicted_direction": "BEARISH",
-    "price_at_alert": 543.75,
+    "alert_number": 133,
+    "alert_timestamp": "2027-01-01T16:53:57.366056+00:00",
+    "reason": "At least five more tankers and LNG carriers were reported hit by ongoing attacks in the Arabian Gulf, Red Sea, and Strait of Hormuz between December 20 and 23.",
+    "predicted_direction": "NEUTRAL",
+    "price_at_alert": 547.75,
     "scored": false,
     "outcome": null,
     "price_at_scoring": null,
     "pct_change": null,
     "scored_at": null
+  },
+  {
+    "alert_number": 132,
+    "alert_timestamp": "2026-12-31T16:41:41.472504+00:00",
+    "reason": "Multiple oil and LNG tankers have been physically attacked and hit in the Arabian Gulf, Red Sea, and Strait of Hormuz, causing severe regional chokepoint transit risks.",
+    "predicted_direction": "BEARISH",
+    "price_at_alert": 543.75,
+    "scored": true,
+    "outcome": "MISS",
+    "price_at_scoring": 547.75,
+    "pct_change": 0.736,
+    "scored_at": "2027-01-01T16:54:06.297212+00:00"
   },
   {
     "alert_number": 131,
