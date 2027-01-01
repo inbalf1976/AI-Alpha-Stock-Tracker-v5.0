@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2027-01-01T20:55:29.780347+00:00",
+    "total_scanned": 221,
+    "flagged_count": 167,
+    "flagged_headlines": [
+      {
+        "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Fri, 01 Jan 2027 17:15:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+        "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+        "source": "MarketWatch Top Stories",
+        "published": "Fri, 01 Jan 2027 16:00:00 GMT",
+        "matched_keywords": [
+          "war"
+        ]
+      },
+      {
+        "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+        "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+        "source": "Investing.com Forex",
+        "published": "2026-12-31 20:58:05",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Trump hits refined copper imports with 15% tariff",
+        "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+        "source": "Investing.com Forex",
+        "published": "2026-12-31 18:54:20",
+        "matched_keywords": [
+          "tariff"
+        ]
+      },
+      {
+        "title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
+        "link": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
+        "source": "Investing.com Forex",
+        "published": "2026-12-31 14:07:07",
+        "matched_keywords": [
+          "fed",
+          "yield"
+        ]
+      },
+      {
+        "title": "Reaction to US imposing import tariffs on refined copper",
+        "link": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+        "source": "Investing.com Forex",
+        "published": "2026-12-31 09:54:31",
+        "matched_keywords": [
+          "tariff"
+        ]
+      },
+      {
+        "title": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+        "link": "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007",
+        "source": "Investing.com Forex",
+        "published": "2026-12-30 21:42:35",
+        "matched_keywords": [
+          "fed"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global markets close out the year with a robust U.S. dollar finishing its best year since 2014, supported by hawkish Fed policy signals and 10-year yields pushing above 5%. Concurrently, physical shipping chokepoints face severe stress as tanker attacks continue in the Middle East, while trade policy shifts include a new 15% U.S. tariff on refined copper.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "other_fundamental",
+      "usd_ils_impact": "BULLISH",
+      "key_risk": "Escalating kinetic activity and tanker strikes across Middle Eastern maritime chokepoints threatening global supply chains.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Ongoing and repeated attacks on multiple tankers and LNG carriers in the Arabian Gulf, Red Sea, and Strait of Hormuz present an active, high-severity threat to regional maritime transit.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2027-01-01T16:53:57.366056+00:00",
     "total_scanned": 221,
     "flagged_count": 165,
@@ -32081,171 +32241,6 @@
       "immediate_risk": false,
       "immediate_risk_reason": "",
       "wheat_impact": "NEUTRAL"
-    }
-  },
-  {
-    "timestamp": "2026-10-27T02:12:34.672652+00:00",
-    "total_scanned": 228,
-    "flagged_count": 162,
-    "flagged_headlines": [
-      {
-        "title": "Over 40% of Americans are heading toward retirement ‘blind’ — with no plan",
-        "link": "https://www.marketwatch.com/story/over-40-of-americans-are-heading-toward-retirement-blind-with-no-plan-e49b502f?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Mon, 26 Oct 2026 21:55:00 GMT",
-        "matched_keywords": [
-          "war"
-        ]
-      },
-      {
-        "title": "With the Anthropic IPO, the devil is in the details",
-        "link": "https://www.marketwatch.com/story/with-the-anthropic-ipo-the-devil-is-in-the-details-239d571d?mod=mw_rss_topstories",
-        "source": "MarketWatch Top Stories",
-        "published": "Mon, 26 Oct 2026 20:50:00 GMT",
-        "matched_keywords": [
-          "ils"
-        ]
-      },
-      {
-        "title": "UK inflation jumps to 3.5% — cementing rate hike expectations",
-        "link": "https://www.cnbc.com/2026/10/21/inflation-uk-cpi-interest-rates.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 21 Oct 2026 07:50:10 GMT",
-        "matched_keywords": [
-          "rate hike",
-          "inflation"
-        ]
-      },
-      {
-        "title": "Housing is flashing warning signs just as the Fed weighs more interest rate hikes",
-        "link": "https://www.cnbc.com/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html",
-        "source": "CNBC Economy",
-        "published": "Wed, 21 Oct 2026 11:20:58 GMT",
-        "matched_keywords": [
-          "fed",
-          "rate hike",
-          "war"
-        ]
-      },
-      {
-        "title": "Analysis: Everyone expects the Fed to hold rates in October. Kevin Warsh could surprise us all",
-        "link": "https://www.cnbc.com/2026/10/16/kevin-warsh-fed-october-rate-hike-interest-rates-markets.html",
-        "source": "CNBC Economy",
-        "published": "Fri, 16 Oct 2026 16:27:31 GMT",
-        "matched_keywords": [
-          "fed",
-          "war"
-        ]
-      },
-      {
-        "title": "Economists: Hot PPI shows Fed's work is not done",
-        "link": "https://www.cnbc.com/2026/10/15/pce-ppi-september-fed-reserve-rate-hike.html",
-        "source": "CNBC Economy",
-        "published": "Thu, 15 Oct 2026 15:37:59 GMT",
-        "matched_keywords": [
-          "fed",
-          "ppi"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 16 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Global central banks face persistent inflation pressures, with U.K. inflation jumping to 3.5% and hot U.S. PPI data cementing expectations for further Federal Reserve rate hikes. Meanwhile, housing markets show severe strain amid rising mortgage rates, and Strait of Hormuz maritime flows show fluctuating crude transits and technical anomalies.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "STRENGTHENING",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": {
-        "direction": "BULLISH",
-        "reason": "Stronger-than-expected U.S. inflation metrics and persistent Federal Reserve rate-hike expectations support U.S. dollar strength against major currencies."
-      },
-      "key_risk": "Persistent high inflation forcing aggressive central bank monetary tightening, leading to broader economic slowdowns and financial market volatility.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
-      "wheat_impact": "BEARISH"
     }
   }
 ]
