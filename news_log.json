@@ -1,5 +1,170 @@
 [
   {
+    "timestamp": "2027-01-02T03:33:55.915246+00:00",
+    "total_scanned": 222,
+    "flagged_count": 171,
+    "flagged_headlines": [
+      {
+        "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 20:30:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "matched_keywords": [
+          "fed"
+        ]
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "Fed Reserve Press Releases",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "matched_keywords": [
+          "fed",
+          "fomc"
+        ]
+      },
+      {
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "source": "CNBC Economy",
+        "published": "Wed, 23 Dec 2026 15:16:06 GMT",
+        "matched_keywords": [
+          "fed",
+          "inflation"
+        ]
+      },
+      {
+        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "source": "CNBC Economy",
+        "published": "Tue, 22 Dec 2026 02:48:32 GMT",
+        "matched_keywords": [
+          "yield"
+        ]
+      },
+      {
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC Economy",
+        "published": "Fri, 18 Dec 2026 03:58:03 GMT",
+        "matched_keywords": [
+          "inflation"
+        ]
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 15:09:51 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 03:52:12 GMT",
+        "matched_keywords": [
+          "oil"
+        ]
+      },
+      {
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "source": "CNBC Economy",
+        "published": "Thu, 17 Dec 2026 00:01:01 GMT",
+        "matched_keywords": [
+          "fed",
+          "rate hike"
+        ]
+      },
+      {
+        "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+        "source": "Investing.com Commodities",
+        "published": "2026-12-31 20:06:31",
+        "matched_keywords": [
+          "oil"
+        ]
+      }
+    ],
+    "maritime_context_included": true,
+    "llm_analysis": {
+      "summary": "Global central banks including the Fed, ECB, and BOJ are maintaining hawkish stances and raising interest rates to combat sticky, energy-driven inflation. Meanwhile, heightened geopolitical conflict in the Middle East has intensified disruptions in maritime chokepoints like the Strait of Hormuz and Red Sea, sending oil prices surging by 7%.",
+      "physical_supply_disruption_confirmed": false,
+      "usd_strength_signal": "STRENGTHENING",
+      "weather_crop_signal": "NEUTRAL",
+      "wheat_impact_category": "speculative_tension",
+      "usd_ils_impact": {
+        "direction": "BULLISH",
+        "reason": "Escalating geopolitical tensions in the Middle East coupled with a strengthening U.S. dollar tend to drive capital toward safe-haven assets and put upward pressure on the USD/ILS exchange rate."
+      },
+      "key_risk": "Further military escalation in the Middle East disrupting critical maritime energy and trade routes, compounding global inflationary pressures.",
+      "headline_overstated": false,
+      "headline_vs_article_note": "",
+      "immediate_risk": true,
+      "immediate_risk_reason": "Active attacks on tankers in the Arabian Gulf, Red Sea, and Strait of Hormuz, combined with potential U.S. resumption of strikes on Iran, are causing immediate disruptions to vital shipping lanes.",
+      "wheat_impact": "BEARISH"
+    }
+  },
+  {
     "timestamp": "2027-01-01T20:55:29.780347+00:00",
     "total_scanned": 221,
     "flagged_count": 167,
@@ -32082,165 +32247,6 @@
       "immediate_risk": false,
       "immediate_risk_reason": "",
       "wheat_impact": "BEARISH"
-    }
-  },
-  {
-    "timestamp": "2026-10-27T14:52:32.454313+00:00",
-    "total_scanned": 227,
-    "flagged_count": 159,
-    "flagged_headlines": [
-      {
-        "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 16 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 9 Oct 2026 14:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Thu, 8 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Mon, 5 Oct 2026 20:30:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:45:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 20:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board issues enforcement action with Ontario Bancorporation, Inc.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261002a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Fri, 2 Oct 2026 15:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-        "source": "Fed Reserve Press Releases",
-        "published": "Wed, 30 Sep 2026 13:00:00 GMT",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "Yemen’s Houthis say they hit Saudi Ras Tanura oil refinery with missile",
-        "link": "https://www.investing.com/news/commodities-news/yemens-houthis-say-they-hit-saudi-ras-tanura-oil-refinery-with-missile-4976138",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-27 14:36:50",
-        "matched_keywords": [
-          "oil",
-          "missile"
-        ]
-      },
-      {
-        "title": "Oil falls as Middle East talks outweigh concern over fresh strikes",
-        "link": "https://www.investing.com/news/commodities-news/oil-eases-on-middle-east-diplomacy-hopes-saudi-attacks-keep-supply-worries-alive-4974185",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-27 14:32:06",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Gold volatile ahead of Fed decision; Iran diplomacy hopes in focus",
-        "link": "https://www.investing.com/news/commodities-news/gold-slips-near-4010-as-traders-await-fed-decision-iran-diplomacy-offers-hope-4974024",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-27 12:58:54",
-        "matched_keywords": [
-          "fed"
-        ]
-      },
-      {
-        "title": "UAE to supply Indonesia with up to 30 million barrels of oil",
-        "link": "https://www.investing.com/news/commodities-news/uae-to-supply-indonesia-with-up-to-30-million-barrels-of-oil-93CH-4975363",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-27 12:06:59",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "Oil choppy as Houthi attacks offset push to ease Mideast conflict",
-        "link": "https://www.investing.com/news/commodities-news/oil-extends-losses-as-iran-mediation-efforts-ease-escalation-fears-4973997",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-27 11:00:30",
-        "matched_keywords": [
-          "oil"
-        ]
-      },
-      {
-        "title": "OPEC+ oil producers set to keep output targets steady at Sunday meeting, sources say",
-        "link": "https://www.investing.com/news/commodities-news/opec-oil-producers-set-to-keep-output-targets-steady-at-sunday-meeting-sources-say-4974571",
-        "source": "Investing.com Commodities",
-        "published": "2026-10-27 09:30:21",
-        "matched_keywords": [
-          "opec",
-          "oil"
-        ]
-      }
-    ],
-    "maritime_context_included": true,
-    "llm_analysis": {
-      "summary": "Crude oil markets are experiencing choppy trading driven by conflicting forces of Middle East geopolitical tensions—including reported Houthi strikes on Saudi infrastructure—and diplomatic efforts to ease regional conflict. Meanwhile, the Federal Reserve continues its regulatory oversight and data releases, while maritime transit data shows steady Gulf crude outflows and active chokepoint movements.",
-      "physical_supply_disruption_confirmed": false,
-      "usd_strength_signal": "NEUTRAL",
-      "weather_crop_signal": "NEUTRAL",
-      "wheat_impact_category": "speculative_tension",
-      "usd_ils_impact": "NEUTRAL",
-      "key_risk": "Escalation of Middle Eastern geopolitical conflict impacting broader energy and maritime supply chains.",
-      "headline_overstated": false,
-      "headline_vs_article_note": "",
-      "immediate_risk": false,
-      "immediate_risk_reason": "",
-      "wheat_impact": "NEUTRAL"
     }
   }
 ]
