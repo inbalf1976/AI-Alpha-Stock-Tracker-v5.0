@@ -1,8 +1,11 @@
 {
-  "generated_at": "2026-12-26T02:30:29.003315",
-  "baseline_up": 0.666,
+  "generated_at": "2027-01-02T02:48:58.957023",
+  "baseline_up": 0.664,
   "validated_conditions": {
-    "macd_bullish": 0.808
+    "in_upper_half": 0.708,
+    "macd_bullish": 0.767,
+    "above_sma50": 0.8,
+    "trend_aligned": 0.667
   },
-  "source_backtest_run_date": "2026-12-26T02:30:28.911458"
+  "source_backtest_run_date": "2027-01-02T02:48:58.860107"
 }
